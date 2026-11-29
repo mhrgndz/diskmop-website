@@ -56,7 +56,7 @@ export const autoEmptyRecycleBin: Article = {
             "Haftalık / Aylık Otomasyon",
             "Çok Kolay (1 Tık)",
             "Maksimum",
-            "Kutu + Tarayıcı & Sistem Önbelleği + İndirmeler",
+            "Kutu + Tarayıcı & Sistem Önbelleği + Geçici Dosyalar",
           ],
         ],
       },
@@ -108,7 +108,7 @@ export const autoEmptyRecycleBin: Article = {
       ],
       intro: [
         "Windows 11'de geri dönüşüm kutusunu otomatik boşaltmanın en hızlı yolu Depolama Alanı Algılayıcısı'dır: Ayarlar'ı açın, Sistem ve ardından Depolama bölümüne gidin, Depolama Alanı Algılayıcısı'nı etkinleştirin ve kutuda 30 günden uzun süredir bekleyen dosyaların silinmesini seçin. Sabit bir takvim isterseniz, Görev Zamanlayıcısı'nda Clear-RecycleBin -Force PowerShell komutunu çalıştıran haftalık bir görev aynı işi belirlediğiniz gün ve saatte yapar. İki yöntem de ücretsizdir, Windows'a yerleşiktir ve kurulumu beş dakikadan kısa sürer.",
-        "Geri dönüşüm kutusu sessizce büyür: sildiğiniz her dosya aslında diskten gitmez, kutuya taşınır ve yer kaplamaya devam eder. Aylar sonra kutunun gigabaytlarca alan tuttuğunu fark eden kullanıcı sayısı hiç az değildir. Bu rehberde üç otomasyon yolunu yan yana koyacağız: Depolama Alanı Algılayıcısı, Görev Zamanlayıcısı ve kutunun yanı sıra önbellekleri ile eski indirmeleri de temizleyen Disk Mop'un zamanlanmış temizliği. Önce yerleşik yöntemlerin adımlarını eksiksiz göreceksiniz, ardından hangisinin size uyduğuna karar verebileceksiniz.",
+        "Geri dönüşüm kutusu sessizce büyür: sildiğiniz her dosya aslında diskten gitmez, kutuya taşınır ve yer kaplamaya devam eder. Aylar sonra kutunun gigabaytlarca alan tuttuğunu fark eden kullanıcı sayısı hiç az değildir. Bu rehberde üç otomasyon yolunu yan yana koyacağız: Depolama Alanı Algılayıcısı, Görev Zamanlayıcısı ve kutunun yanı sıra tarayıcı ve uygulama önbelleklerini, geçici dosyaları da temizleyen Disk Mop'un zamanlanmış temizliği. Önce yerleşik yöntemlerin adımlarını eksiksiz göreceksiniz, ardından hangisinin size uyduğuna karar verebileceksiniz.",
       ],
       sections: [
         {
@@ -156,14 +156,14 @@ export const autoEmptyRecycleBin: Article = {
           title: "Geri Dönüşüm Kutusunun Ötesinde Kur ve Unut Temizlik",
           content: [
             "Geri dönüşüm kutusu, dolan bir diskin yalnızca bir kalemidir. Sistem önbelleği, tarayıcı önbellekleri, aylardır açılmayan indirmeler ve geçici dosyalar çoğu zaman kutudan daha fazla yer kaplar. Yerleşik araçlar bu alanların her biri için ayrı ayrı uğraşmanızı gerektirir.",
-            "Disk Mop'un zamanlanmış temizliği (Scheduled Cleanup) bu yüzden gerçek kur ve unut çözümüdür: haftalık veya aylık görev oluşturursunuz ve uygulama tek seferde geri dönüşüm kutusunu boşaltır, sistem önbelleğini, Chrome, Firefox ve Edge tarayıcı önbelleklerini temizler ve İndirilenler klasöründeki eski dosyaları kategorilere ayırarak toplar. Hızlandır (Speed Up) özelliği aynı temizliği istediğiniz an tek tıkla yapar, sistem sağlık puanı da genel durumu tek bakışta gösterir.",
+            "Disk Mop'un zamanlanmış temizliği (Scheduled Cleanup) bu yüzden gerçek kur ve unut çözümüdür: haftalık veya aylık görev oluşturursunuz ve uygulama tek seferde geri dönüşüm kutusunu boşaltır, sistem önbelleğini, Chrome, Firefox ve Edge tarayıcı önbelleklerini temizler ve geçici dosyaları temizler. İndirilenler klasörüne dokunmaz; eski indirmeleri uygulamadaki listeden kendiniz seçip silersiniz. Hızlandır (Speed Up) özelliği aynı temizliği istediğiniz an tek tıkla yapar, sistem sağlık puanı da genel durumu tek bakışta gösterir.",
             "Disk Mop'u ücretsiz indirip sınırlı özelliklerle deneyebilirsiniz; Pro sürüm 19,90 dolarlık tek seferlik ödemeyle ömür boyu lisans sunar. Windows 10 ve 11 (64-bit) ile macOS 12 ve üzerinde çalışır.",
           ],
         },
       ],
       verdict: [
         "Windows 11'de geri dönüşüm kutusunu otomatik boşaltmanın üç sağlam yolu var. Depolama Alanı Algılayıcısı en kolayıdır ve yaş temelli çalışır; Görev Zamanlayıcısı tam takvim kontrolü verir ama kutuyu her seferinde komple boşaltır; boyut sınırı ise kutunun hiçbir zaman taşmamasını sağlar. Kutuyu tamamen atlamak ise kazandırdığı alana değmeyecek kadar risklidir.",
-        "Sorununuz yalnızca kutu değil de genel olarak dolan bir diskse, Disk Mop üç yöntemin ötesine geçer: zamanlanmış temizlik, kutuyla birlikte önbellekleri ve eski indirmeleri de her hafta otomatik temizler. Tek seferlik 19,90 dolara, diskinizi kendi kendine bakım yapan bir sisteme dönüştürürsünüz.",
+        "Sorununuz yalnızca kutu değil de genel olarak dolan bir diskse, Disk Mop üç yöntemin ötesine geçer: zamanlanmış temizlik, kutuyla birlikte tarayıcı ve uygulama önbelleklerini, geçici dosyaları da seçtiğiniz sıklıkta otomatik temizler. Tek seferlik 19,90 dolara, diskinizi kendi kendine bakım yapan bir sisteme dönüştürürsünüz.",
       ],
       ctaText: "Disk Mop ile temizliği otomatiğe bağlayın",
     },
@@ -214,7 +214,7 @@ export const autoEmptyRecycleBin: Article = {
             "Weekly / Monthly Automation",
             "1-Click",
             "High",
-            "Bin + Browser & App Caches + Downloads",
+            "Bin + Browser & App Caches + Temp Files",
           ],
         ],
       },
@@ -267,7 +267,7 @@ export const autoEmptyRecycleBin: Article = {
       ],
       intro: [
         "The quickest way to automatically empty the Recycle Bin in Windows 11 is Storage Sense: open Settings, go to System and then Storage, turn on Storage Sense, and set it to delete files that have been in the bin for more than 30 days. If you prefer a fixed schedule, a weekly Task Scheduler job running the PowerShell command Clear-RecycleBin -Force does the same at an exact day and time. Both methods are free, built into Windows, and take under five minutes to set up.",
-        "The Recycle Bin grows silently: deleting a file does not remove it from your drive, it just moves it into the bin, where it keeps taking up space. Plenty of users discover months later that the bin is holding onto gigabytes. In this guide we put the three automation routes side by side — Storage Sense, Task Scheduler, and Disk Mop's Scheduled Cleanup, which also covers caches and old downloads. You will see the complete steps for the built-in methods first, then decide which route fits you best.",
+        "The Recycle Bin grows silently: deleting a file does not remove it from your drive, it just moves it into the bin, where it keeps taking up space. Plenty of users discover months later that the bin is holding onto gigabytes. In this guide we put the three automation routes side by side — Storage Sense, Task Scheduler, and Disk Mop's Scheduled Cleanup, which also covers browser and app caches and temporary files. You will see the complete steps for the built-in methods first, then decide which route fits you best.",
       ],
       sections: [
         {
@@ -315,14 +315,14 @@ export const autoEmptyRecycleBin: Article = {
           title: "Set-and-Forget Cleanup Beyond the Recycle Bin",
           content: [
             "The Recycle Bin is only one line item on a filling disk. System cache, browser caches, downloads you have not opened in months, and temporary files often take up more space than the bin itself. The built-in tools make you handle each of these areas separately.",
-            "That is why Disk Mop's Scheduled Cleanup is the true set-and-forget answer: you create a weekly or monthly task, and the app empties the Recycle Bin, clears the system cache, cleans the browser caches of Chrome, Firefox, and Edge, and sorts out old files in your Downloads folder — all in one pass. The Speed Up feature runs the same cleanup on demand with a single click, and the System Health Score shows your overall condition at a glance.",
+            "That is why Disk Mop's Scheduled Cleanup is the true set-and-forget answer: you create a weekly or monthly task, and the app empties the Recycle Bin, clears the system cache, cleans the browser caches of Chrome, Firefox, and Edge, and clears temporary files — all in one pass. It leaves your Downloads folder alone; you pick old downloads yourself from the list in the app. The Speed Up feature runs the same cleanup on demand with a single click, and the System Health Score shows your overall condition at a glance.",
             "You can download Disk Mop for free and try it with limited features; the Pro version is a one-time payment of $19.90 for a lifetime license. It runs on Windows 10 and 11 (64-bit) as well as macOS 12 and later.",
           ],
         },
       ],
       verdict: [
         "There are three solid ways to automatically empty the Recycle Bin in Windows 11. Storage Sense is the easiest and works by age; Task Scheduler gives you exact calendar control but wipes the bin completely each run; a size cap guarantees the bin never overflows. Bypassing the bin entirely saves too little to justify the risk.",
-        "If your real problem is a filling disk rather than just the bin, Disk Mop goes beyond all three: its Scheduled Cleanup automatically empties the bin and clears caches and old downloads every week. For a one-time $19.90, your disk becomes a system that maintains itself.",
+        "If your real problem is a filling disk rather than just the bin, Disk Mop goes beyond all three: its Scheduled Cleanup automatically empties the bin and clears browser and app caches and temporary files on the schedule you choose. For a one-time $19.90, your disk becomes a system that maintains itself.",
       ],
       ctaText: "Automate your cleanup with Disk Mop",
     },
@@ -333,7 +333,7 @@ export const autoEmptyRecycleBin: Article = {
       subtitle: "Drei Wege, den Papierkorb nie wieder von Hand zu leeren",
       intro: [
         "Der schnellste Weg, den Papierkorb in Windows 11 automatisch zu leeren, ist die Speicheroptimierung: Öffnen Sie die Einstellungen, gehen Sie zu System und dann Speicher, aktivieren Sie die Speicheroptimierung und lassen Sie Dateien löschen, die länger als 30 Tage im Papierkorb liegen. Wer einen festen Zeitplan bevorzugt, richtet in der Aufgabenplanung eine wöchentliche Aufgabe mit dem PowerShell-Befehl Clear-RecycleBin -Force ein. Beide Methoden sind kostenlos, in Windows integriert und in unter fünf Minuten eingerichtet.",
-        "Der Papierkorb wächst still: Eine gelöschte Datei verschwindet nicht von der Festplatte, sie wandert nur in den Papierkorb und belegt dort weiter Platz — oft gigabyteweise. In diesem Leitfaden vergleichen wir die drei Automatisierungswege direkt: Speicheroptimierung, Aufgabenplanung und Disk Mops geplante Bereinigung, die zusätzlich Caches und alte Downloads abdeckt. Zuerst kommen die vollständigen Schritte der Bordmittel, dann die Entscheidung, welcher Weg zu Ihnen passt.",
+        "Der Papierkorb wächst still: Eine gelöschte Datei verschwindet nicht von der Festplatte, sie wandert nur in den Papierkorb und belegt dort weiter Platz — oft gigabyteweise. In diesem Leitfaden vergleichen wir die drei Automatisierungswege direkt: Speicheroptimierung, Aufgabenplanung und Disk Mops geplante Bereinigung, die zusätzlich Browser- und App-Caches sowie temporäre Dateien abdeckt. Zuerst kommen die vollständigen Schritte der Bordmittel, dann die Entscheidung, welcher Weg zu Ihnen passt.",
       ],
       keyTakeaways: [
         "Das normale Löschen verschiebt Dateien lediglich in den versteckten Ordner '$Recycle.Bin'; der Speicherplatz wird erst beim Leeren des Papierkorbs freigegeben.",
@@ -387,7 +387,7 @@ export const autoEmptyRecycleBin: Article = {
           title: "Automatische Bereinigung über den Papierkorb hinaus",
           content: [
             "Der Papierkorb ist nur ein Posten auf einer vollen Festplatte. System-Cache, Browser-Caches, monatealte Downloads und temporäre Dateien belegen oft mehr Platz als der Papierkorb selbst — und die Bordmittel zwingen Sie, jeden Bereich einzeln zu pflegen.",
-            "Genau deshalb ist Disk Mops geplante Bereinigung (Scheduled Cleanup) die echte Rundum-Lösung: Sie legen eine wöchentliche oder monatliche Aufgabe an, und die App leert den Papierkorb, bereinigt den System-Cache und die Browser-Caches von Chrome, Firefox und Edge und räumt alte Dateien im Downloads-Ordner auf — alles in einem Durchgang. Die Speed-Up-Funktion erledigt dieselbe Bereinigung jederzeit mit einem Klick, der System Health Score zeigt den Gesamtzustand auf einen Blick.",
+            "Genau deshalb ist Disk Mops geplante Bereinigung (Scheduled Cleanup) die echte Rundum-Lösung: Sie legen eine wöchentliche oder monatliche Aufgabe an, und die App leert den Papierkorb, bereinigt den System-Cache und die Browser-Caches von Chrome, Firefox und Edge und löscht temporäre Dateien — alles in einem Durchgang. Den Downloads-Ordner lässt sie unangetastet; alte Downloads wählen Sie selbst in der Liste der App aus. Die Speed-Up-Funktion erledigt dieselbe Bereinigung jederzeit mit einem Klick, der System Health Score zeigt den Gesamtzustand auf einen Blick.",
             "Disk Mop lässt sich kostenlos mit eingeschränkten Funktionen testen; die Pro-Version kostet einmalig 19,90 US-Dollar als Lifetime-Lizenz und läuft auf Windows 10 und 11 (64-Bit) sowie macOS 12 und neuer.",
           ],
         },
@@ -451,7 +451,7 @@ export const autoEmptyRecycleBin: Article = {
             "Wöchentliche / Monatliche Automatisierung",
             "1 Klick",
             "Hoch",
-            "Papierkorb + Browser- und App-Caches + Downloads",
+            "Papierkorb + Browser- und App-Caches + Temporäre Dateien",
           ],
         ],
       },
@@ -483,7 +483,7 @@ export const autoEmptyRecycleBin: Article = {
       ],
       verdict: [
         "Es gibt drei solide Wege, den Papierkorb in Windows 11 automatisch zu leeren. Die Speicheroptimierung ist am einfachsten und arbeitet altersbasiert; die Aufgabenplanung bietet exakte Terminkontrolle, leert aber jedes Mal alles; ein Größenlimit garantiert, dass der Papierkorb nie überläuft. Ihn ganz zu umgehen spart zu wenig, um das Risiko zu rechtfertigen.",
-        "Wenn das eigentliche Problem eine volle Festplatte ist, geht Disk Mop über alle drei Wege hinaus: Die geplante Bereinigung leert den Papierkorb und räumt Caches sowie alte Downloads jede Woche automatisch auf. Für einmalig 19,90 US-Dollar wird Ihre Festplatte zu einem System, das sich selbst wartet.",
+        "Wenn das eigentliche Problem eine volle Festplatte ist, geht Disk Mop über alle drei Wege hinaus: Die geplante Bereinigung leert den Papierkorb und räumt Browser- und App-Caches sowie temporäre Dateien automatisch im gewählten Rhythmus auf. Für einmalig 19,90 US-Dollar wird Ihre Festplatte zu einem System, das sich selbst wartet.",
       ],
       ctaText: "Automatisieren Sie Ihre Bereinigung mit Disk Mop",
     },
@@ -495,7 +495,7 @@ export const autoEmptyRecycleBin: Article = {
         "Trois méthodes pour ne plus jamais vider la Corbeille à la main",
       intro: [
         "Le moyen le plus rapide de vider automatiquement la Corbeille dans Windows 11 est l'Assistant Stockage : ouvrez les Paramètres, allez dans Système puis Stockage, activez l'Assistant Stockage et demandez-lui de supprimer les fichiers présents dans la Corbeille depuis plus de 30 jours. Si vous préférez un calendrier fixe, une tâche hebdomadaire du Planificateur de tâches qui exécute la commande PowerShell Clear-RecycleBin -Force fait la même chose, au jour et à l'heure exacts que vous choisissez. Les deux méthodes sont gratuites, intégrées à Windows et se configurent en moins de cinq minutes.",
-        "La Corbeille grossit en silence : supprimer un fichier ne le retire pas du disque, cela le déplace simplement dans la Corbeille, où il continue d'occuper de l'espace. Beaucoup d'utilisateurs découvrent des mois plus tard que la Corbeille retient plusieurs gigaoctets. Dans ce guide, nous comparons les trois voies d'automatisation : l'Assistant Stockage, le Planificateur de tâches et le nettoyage programmé (Scheduled Cleanup) de Disk Mop, qui couvre aussi les caches et les anciens téléchargements. Vous verrez d'abord les étapes complètes des outils intégrés, puis vous déciderez de la solution qui vous convient.",
+        "La Corbeille grossit en silence : supprimer un fichier ne le retire pas du disque, cela le déplace simplement dans la Corbeille, où il continue d'occuper de l'espace. Beaucoup d'utilisateurs découvrent des mois plus tard que la Corbeille retient plusieurs gigaoctets. Dans ce guide, nous comparons les trois voies d'automatisation : l'Assistant Stockage, le Planificateur de tâches et le nettoyage programmé (Scheduled Cleanup) de Disk Mop, qui couvre aussi les caches des navigateurs et des applications ainsi que les fichiers temporaires. Vous verrez d'abord les étapes complètes des outils intégrés, puis vous déciderez de la solution qui vous convient.",
       ],
       keyTakeaways: [
         "La suppression standard déplace seulement les fichiers dans le dossier caché '$Recycle.Bin' ; l'espace disque n'est libéré qu'au vidage de la Corbeille.",
@@ -552,7 +552,7 @@ export const autoEmptyRecycleBin: Article = {
           title: "Un nettoyage automatique qui va au-delà de la Corbeille",
           content: [
             "La Corbeille n'est qu'une ligne parmi d'autres sur un disque qui se remplit. Le cache système, les caches des navigateurs, les téléchargements que vous n'avez pas ouverts depuis des mois et les fichiers temporaires occupent souvent plus de place que la Corbeille elle-même. Les outils intégrés vous obligent à traiter chacun de ces domaines séparément.",
-            "C'est pourquoi le nettoyage programmé (Scheduled Cleanup) de Disk Mop est la véritable solution à configurer une fois pour toutes : vous créez une tâche hebdomadaire ou mensuelle, et l'application vide la Corbeille, efface le cache système, nettoie les caches de Chrome, Firefox et Edge et fait le tri parmi les vieux fichiers de votre dossier Téléchargements — le tout en une seule passe. La fonction Accélérer (Speed Up) lance le même nettoyage à la demande en un clic, et le score de santé du système (System Health Score) résume l'état général d'un coup d'œil.",
+            "C'est pourquoi le nettoyage programmé (Scheduled Cleanup) de Disk Mop est la véritable solution à configurer une fois pour toutes : vous créez une tâche hebdomadaire ou mensuelle, et l'application vide la Corbeille, efface le cache système, nettoie les caches de Chrome, Firefox et Edge et supprime les fichiers temporaires — le tout en une seule passe. Elle ne touche pas à votre dossier Téléchargements : vous choisissez vous-même les anciens téléchargements dans la liste de l'application. La fonction Accélérer (Speed Up) lance le même nettoyage à la demande en un clic, et le score de santé du système (System Health Score) résume l'état général d'un coup d'œil.",
             "Vous pouvez télécharger Disk Mop gratuitement et l'essayer avec des fonctions limitées ; la version Pro est un paiement unique de 19,90 $ pour une licence à vie. Elle fonctionne sous Windows 10 et 11 (64 bits) ainsi que sur macOS 12 et versions ultérieures.",
           ],
         },
@@ -616,7 +616,7 @@ export const autoEmptyRecycleBin: Article = {
             "Automatisation hebdo / mensuelle",
             "1 clic",
             "Élevée",
-            "Corbeille + Caches navigateurs & apps + Téléchargements",
+            "Corbeille + Caches navigateurs & apps + Fichiers temporaires",
           ],
         ],
       },
@@ -648,7 +648,7 @@ export const autoEmptyRecycleBin: Article = {
       ],
       verdict: [
         "Il existe trois méthodes solides pour vider automatiquement la Corbeille dans Windows 11. L'Assistant Stockage est la plus simple et raisonne en ancienneté ; le Planificateur de tâches offre un contrôle précis du calendrier mais vide entièrement la Corbeille à chaque passage ; un plafond de taille garantit qu'elle ne déborde jamais. Contourner totalement la Corbeille fait gagner trop peu pour justifier le risque.",
-        "Si votre vrai problème est un disque qui se remplit et pas seulement la Corbeille, Disk Mop va plus loin que ces trois méthodes : son nettoyage programmé vide la Corbeille et efface les caches et les anciens téléchargements chaque semaine, automatiquement. Pour 19,90 $ en une seule fois, votre disque devient un système qui s'entretient tout seul.",
+        "Si votre vrai problème est un disque qui se remplit et pas seulement la Corbeille, Disk Mop va plus loin que ces trois méthodes : son nettoyage programmé vide la Corbeille et efface les caches des navigateurs et des applications ainsi que les fichiers temporaires, automatiquement, à la fréquence choisie. Pour 19,90 $ en une seule fois, votre disque devient un système qui s'entretient tout seul.",
       ],
       ctaText: "Automatisez votre nettoyage avec Disk Mop",
     },
@@ -659,7 +659,7 @@ export const autoEmptyRecycleBin: Article = {
       subtitle: "Tres formas de no volver a vaciar la Papelera a mano",
       intro: [
         "La forma más rápida de vaciar la Papelera de reciclaje automáticamente en Windows 11 es el Sensor de almacenamiento: abre Configuración, ve a Sistema y luego a Almacenamiento, activa el Sensor de almacenamiento y configúralo para que borre los archivos que llevan más de 30 días en la Papelera. Si prefieres un calendario fijo, una tarea semanal del Programador de tareas que ejecute el comando de PowerShell Clear-RecycleBin -Force hace lo mismo el día y a la hora exactos que elijas. Ambos métodos son gratuitos, vienen incluidos en Windows y se configuran en menos de cinco minutos.",
-        "La Papelera crece en silencio: borrar un archivo no lo elimina del disco, solo lo mueve a la Papelera, donde sigue ocupando espacio. Muchos usuarios descubren meses después que la Papelera retiene varios gigabytes. En esta guía comparamos las tres vías de automatización: el Sensor de almacenamiento, el Programador de tareas y la limpieza programada (Scheduled Cleanup) de Disk Mop, que además se ocupa de las cachés y de las descargas antiguas. Primero verás los pasos completos de las herramientas integradas y después podrás decidir cuál te encaja mejor.",
+        "La Papelera crece en silencio: borrar un archivo no lo elimina del disco, solo lo mueve a la Papelera, donde sigue ocupando espacio. Muchos usuarios descubren meses después que la Papelera retiene varios gigabytes. En esta guía comparamos las tres vías de automatización: el Sensor de almacenamiento, el Programador de tareas y la limpieza programada (Scheduled Cleanup) de Disk Mop, que además se ocupa de las cachés de navegadores y apps y de los archivos temporales. Primero verás los pasos completos de las herramientas integradas y después podrás decidir cuál te encaja mejor.",
       ],
       keyTakeaways: [
         "La eliminación normal solo traslada los archivos a la carpeta oculta '$Recycle.Bin'; el espacio en disco no se libera hasta vaciar la papelera.",
@@ -715,7 +715,7 @@ export const autoEmptyRecycleBin: Article = {
           title: "Limpieza automática más allá de la Papelera de reciclaje",
           content: [
             "La Papelera de reciclaje es solo una línea más en un disco que se llena. La caché del sistema, las cachés de los navegadores, las descargas que no abres desde hace meses y los archivos temporales suelen ocupar más espacio que la propia Papelera. Las herramientas integradas te obligan a atender cada una de esas áreas por separado.",
-            "Por eso la limpieza programada (Scheduled Cleanup) de Disk Mop es la verdadera solución de configurar y olvidar: creas una tarea semanal o mensual y la aplicación vacía la Papelera de reciclaje, borra la caché del sistema, limpia las cachés de Chrome, Firefox y Edge y ordena los archivos antiguos de tu carpeta Descargas, todo en una sola pasada. La función Acelerar (Speed Up) ejecuta la misma limpieza cuando quieras con un solo clic, y la puntuación de salud del sistema (System Health Score) te muestra el estado general de un vistazo.",
+            "Por eso la limpieza programada (Scheduled Cleanup) de Disk Mop es la verdadera solución de configurar y olvidar: creas una tarea semanal o mensual y la aplicación vacía la Papelera de reciclaje, borra la caché del sistema, limpia las cachés de Chrome, Firefox y Edge y borra los archivos temporales, todo en una sola pasada. No toca tu carpeta Descargas: las descargas antiguas las eliges tú en la lista de la aplicación. La función Acelerar (Speed Up) ejecuta la misma limpieza cuando quieras con un solo clic, y la puntuación de salud del sistema (System Health Score) te muestra el estado general de un vistazo.",
             "Puedes descargar Disk Mop gratis y probarlo con funciones limitadas; la versión Pro es un pago único de 19,90 $ con licencia de por vida. Funciona en Windows 10 y 11 (64 bits) y también en macOS 12 y posteriores.",
           ],
         },
@@ -779,7 +779,7 @@ export const autoEmptyRecycleBin: Article = {
             "Automatización semanal / mensual",
             "1 clic",
             "Alta",
-            "Papelera + Cachés de navegador y apps + Descargas",
+            "Papelera + Cachés de navegador y apps + Archivos temporales",
           ],
         ],
       },
@@ -811,7 +811,7 @@ export const autoEmptyRecycleBin: Article = {
       ],
       verdict: [
         "Hay tres formas sólidas de vaciar la Papelera de reciclaje automáticamente en Windows 11. El Sensor de almacenamiento es la más fácil y trabaja por antigüedad; el Programador de tareas te da control exacto del calendario, pero vacía la Papelera entera en cada pasada; y un tope de tamaño garantiza que nunca se desborde. Saltarse la Papelera del todo ahorra demasiado poco para justificar el riesgo.",
-        "Si tu problema real es un disco que se llena y no solo la Papelera, Disk Mop va más allá de las tres opciones: su limpieza programada vacía la Papelera y borra cachés y descargas antiguas cada semana de forma automática. Por un pago único de 19,90 $, tu disco se convierte en un sistema que se mantiene solo.",
+        "Si tu problema real es un disco que se llena y no solo la Papelera, Disk Mop va más allá de las tres opciones: su limpieza programada vacía la Papelera y borra las cachés de navegadores y apps y los archivos temporales de forma automática, con la frecuencia que elijas. Por un pago único de 19,90 $, tu disco se convierte en un sistema que se mantiene solo.",
       ],
       ctaText: "Automatiza tu limpieza con Disk Mop",
     },
@@ -822,7 +822,7 @@ export const autoEmptyRecycleBin: Article = {
       subtitle: "Tre modi per non svuotare mai più il Cestino a mano",
       intro: [
         "Il modo più rapido per svuotare il Cestino automaticamente in Windows 11 è Sensore memoria: apri Impostazioni, vai su Sistema e poi su Archiviazione, attiva Sensore memoria e impostalo in modo che elimini i file rimasti nel Cestino da più di 30 giorni. Se preferisci una pianificazione fissa, un'attività settimanale in Utilità di pianificazione che esegue il comando PowerShell Clear-RecycleBin -Force fa la stessa cosa nel giorno e nell'ora esatti che scegli. Entrambi i metodi sono gratuiti, integrati in Windows e si configurano in meno di cinque minuti.",
-        "Il Cestino cresce in silenzio: eliminare un file non lo rimuove dal disco, lo sposta soltanto nel Cestino, dove continua a occupare spazio. Moltissimi utenti scoprono mesi dopo che il Cestino trattiene diversi gigabyte. In questa guida mettiamo a confronto le tre strade dell'automazione: Sensore memoria, Utilità di pianificazione e la pulizia programmata (Scheduled Cleanup) di Disk Mop, che copre anche le cache e i vecchi download. Prima vedrai i passaggi completi degli strumenti integrati, poi deciderai quale soluzione fa al caso tuo.",
+        "Il Cestino cresce in silenzio: eliminare un file non lo rimuove dal disco, lo sposta soltanto nel Cestino, dove continua a occupare spazio. Moltissimi utenti scoprono mesi dopo che il Cestino trattiene diversi gigabyte. In questa guida mettiamo a confronto le tre strade dell'automazione: Sensore memoria, Utilità di pianificazione e la pulizia programmata (Scheduled Cleanup) di Disk Mop, che copre anche le cache di browser e app e i file temporanei. Prima vedrai i passaggi completi degli strumenti integrati, poi deciderai quale soluzione fa al caso tuo.",
       ],
       keyTakeaways: [
         "L'eliminazione standard sposta semplicemente i file nella cartella nascosta '$Recycle.Bin'; lo spazio su disco viene liberato solo quando il Cestino viene svuotato.",
@@ -877,7 +877,7 @@ export const autoEmptyRecycleBin: Article = {
           title: "Pulizia automatica oltre il Cestino",
           content: [
             "Il Cestino è solo una voce fra tante su un disco che si riempie. La cache di sistema, le cache dei browser, i download che non apri da mesi e i file temporanei occupano spesso più spazio del Cestino stesso. Gli strumenti integrati ti costringono a gestire ognuna di queste aree separatamente.",
-            "Ecco perché la pulizia programmata (Scheduled Cleanup) di Disk Mop è la vera soluzione da impostare e dimenticare: crei un'attività settimanale o mensile e l'app svuota il Cestino, cancella la cache di sistema, ripulisce le cache di Chrome, Firefox ed Edge e mette ordine tra i vecchi file della cartella Download, tutto in un unico passaggio. La funzione Accelera (Speed Up) esegue la stessa pulizia su richiesta con un solo clic, e il punteggio di salute del sistema (System Health Score) mostra la condizione generale a colpo d'occhio.",
+            "Ecco perché la pulizia programmata (Scheduled Cleanup) di Disk Mop è la vera soluzione da impostare e dimenticare: crei un'attività settimanale o mensile e l'app svuota il Cestino, cancella la cache di sistema, ripulisce le cache di Chrome, Firefox ed Edge e cancella i file temporanei, tutto in un unico passaggio. Non tocca la cartella Download: i vecchi download li scegli tu dall'elenco dell'app. La funzione Accelera (Speed Up) esegue la stessa pulizia su richiesta con un solo clic, e il punteggio di salute del sistema (System Health Score) mostra la condizione generale a colpo d'occhio.",
             "Puoi scaricare Disk Mop gratuitamente e provarlo con funzioni limitate; la versione Pro è un pagamento una tantum di 19,90 $ per una licenza a vita. Funziona su Windows 10 e 11 (64 bit) e su macOS 12 e versioni successive.",
           ],
         },
@@ -941,7 +941,7 @@ export const autoEmptyRecycleBin: Article = {
             "Automazione settimanale / mensile",
             "1 clic",
             "Elevata",
-            "Cestino + Cache browser e app + Download",
+            "Cestino + Cache browser e app + File temporanei",
           ],
         ],
       },
@@ -972,7 +972,7 @@ export const autoEmptyRecycleBin: Article = {
       ],
       verdict: [
         "Ci sono tre modi solidi per svuotare il Cestino automaticamente in Windows 11. Sensore memoria è il più semplice e lavora per anzianità; Utilità di pianificazione offre il controllo esatto del calendario ma svuota il Cestino per intero a ogni esecuzione; un tetto di dimensione garantisce che il Cestino non trabocchi mai. Aggirarlo del tutto fa risparmiare troppo poco per giustificare il rischio.",
-        "Se il problema vero è un disco che si riempie e non solo il Cestino, Disk Mop va oltre tutte e tre le strade: la sua pulizia programmata svuota il Cestino e cancella cache e vecchi download ogni settimana, in automatico. Con un pagamento una tantum di 19,90 $, il tuo disco diventa un sistema che si mantiene da solo.",
+        "Se il problema vero è un disco che si riempie e non solo il Cestino, Disk Mop va oltre tutte e tre le strade: la sua pulizia programmata svuota il Cestino e cancella cache di browser e app e file temporanei, in automatico, con la frequenza che scegli. Con un pagamento una tantum di 19,90 $, il tuo disco diventa un sistema che si mantiene da solo.",
       ],
       ctaText: "Automatizza la pulizia con Disk Mop",
     },
@@ -983,7 +983,7 @@ export const autoEmptyRecycleBin: Article = {
       subtitle: "Três formas de nunca mais esvaziar a Lixeira na mão",
       intro: [
         "A maneira mais rápida de esvaziar a Lixeira automaticamente no Windows 11 é o Sensor de Armazenamento: abra Configurações, vá em Sistema e depois Armazenamento, ligue o Sensor de Armazenamento e configure-o para apagar os arquivos que estão na Lixeira há mais de 30 dias. Se você prefere um horário fixo, uma tarefa semanal no Agendador de Tarefas executando o comando do PowerShell Clear-RecycleBin -Force faz o mesmo no dia e na hora exatos que você escolher. Os dois métodos são gratuitos, já vêm no Windows e levam menos de cinco minutos para configurar.",
-        "A Lixeira cresce em silêncio: apagar um arquivo não o remove do disco, apenas o move para a Lixeira, onde ele continua ocupando espaço. Muita gente descobre meses depois que a Lixeira está segurando vários gigabytes. Neste guia colocamos lado a lado os três caminhos de automação: o Sensor de Armazenamento, o Agendador de Tarefas e a limpeza agendada (Scheduled Cleanup) do Disk Mop, que também cuida dos caches e dos downloads antigos. Primeiro você vê o passo a passo completo das ferramentas nativas e depois decide qual caminho combina mais com você.",
+        "A Lixeira cresce em silêncio: apagar um arquivo não o remove do disco, apenas o move para a Lixeira, onde ele continua ocupando espaço. Muita gente descobre meses depois que a Lixeira está segurando vários gigabytes. Neste guia colocamos lado a lado os três caminhos de automação: o Sensor de Armazenamento, o Agendador de Tarefas e a limpeza agendada (Scheduled Cleanup) do Disk Mop, que também cuida dos caches de navegadores e apps e dos arquivos temporários. Primeiro você vê o passo a passo completo das ferramentas nativas e depois decide qual caminho combina mais com você.",
       ],
       keyTakeaways: [
         "A exclusão normal apenas move os arquivos para a pasta oculta '$Recycle.Bin'; o espaço só é liberado quando a Lixeira é esvaziada.",
@@ -1038,7 +1038,7 @@ export const autoEmptyRecycleBin: Article = {
           title: "Limpeza automática além da Lixeira",
           content: [
             "A Lixeira é apenas um item em um disco que está enchendo. O cache do sistema, os caches dos navegadores, downloads que você não abre há meses e arquivos temporários costumam ocupar mais espaço que a própria Lixeira. As ferramentas nativas obrigam você a cuidar de cada uma dessas áreas separadamente.",
-            "É por isso que a limpeza agendada (Scheduled Cleanup) do Disk Mop é a verdadeira solução de configurar e esquecer: você cria uma tarefa semanal ou mensal e o aplicativo esvazia a Lixeira, limpa o cache do sistema, apaga os caches de Chrome, Firefox e Edge e organiza os arquivos antigos da pasta Downloads, tudo em uma única passada. O recurso Acelerar (Speed Up) faz a mesma limpeza na hora com um clique, e a pontuação de saúde do sistema (System Health Score) mostra o estado geral de relance.",
+            "É por isso que a limpeza agendada (Scheduled Cleanup) do Disk Mop é a verdadeira solução de configurar e esquecer: você cria uma tarefa semanal ou mensal e o aplicativo esvazia a Lixeira, limpa o cache do sistema, apaga os caches de Chrome, Firefox e Edge e apaga os arquivos temporários, tudo em uma única passada. Ela não mexe na pasta Downloads: os downloads antigos você escolhe na lista do aplicativo. O recurso Acelerar (Speed Up) faz a mesma limpeza na hora com um clique, e a pontuação de saúde do sistema (System Health Score) mostra o estado geral de relance.",
             "Você pode baixar o Disk Mop gratuitamente e testá-lo com recursos limitados; a versão Pro é um pagamento único de 19,90 $ com licença vitalícia. Ele roda no Windows 10 e 11 (64 bits) e também no macOS 12 ou mais recente.",
           ],
         },
@@ -1102,7 +1102,7 @@ export const autoEmptyRecycleBin: Article = {
             "Automação semanal / mensal",
             "1 clique",
             "Alta",
-            "Lixeira + Caches de navegadores e apps + Downloads",
+            "Lixeira + Caches de navegadores e apps + Arquivos temporários",
           ],
         ],
       },
@@ -1134,7 +1134,7 @@ export const autoEmptyRecycleBin: Article = {
       ],
       verdict: [
         "Existem três formas sólidas de esvaziar a Lixeira automaticamente no Windows 11. O Sensor de Armazenamento é a mais fácil e trabalha por idade; o Agendador de Tarefas dá controle exato do calendário, mas esvazia a Lixeira inteira a cada execução; e um limite de tamanho garante que ela nunca transborde. Ignorar a Lixeira por completo economiza pouco demais para justificar o risco.",
-        "Se o seu problema real é um disco enchendo, e não só a Lixeira, o Disk Mop vai além dos três caminhos: a limpeza agendada esvazia a Lixeira e apaga caches e downloads antigos toda semana, automaticamente. Por um pagamento único de 19,90 $, o seu disco vira um sistema que se mantém sozinho.",
+        "Se o seu problema real é um disco enchendo, e não só a Lixeira, o Disk Mop vai além dos três caminhos: a limpeza agendada esvazia a Lixeira e apaga caches de navegadores e apps e arquivos temporários automaticamente, na frequência que você escolher. Por um pagamento único de 19,90 $, o seu disco vira um sistema que se mantém sozinho.",
       ],
       ctaText: "Automatize sua limpeza com o Disk Mop",
     },
@@ -1145,7 +1145,7 @@ export const autoEmptyRecycleBin: Article = {
       subtitle: "もう手作業でごみ箱を空にしないための3つの方法",
       intro: [
         "Windows 11でごみ箱を自動的に空にする最も手軽な方法は、ストレージ センサーです。設定を開き、システム、ストレージの順に進んでストレージ センサーをオンにし、ごみ箱に30日より長く入っているファイルを削除するよう設定します。決まった曜日と時刻に実行したい場合は、タスク スケジューラでPowerShellの Clear-RecycleBin -Force を実行する週次タスクを作れば同じことができます。どちらの方法も無料で、Windowsに最初から備わっており、設定は5分もかかりません。",
-        "ごみ箱は静かに膨らんでいきます。ファイルを削除してもディスクから消えるわけではなく、ごみ箱へ移動して容量を占め続けるからです。数か月後になって、ごみ箱が数ギガバイトも抱え込んでいたと気づく方は少なくありません。この記事では3つの自動化の選択肢、つまりストレージ センサー、タスク スケジューラ、そしてキャッシュや古いダウンロードまでまとめて片付けるDisk Mopの定期クリーンアップ（Scheduled Cleanup）を並べて比較します。まず標準機能の手順を最後まで確認し、そのうえでご自身に合う方法を選んでください。",
+        "ごみ箱は静かに膨らんでいきます。ファイルを削除してもディスクから消えるわけではなく、ごみ箱へ移動して容量を占め続けるからです。数か月後になって、ごみ箱が数ギガバイトも抱え込んでいたと気づく方は少なくありません。この記事では3つの自動化の選択肢、つまりストレージ センサー、タスク スケジューラ、そしてブラウザーやアプリのキャッシュ、一時ファイルまでまとめて片付けるDisk Mopの定期クリーンアップ（Scheduled Cleanup）を並べて比較します。まず標準機能の手順を最後まで確認し、そのうえでご自身に合う方法を選んでください。",
       ],
       keyTakeaways: [
         "通常のファイル削除は隠しフォルダ「$Recycle.Bin」に移動するだけであり、ごみ箱を空にするまで空き容量は増えません。",
@@ -1199,7 +1199,7 @@ export const autoEmptyRecycleBin: Article = {
           title: "ごみ箱にとどまらない自動クリーンアップ",
           content: [
             "いっぱいになりつつあるディスクにとって、ごみ箱は数ある項目の1つにすぎません。システム キャッシュ、ブラウザーのキャッシュ、何か月も開いていないダウンロード、一時ファイルのほうが、ごみ箱より容量を食っていることもよくあります。標準機能では、こうした領域をそれぞれ別々に手入れしなければなりません。",
-            "だからこそ、Disk Mopの定期クリーンアップ（Scheduled Cleanup）は本当の意味で設定したら任せきりにできる答えになります。週次または月次のタスクを作っておけば、アプリがごみ箱を空にし、システム キャッシュを削除し、Chrome、Firefox、Edgeのブラウザー キャッシュを整理し、ダウンロード フォルダーの古いファイルまで一度にまとめて片付けます。高速化（Speed Up）機能を使えば同じクリーンアップをその場でワンクリック実行でき、システム ヘルス スコア（System Health Score）は全体の状態を一目で示してくれます。",
+            "だからこそ、Disk Mopの定期クリーンアップ（Scheduled Cleanup）は本当の意味で設定したら任せきりにできる答えになります。週次または月次のタスクを作っておけば、アプリがごみ箱を空にし、システム キャッシュを削除し、Chrome、Firefox、Edgeのブラウザー キャッシュを整理し、一時ファイルまで一度にまとめて片付けます。ダウンロード フォルダーには手を付けません。古いダウンロードはアプリの一覧から自分で選んで削除します。高速化（Speed Up）機能を使えば同じクリーンアップをその場でワンクリック実行でき、システム ヘルス スコア（System Health Score）は全体の状態を一目で示してくれます。",
             "Disk Mopは無料でダウンロードでき、機能を絞った状態で試せます。Pro版は買い切り19.90ドルの永続ライセンスです。Windows 10・11（64ビット）に加えて、macOS 12以降でも動作します。",
           ],
         },
@@ -1262,7 +1262,7 @@ export const autoEmptyRecycleBin: Article = {
             "毎週・毎月の全自動処理",
             "1クリック",
             "高",
-            "ごみ箱 ＋ ブラウザ・アプリキャッシュ ＋ ダウンロード",
+            "ごみ箱 ＋ ブラウザ・アプリキャッシュ ＋ 一時ファイル",
           ],
         ],
       },
@@ -1293,7 +1293,7 @@ export const autoEmptyRecycleBin: Article = {
       ],
       verdict: [
         "Windows 11でごみ箱を自動的に空にする方法は、大きく3つあります。ストレージ センサーは最も手軽で、経過日数を基準に動きます。タスク スケジューラは日時を細かく指定できますが、実行のたびにごみ箱を丸ごと空にします。サイズの上限を決める方法なら、ごみ箱があふれることはありません。ごみ箱そのものを使わない設定は、得られる容量に対してリスクが大きすぎます。",
-        "本当の悩みがごみ箱だけでなくディスク全体の空き容量なら、Disk Mopは3つの方法の先まで面倒を見てくれます。定期クリーンアップが毎週、ごみ箱を空にし、キャッシュと古いダウンロードもまとめて自動で整理します。買い切り19.90ドルで、ディスクは自分自身を手入れする仕組みに変わります。",
+        "本当の悩みがごみ箱だけでなくディスク全体の空き容量なら、Disk Mopは3つの方法の先まで面倒を見てくれます。定期クリーンアップが選んだ頻度で、ごみ箱を空にし、ブラウザーやアプリのキャッシュと一時ファイルもまとめて自動で整理します。買い切り19.90ドルで、ディスクは自分自身を手入れする仕組みに変わります。",
       ],
       ctaText: "Disk Mopでクリーンアップを自動化",
     },
