@@ -556,7 +556,7 @@
     "inlineCtaSubtitle": "DiskMop tự động quét, nhận diện và dọn an toàn bộ nhớ đệm ẩn, tàn dư của ứng dụng và rác hệ thống.",
     "downloadFor": "Tải miễn phí cho {os}",
     "downloadFree": "Tải miễn phí",
-    "trustFreeDeletions": "Bao gồm 3 lần xóa miễn phí",
+    "trustFreeDeletions": "Bao gồm dọn dẹp dùng thử miễn phí",
     "trustNoCard": "Không cần thẻ tín dụng",
     "trustSafe": "An toàn 100% và đã ký",
     "stickyBarTitle": "Tự động dọn dẹp và tăng tốc PC của bạn với DiskMop",
@@ -656,7 +656,7 @@
     "mediaJunk": "Video 4K và phương tiện trùng lặp",
     "msgJunk": "Bộ nhớ đệm phương tiện nhắn tin",
     "downloadButton": "Tải Disk Mop miễn phí",
-    "freeTrialTrust": "Bao gồm 3 lần xóa miễn phí · Không cần thẻ tín dụng · An toàn 100%",
+    "freeTrialTrust": "Bao gồm dọn dẹp dùng thử miễn phí · Không cần thẻ tín dụng · An toàn 100%",
     "sliderRelaxed": "30% (ít)",
     "sliderWarning": "75% (gần giới hạn)",
     "sliderCritical": "90%+ (nghiêm trọng)",
@@ -680,7 +680,7 @@
     "faqQ2": "Những tệp nào chiếm nhiều dung lượng ổ đĩa ẩn nhất?",
     "faqA2": "Nhật ký cập nhật Windows (WinSxS), bộ nhớ đệm trình duyệt, bộ nhớ đệm shader tạo trước của Steam, thư mục AppData mồ côi và phương tiện của ứng dụng nhắn tin (WhatsApp, Discord, Telegram) chiếm tới 80% đồ lộn xộn ẩn.",
     "faqQ3": "Dọn dẹp bằng Disk Mop có hoàn toàn an toàn không?",
-    "faqA3": "Có. Disk Mop chạy hoàn toàn cục bộ và không thu thập dữ liệu cá nhân. Nó chỉ nhắm tới bộ nhớ đệm có thể tạo lại, tệp nhật ký và tàn dư mồ côi, với kiến trúc đặt an toàn lên hàng đầu. Bạn có 3 lần xóa miễn phí cho mỗi thiết bị để kiểm chứng."
+    "faqA3": "Có. Disk Mop chạy hoàn toàn cục bộ và không thu thập dữ liệu cá nhân. Nó chỉ nhắm tới bộ nhớ đệm có thể tạo lại, tệp nhật ký và tàn dư mồ côi, với kiến trúc đặt an toàn lên hàng đầu. Bạn được dọn dẹp dùng thử miễn phí trên mỗi thiết bị để kiểm chứng."
   },
   "login": {
     "title": "Đăng nhập vào Disk Mop",

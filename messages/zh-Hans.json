@@ -549,7 +549,7 @@
     "inlineCtaSubtitle": "DiskMop 会自动扫描、识别并安全清理隐藏的缓存、应用残留和系统垃圾。",
     "downloadFor": "免费下载 {os} 版",
     "downloadFree": "免费下载",
-    "trustFreeDeletions": "含 3 次免费删除",
+    "trustFreeDeletions": "含免费试用清理",
     "trustNoCard": "无需信用卡",
     "trustSafe": "100% 安全并已签名",
     "stickyBarTitle": "用 DiskMop 自动清理并加速你的电脑",
@@ -649,7 +649,7 @@
     "mediaJunk": "4K 视频和重复媒体",
     "msgJunk": "聊天媒体缓存",
     "downloadButton": "免费下载 Disk Mop",
-    "freeTrialTrust": "含 3 次免费删除 · 无需信用卡 · 100% 安全",
+    "freeTrialTrust": "含免费试用清理 · 无需信用卡 · 100% 安全",
     "sliderRelaxed": "30%（轻度）",
     "sliderWarning": "75%（接近上限）",
     "sliderCritical": "90%+（危急）",
@@ -673,7 +673,7 @@
     "faqQ2": "哪些文件占用的隐藏磁盘空间最多？",
     "faqA2": "Windows 更新日志（WinSxS）、浏览器缓存、Steam 着色器预缓存、孤立的 AppData 文件夹以及聊天应用媒体（WhatsApp、Discord、Telegram）占了隐藏杂物的多达 80%。",
     "faqQ3": "用 Disk Mop 清理完全安全吗？",
-    "faqA3": "安全。Disk Mop 完全在本地运行，不收集个人数据。它以安全优先的架构，只处理可重新生成的缓存、日志文件和孤立残留。每台设备有 3 次免费删除，供你验证。"
+    "faqA3": "安全。Disk Mop 完全在本地运行，不收集个人数据。它以安全优先的架构，只处理可重新生成的缓存、日志文件和孤立残留。每台设备都可免费试用清理，供你验证。"
   },
   "login": {
     "title": "登录 Disk Mop",

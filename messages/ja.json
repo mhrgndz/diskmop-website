@@ -568,7 +568,7 @@
     "inlineCtaSubtitle": "DiskMopが隠れたキャッシュ、アンインストール後の残りファイル、不要なシステムファイルを自動検出して安全に削除します。",
     "downloadFor": "{os}版を無料ダウンロード",
     "downloadFree": "無料ダウンロード",
-    "trustFreeDeletions": "3回分の無料削除付き",
+    "trustFreeDeletions": "無料のお試しクリーンアップ付き",
     "trustNoCard": "クレジットカード不要",
     "trustSafe": "100% 安全・署名済み",
     "stickyBarTitle": "DiskMop でシステムを自動的にクリーンアップして高速化",
@@ -718,7 +718,7 @@
     "mediaJunk": "4K動画＆類似・重複写真",
     "msgJunk": "メッセージアプリのメディアキャッシュ",
     "downloadButton": "Disk Mopを無料でダウンロード",
-    "freeTrialTrust": "3回分の無料ファイル削除機能付き · クレジットカード不要 · 100%安全",
+    "freeTrialTrust": "無料のお試しクリーンアップ付き · クレジットカード不要 · 100%安全",
     "sliderRelaxed": "30% (余裕)",
     "sliderWarning": "75% (警戒域)",
     "sliderCritical": "90%+ (危険)",
@@ -742,7 +742,7 @@
     "faqQ2": "どのようなファイルが無意識にディスクを圧迫していますか？",
     "faqA2": "Windows更新プログラムの残骸（WinSxS）、ブラウザキャッシュ、Steamシェーダー事前キャッシュ、孤立したAppDataフォルダー、通信アプリのメディアが最大80%を占めます。",
     "faqQ3": "Disk Mopでのクリーンアップは安全ですか？",
-    "faqA3": "はい。Disk Mopは完全ローカルで動作し、個人データを収集しません。安全に再生成可能なキャッシュのみを対象とします。無料の3回削除機能で実際にお試しいただけます。"
+    "faqA3": "はい。Disk Mopは完全ローカルで動作し、個人データを収集しません。安全に再生成可能なキャッシュのみを対象とします。無料のクリーンアップ体験で実際にお試しいただけます。"
   },
   "login": {
     "title": "Sign in to Disk Mop",

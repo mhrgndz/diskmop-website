@@ -552,7 +552,7 @@
     "inlineCtaSubtitle": "DiskMop scanează, identifică și curăță automat și în siguranță memoria cache ascunsă, resturile aplicațiilor și gunoiul de sistem.",
     "downloadFor": "Descarcă gratuit pentru {os}",
     "downloadFree": "Descarcă gratuit",
-    "trustFreeDeletions": "3 ștergeri gratuite incluse",
+    "trustFreeDeletions": "Curățare de probă gratuită inclusă",
     "trustNoCard": "Nu e nevoie de card",
     "trustSafe": "100% sigur și semnat",
     "stickyBarTitle": "Curăță și accelerează-ți PC-ul automat cu DiskMop",
@@ -652,7 +652,7 @@
     "mediaJunk": "Videoclipuri 4K și media duplicată",
     "msgJunk": "Cache media din aplicații de mesagerie",
     "downloadButton": "Descarcă Disk Mop gratuit",
-    "freeTrialTrust": "3 ștergeri gratuite incluse · Nu e nevoie de card · 100% sigur",
+    "freeTrialTrust": "Curățare de probă gratuită inclusă · Nu e nevoie de card · 100% sigur",
     "sliderRelaxed": "30% (redus)",
     "sliderWarning": "75% (aproape de limită)",
     "sliderCritical": "90%+ (critic)",
@@ -676,7 +676,7 @@
     "faqQ2": "Ce fișiere consumă cel mai mult spațiu ascuns pe disc?",
     "faqA2": "Jurnalele de actualizare Windows (WinSxS), cache-urile browserelor, pre-cache-ul shaderelor Steam, folderele AppData orfane și media din aplicațiile de mesagerie (WhatsApp, Discord, Telegram) reprezintă până la 80% din dezordinea ascunsă.",
     "faqQ3": "Este curățarea cu Disk Mop complet sigură?",
-    "faqA3": "Da. Disk Mop rulează strict local, fără să colecteze date personale. Vizează doar cache-uri reproductibile, fișiere de jurnal și resturi orfane, cu o arhitectură care pune siguranța pe primul loc. Primești 3 ștergeri gratuite pe dispozitiv ca să verifici."
+    "faqA3": "Da. Disk Mop rulează strict local, fără să colecteze date personale. Vizează doar cache-uri reproductibile, fișiere de jurnal și resturi orfane, cu o arhitectură care pune siguranța pe primul loc. Primești o curățare de probă gratuită pe dispozitiv ca să verifici."
   },
   "login": {
     "title": "Autentifică-te în Disk Mop",

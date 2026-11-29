@@ -556,7 +556,7 @@
     "inlineCtaSubtitle": "DiskMop automatycznie skanuje, rozpoznaje i bezpiecznie czyści ukrytą pamięć podręczną, pozostałości po aplikacjach i systemowe śmieci.",
     "downloadFor": "Pobierz za darmo dla {os}",
     "downloadFree": "Pobierz za darmo",
-    "trustFreeDeletions": "W zestawie 3 bezpłatne usunięcia",
+    "trustFreeDeletions": "W zestawie bezpłatne czyszczenie próbne",
     "trustNoCard": "Karta kredytowa niepotrzebna",
     "trustSafe": "W 100% bezpieczny i podpisany",
     "stickyBarTitle": "Czyść i przyspieszaj komputer automatycznie z DiskMop",
@@ -656,7 +656,7 @@
     "mediaJunk": "Filmy 4K i zduplikowane multimedia",
     "msgJunk": "Pamięć podręczna multimediów z komunikatorów",
     "downloadButton": "Pobierz Disk Mop za darmo",
-    "freeTrialTrust": "W zestawie 3 bezpłatne usunięcia · Karta kredytowa niepotrzebna · W 100% bezpieczny",
+    "freeTrialTrust": "W zestawie bezpłatne czyszczenie próbne · Karta kredytowa niepotrzebna · W 100% bezpieczny",
     "sliderRelaxed": "30% (mało)",
     "sliderWarning": "75% (blisko limitu)",
     "sliderCritical": "90%+ (krytycznie)",
@@ -680,7 +680,7 @@
     "faqQ2": "Które pliki zajmują najwięcej ukrytego miejsca na dysku?",
     "faqA2": "Dzienniki aktualizacji Windows (WinSxS), pamięć podręczna przeglądarek, wstępna pamięć podręczna shaderów Steam, osierocone foldery AppData i multimedia z komunikatorów (WhatsApp, Discord, Telegram) odpowiadają za nawet 80% ukrytego bałaganu.",
     "faqQ3": "Czy czyszczenie z Disk Mop jest całkowicie bezpieczne?",
-    "faqA3": "Tak. Disk Mop działa wyłącznie lokalnie, bez zbierania danych osobowych. Dotyczy tylko pamięci podręcznej, plików dziennika i osieroconych pozostałości, które można odtworzyć, w architekturze stawiającej bezpieczeństwo na pierwszym miejscu. Na każde urządzenie przysługują 3 bezpłatne usunięcia na próbę."
+    "faqA3": "Tak. Disk Mop działa wyłącznie lokalnie, bez zbierania danych osobowych. Dotyczy tylko pamięci podręcznej, plików dziennika i osieroconych pozostałości, które można odtworzyć, w architekturze stawiającej bezpieczeństwo na pierwszym miejscu. Na każdym urządzeniu przysługuje bezpłatne czyszczenie na próbę."
   },
   "login": {
     "title": "Zaloguj się do Disk Mop",

@@ -568,7 +568,7 @@
     "inlineCtaSubtitle": "DiskMop; gizli önbellekleri, kaldırılan uygulama artıklarını ve sistem çöplerini otomatik bulur ve güvenle temizler.",
     "downloadFor": "{os} için Ücretsiz İndir",
     "downloadFree": "Ücretsiz İndir",
-    "trustFreeDeletions": "3 ücretsiz silme hakkı dahil",
+    "trustFreeDeletions": "Ücretsiz deneme temizliği dahil",
     "trustNoCard": "Kredi kartı gerekmez",
     "trustSafe": "%100 Güvenli & İmzalı",
     "stickyBarTitle": "DiskMop ile sisteminizi otomatik temizleyin ve hızlandırın",
@@ -718,7 +718,7 @@
     "mediaJunk": "4K Video & Benzer Fotoğraflar",
     "msgJunk": "Mesajlaşma Önbelleği (WhatsApp/Discord)",
     "downloadButton": "Disk Mop'u Ücretsiz İndir",
-    "freeTrialTrust": "3 ücretsiz silme hakkı dahil · Kredi kartı gerekmez · %100 Güvenli",
+    "freeTrialTrust": "Ücretsiz deneme temizliği dahil · Kredi kartı gerekmez · %100 Güvenli",
     "sliderRelaxed": "%30 (Ferah)",
     "sliderWarning": "%75 (Sınır)",
     "sliderCritical": "%90+ (Kritik)",
@@ -742,7 +742,7 @@
     "faqQ2": "En çok hangi dosyalar gizlice yer kaplar?",
     "faqA2": "Windows güncelleme artıkları (WinSxS), tarayıcı önbellekleri, Steam shader önbelleği, kaldırılan uygulamaların AppData artıkları ve mesajlaşma önbellekleri (WhatsApp, Discord) en büyük gizli yer tüketicileridir.",
     "faqQ3": "Disk Mop temizliği güvenli midir?",
-    "faqA3": "Evet. Disk Mop yerel olarak çalışır, kişisel verilerinizi toplamaz ve yalnızca işletim sisteminin güvenle yeniden oluşturabileceği önbellekleri ve artık dosyaları hedefler. Cihaz başına 3 ücretsiz silme hakkı ile güvenle test edebilirsiniz."
+    "faqA3": "Evet. Disk Mop yerel olarak çalışır, kişisel verilerinizi toplamaz ve yalnızca işletim sisteminin güvenle yeniden oluşturabileceği önbellekleri ve artık dosyaları hedefler. Her cihazda ücretsiz deneme temizliği ile güvenle test edebilirsiniz."
   },
   "login": {
     "title": "Disk Mop'a Giriş Yap",

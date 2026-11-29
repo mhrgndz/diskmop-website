@@ -556,7 +556,7 @@
     "inlineCtaSubtitle": "DiskMop otomatis memindai, mengenali, dan membersihkan dengan aman cache tersembunyi, sisa aplikasi, dan sampah sistem.",
     "downloadFor": "Unduh Gratis untuk {os}",
     "downloadFree": "Unduh Gratis",
-    "trustFreeDeletions": "Termasuk 3 penghapusan gratis",
+    "trustFreeDeletions": "Termasuk pembersihan percobaan gratis",
     "trustNoCard": "Tanpa kartu kredit",
     "trustSafe": "100% Aman & Bertanda Tangan",
     "stickyBarTitle": "Bersihkan dan percepat PC Anda secara otomatis dengan DiskMop",
@@ -656,7 +656,7 @@
     "mediaJunk": "Video 4K & Media Duplikat",
     "msgJunk": "Cache Media Pesan",
     "downloadButton": "Unduh Disk Mop Gratis",
-    "freeTrialTrust": "Termasuk 3 penghapusan gratis · Tanpa kartu kredit · 100% Aman",
+    "freeTrialTrust": "Termasuk pembersihan percobaan gratis · Tanpa kartu kredit · 100% Aman",
     "sliderRelaxed": "30% (Ringan)",
     "sliderWarning": "75% (Hampir Penuh)",
     "sliderCritical": "90%+ (Kritis)",
@@ -680,7 +680,7 @@
     "faqQ2": "File apa yang paling banyak memakan ruang disk tersembunyi?",
     "faqA2": "Log pembaruan Windows (WinSxS), cache browser, pra-cache shader Steam, folder AppData yatim, dan media aplikasi pesan (WhatsApp, Discord, Telegram) menyumbang hingga 80% sampah tersembunyi.",
     "faqQ3": "Apakah membersihkan dengan Disk Mop benar-benar aman?",
-    "faqA3": "Ya. Disk Mop berjalan sepenuhnya lokal tanpa mengumpulkan data pribadi. Aplikasi ini hanya menyasar cache yang bisa dibuat ulang, file log, dan sisa yatim dengan arsitektur yang mengutamakan keamanan. Anda mendapat 3 penghapusan gratis per perangkat untuk mencobanya."
+    "faqA3": "Ya. Disk Mop berjalan sepenuhnya lokal tanpa mengumpulkan data pribadi. Aplikasi ini hanya menyasar cache yang bisa dibuat ulang, file log, dan sisa yatim dengan arsitektur yang mengutamakan keamanan. Anda mendapat pembersihan percobaan gratis di setiap perangkat untuk mencobanya."
   },
   "login": {
     "title": "Masuk ke Disk Mop",

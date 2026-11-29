@@ -568,7 +568,7 @@
     "inlineCtaSubtitle": "DiskMop automatically scans, identifies, and safely cleans hidden caches, app leftovers, and system junk.",
     "downloadFor": "Download Free for {os}",
     "downloadFree": "Download Free",
-    "trustFreeDeletions": "3 free deletions included",
+    "trustFreeDeletions": "Free trial cleaning included",
     "trustNoCard": "No credit card required",
     "trustSafe": "100% Safe & Signed",
     "stickyBarTitle": "Clean and speed up your PC automatically with DiskMop",
@@ -718,7 +718,7 @@
     "mediaJunk": "4K Videos & Duplicate Media",
     "msgJunk": "Messaging Media Caches",
     "downloadButton": "Download Disk Mop Free",
-    "freeTrialTrust": "3 free deletions included · No credit card required · 100% Safe",
+    "freeTrialTrust": "Free trial cleaning included · No credit card required · 100% Safe",
     "sliderRelaxed": "30% (Light)",
     "sliderWarning": "75% (Near Limit)",
     "sliderCritical": "90%+ (Critical)",
@@ -742,7 +742,7 @@
     "faqQ2": "Which files consume the most hidden disk space?",
     "faqA2": "Windows update logs (WinSxS), browser caches, Steam shader pre-caching, orphaned AppData folders, and messaging app media (WhatsApp, Discord, Telegram) account for up to 80% of hidden clutter.",
     "faqQ3": "Is cleaning with Disk Mop completely safe?",
-    "faqA3": "Yes. Disk Mop runs strictly locally without collecting personal data. It targets only reproducible caches, log files, and orphaned leftovers with a safety-first architecture. You get 3 free deletions per device to verify."
+    "faqA3": "Yes. Disk Mop runs strictly locally without collecting personal data. It targets only reproducible caches, log files, and orphaned leftovers with a safety-first architecture. Every device gets a free trial cleaning to verify."
   },
   "login": {
     "title": "Sign in to Disk Mop",

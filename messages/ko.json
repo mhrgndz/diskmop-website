@@ -552,7 +552,7 @@
     "inlineCtaSubtitle": "DiskMop이 숨은 캐시, 앱 잔여 파일, 시스템 쓰레기를 자동으로 스캔하고 식별해 안전하게 정리합니다.",
     "downloadFor": "{os}용 무료 다운로드",
     "downloadFree": "무료 다운로드",
-    "trustFreeDeletions": "무료 삭제 3회 포함",
+    "trustFreeDeletions": "무료 체험 정리 포함",
     "trustNoCard": "신용카드 불필요",
     "trustSafe": "100% 안전 및 서명 완료",
     "stickyBarTitle": "DiskMop으로 PC를 자동으로 정리하고 빠르게 만드세요",
@@ -652,7 +652,7 @@
     "mediaJunk": "4K 동영상 및 중복 미디어",
     "msgJunk": "메신저 미디어 캐시",
     "downloadButton": "Disk Mop 무료 다운로드",
-    "freeTrialTrust": "무료 삭제 3회 포함 · 신용카드 불필요 · 100% 안전",
+    "freeTrialTrust": "무료 체험 정리 포함 · 신용카드 불필요 · 100% 안전",
     "sliderRelaxed": "30% (여유)",
     "sliderWarning": "75% (한계 근접)",
     "sliderCritical": "90%+ (위험)",
@@ -676,7 +676,7 @@
     "faqQ2": "숨은 디스크 공간을 가장 많이 차지하는 파일은 무엇인가요?",
     "faqA2": "Windows 업데이트 로그(WinSxS), 브라우저 캐시, Steam 셰이더 사전 캐시, 고아 AppData 폴더, 메신저 앱 미디어(WhatsApp, Discord, Telegram)가 숨은 잡동사니의 최대 80%를 차지합니다.",
     "faqQ3": "Disk Mop으로 정리하는 것은 완전히 안전한가요?",
-    "faqA3": "네. Disk Mop은 개인 데이터를 수집하지 않고 철저히 로컬에서 실행됩니다. 안전을 최우선으로 한 구조로 다시 만들어질 수 있는 캐시, 로그 파일, 고아 잔여 파일만 대상으로 합니다. 확인용으로 기기당 무료 삭제 3회가 제공됩니다."
+    "faqA3": "네. Disk Mop은 개인 데이터를 수집하지 않고 철저히 로컬에서 실행됩니다. 안전을 최우선으로 한 구조로 다시 만들어질 수 있는 캐시, 로그 파일, 고아 잔여 파일만 대상으로 합니다. 확인용으로 기기마다 무료 체험 정리가 제공됩니다."
   },
   "login": {
     "title": "Disk Mop 로그인",

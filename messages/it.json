@@ -568,7 +568,7 @@
     "inlineCtaSubtitle": "DiskMop scansiona, individua e pulisce in sicurezza cache nascoste, residui di app e file spazzatura di sistema.",
     "downloadFor": "Scarica gratis per {os}",
     "downloadFree": "Scarica gratis",
-    "trustFreeDeletions": "3 eliminazioni gratuite incluse",
+    "trustFreeDeletions": "Pulizia di prova gratuita inclusa",
     "trustNoCard": "Nessuna carta richiesta",
     "trustSafe": "100% Sicuro e firmato",
     "stickyBarTitle": "Pulisci e velocizza il tuo sistema automaticamente con DiskMop",
@@ -718,7 +718,7 @@
     "mediaJunk": "Video 4K e file multimediali doppi",
     "msgJunk": "Cache multimediale di messaggistica",
     "downloadButton": "Scarica Disk Mop gratis",
-    "freeTrialTrust": "3 eliminazioni gratuite incluse · Nessuna carta richiesta · 100% Sicuro",
+    "freeTrialTrust": "Pulizia di prova gratuita inclusa · Nessuna carta richiesta · 100% Sicuro",
     "sliderRelaxed": "30% (Ottimale)",
     "sliderWarning": "75% (Limite)",
     "sliderCritical": "90%+ (Critico)",
@@ -742,7 +742,7 @@
     "faqQ2": "Quali file consumano più spazio di nascosto?",
     "faqA2": "Le cartelle degli aggiornamenti Windows (WinSxS), le cache dei browser, gli shader precompilati di Steam, i residui in AppData e i media delle chat rappresentano fino all'80% dei file inutili.",
     "faqQ3": "La pulizia con Disk Mop è sicura?",
-    "faqA3": "Sì. Disk Mop opera al 100% in locale senza raccogliere dati personali. Rimuove unicamente cache rigenerabili e residui orfani con 3 eliminazioni gratuite di prova."
+    "faqA3": "Sì. Disk Mop opera al 100% in locale senza raccogliere dati personali. Rimuove unicamente cache rigenerabili e residui orfani con una pulizia di prova gratuita."
   },
   "login": {
     "title": "Sign in to Disk Mop",

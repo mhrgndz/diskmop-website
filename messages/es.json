@@ -568,7 +568,7 @@
     "inlineCtaSubtitle": "DiskMop analiza, identifica y elimina de forma segura cachés ocultas, restos de apps y archivos basura del sistema.",
     "downloadFor": "Descarga gratis para {os}",
     "downloadFree": "Descargar gratis",
-    "trustFreeDeletions": "3 eliminaciones gratuitas incluidas",
+    "trustFreeDeletions": "Limpieza de prueba gratuita incluida",
     "trustNoCard": "Sin tarjeta de crédito",
     "trustSafe": "100% Seguro y firmado",
     "stickyBarTitle": "Limpia y acelera tu equipo automáticamente con DiskMop",
@@ -718,7 +718,7 @@
     "mediaJunk": "Vídeos 4K y fotos duplicadas",
     "msgJunk": "Cachés de apps de mensajería",
     "downloadButton": "Descargar Disk Mop gratis",
-    "freeTrialTrust": "3 eliminaciones gratuitas incluidas · Sin tarjeta de crédito · 100% Seguro",
+    "freeTrialTrust": "Limpieza de prueba gratuita incluida · Sin tarjeta de crédito · 100% Seguro",
     "sliderRelaxed": "30% (Despejado)",
     "sliderWarning": "75% (Límite)",
     "sliderCritical": "90%+ (Crítico)",
@@ -742,7 +742,7 @@
     "faqQ2": "¿Qué archivos ocupan más espacio sin que te des cuenta?",
     "faqA2": "Las carpetas de actualización de Windows (WinSxS), cachés de navegadores, shaders precacheados de Steam, carpetas AppData huérfanas y multimedia de mensajería suman hasta el 80% de la basura.",
     "faqQ3": "¿Es seguro limpiar con Disk Mop?",
-    "faqA3": "Sí. Disk Mop funciona de forma 100% local sin recopilar datos personales. Solo elimina elementos temporales reproducibles. Tienes 3 eliminaciones gratis para comprobarlo."
+    "faqA3": "Sí. Disk Mop funciona de forma 100% local sin recopilar datos personales. Solo elimina elementos temporales reproducibles. Puedes probar una limpieza gratuita para comprobarlo."
   },
   "login": {
     "title": "Sign in to Disk Mop",

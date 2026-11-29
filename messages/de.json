@@ -568,7 +568,7 @@
     "inlineCtaSubtitle": "DiskMop scannt, identifiziert und bereinigt versteckte Caches, App-Reste und Systemmüll automatisch und sicher.",
     "downloadFor": "Kostenlos für {os} herunterladen",
     "downloadFree": "Kostenlos herunterladen",
-    "trustFreeDeletions": "3 kostenlose Löschungen inklusive",
+    "trustFreeDeletions": "Kostenlose Test-Bereinigung inklusive",
     "trustNoCard": "Keine Kreditkarte erforderlich",
     "trustSafe": "100% Sicher & Signiert",
     "stickyBarTitle": "Bereinigen und beschleunigen Sie Ihr System automatisch mit DiskMop",
@@ -718,7 +718,7 @@
     "mediaJunk": "4K-Videos & doppelte Medien",
     "msgJunk": "Messenger-Medien-Caches",
     "downloadButton": "Disk Mop kostenlos herunterladen",
-    "freeTrialTrust": "3 kostenlose Löschungen inklusive · Keine Kreditkarte nötig · 100% Sicher",
+    "freeTrialTrust": "Kostenlose Test-Bereinigung inklusive · Keine Kreditkarte nötig · 100% Sicher",
     "sliderRelaxed": "30% (Entspannt)",
     "sliderWarning": "75% (Grenzbereich)",
     "sliderCritical": "90%+ (Kritisch)",
@@ -742,7 +742,7 @@
     "faqQ2": "Welche Dateien verbrauchen heimlich den meisten Speicherplatz?",
     "faqA2": "Windows-Update-Dateien (WinSxS), Browser-Caches, Shader-Caches von Spielen, verwaiste AppData-Ordner und Medien in Messenger-Apps machen bis zu 80% des unsichtbaren Mülls aus.",
     "faqQ3": "Ist die Bereinigung mit Disk Mop sicher?",
-    "faqA3": "Ja. Disk Mop arbeitet vollständig lokal, sammelt keine personenbezogenen Daten und zielt nur auf regenerierbare Caches und verwaiste Reste ab. Sie erhalten 3 kostenlose Löschungen zum Testen."
+    "faqA3": "Ja. Disk Mop arbeitet vollständig lokal, sammelt keine personenbezogenen Daten und zielt nur auf regenerierbare Caches und verwaiste Reste ab. Auf jedem Gerät können Sie zum Testen kostenlos bereinigen."
   },
   "login": {
     "title": "Sign in to Disk Mop",

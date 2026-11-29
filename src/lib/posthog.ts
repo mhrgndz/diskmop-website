@@ -20,6 +20,12 @@ let client: PostHogLike | null = null;
 let loading = false;
 const waiting: Array<[string, Record<string, unknown>]> = [];
 
+/** Adreslerdeki müşteri oturum belirtecini "removed" ile değiştirir (başka değere dokunmaz). */
+export function scrubSecrets(value: unknown): unknown {
+  if (typeof value !== "string" || !value.includes("customer_session_token=")) return value;
+  return value.replace(/([?&]customer_session_token)=[^&#]*/g, "$1=removed");
+}
+
 function excluded(): boolean {
   const p = window.location.pathname;
   return p.startsWith("/admin") || p.startsWith("/myadmin");
@@ -40,6 +46,14 @@ export function startPosthog(): void {
         autocapture: false,
         disable_session_recording: true,
         disable_surveys: true,
+        // Polar'ın ödeme dönüş adresi müşteri oturum belirteci taşır (/success?...customer_session_token=...):
+        // olaya girmeden önce silinir, analitik verisinde kalmaz.
+        before_send: (event) => {
+          if (event?.properties) {
+            for (const key of Object.keys(event.properties)) event.properties[key] = scrubSecrets(event.properties[key]);
+          }
+          return event;
+        },
       });
       client = posthog;
       for (const [name, props] of waiting.splice(0)) posthog.capture(name, props);

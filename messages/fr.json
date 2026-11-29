@@ -568,7 +568,7 @@
     "inlineCtaSubtitle": "DiskMop analyse, identifie et nettoie en toute sécurité les caches cachés, restes d'applications et fichiers inutiles.",
     "downloadFor": "Télécharger gratuitement pour {os}",
     "downloadFree": "Télécharger gratuitement",
-    "trustFreeDeletions": "3 suppressions gratuites incluses",
+    "trustFreeDeletions": "Nettoyage d'essai gratuit inclus",
     "trustNoCard": "Aucune carte bancaire requise",
     "trustSafe": "100% Sûr et signé",
     "stickyBarTitle": "Nettoyez et accélérez votre système automatiquement avec DiskMop",
@@ -718,7 +718,7 @@
     "mediaJunk": "Vidéos 4K & médias en double",
     "msgJunk": "Caches médias de messageries",
     "downloadButton": "Télécharger Disk Mop gratuitement",
-    "freeTrialTrust": "3 suppressions gratuites incluses · Aucune carte requise · 100% Sûr",
+    "freeTrialTrust": "Nettoyage d'essai gratuit inclus · Aucune carte requise · 100% Sûr",
     "sliderRelaxed": "30% (Aéré)",
     "sliderWarning": "75% (Limite)",
     "sliderCritical": "90%+ (Critique)",
@@ -742,7 +742,7 @@
     "faqQ2": "Quels fichiers occupent le plus d'espace à votre insu ?",
     "faqA2": "Les journaux de mise à jour Windows (WinSxS), les caches web, les shaders Steam pré-compilés, les dossiers AppData orphelins et les médias de messagerie représentent jusqu'à 80% du désordre.",
     "faqQ3": "Le nettoyage avec Disk Mop est-il sans danger ?",
-    "faqA3": "Oui. Disk Mop s'exécute localement sans collecter de données privées. Il ne cible que des caches récréables et fichiers temporaires vérifiés. 3 suppressions gratuites vous permettent de tester."
+    "faqA3": "Oui. Disk Mop s'exécute localement sans collecter de données privées. Il ne cible que des caches récréables et fichiers temporaires vérifiés. Un nettoyage d'essai gratuit vous permet de tester."
   },
   "login": {
     "title": "Sign in to Disk Mop",
