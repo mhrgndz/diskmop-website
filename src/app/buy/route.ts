@@ -36,7 +36,9 @@ export async function GET(request: Request): Promise<Response> {
     );
 
   if (!token) {
-    return toLogin();
+    // Oturum şartı yok: giriş yapmayan ziyaretçi doğrudan Polar ödeme sayfasına gider
+    // (hesapsız alımı webhook zaten karşılıyor; e-postayı Polar sayfasında girer).
+    return redirectTo(await publicCheckoutUrl(request, locale, deviceId));
   }
 
   // GA4 purchase olayı (API webhook'u yollar) bu ziyaretçinin oturumuna bağlansın
@@ -67,6 +69,37 @@ export async function GET(request: Request): Promise<Response> {
     // Hata durumunda ana sayfadaki fiyat bölümüne dön
     return redirectTo(localeHref(locale, "/#pricing"));
   }
+}
+
+const POLAR_LOCALES = ["en", "tr", "de", "fr", "es", "it", "pt", "ja", "ko", "pl"];
+const FALLBACK_CHECKOUT =
+  "https://buy.polar.sh/polar_cl_wou91uXU3RSe6IFmESbfYGBKDyReZ3ZsK7k2r31u2Fq";
+
+/** Ülkenin parasıyla Polar ödeme bağlantısı (API fiyatından); API yanıt vermezse sabit bağlantı. */
+async function publicCheckoutUrl(
+  request: Request,
+  locale: string,
+  deviceId: string | undefined,
+): Promise<string> {
+  let base = FALLBACK_CHECKOUT;
+  let source = "fallback";
+  try {
+    const pricing = await apiCall<{ checkoutUrl?: string }>("/pricing", {
+      clientIp: clientAddressFrom(request.headers),
+      userAgent: request.headers.get("user-agent") || undefined,
+    });
+    if (pricing.checkoutUrl?.startsWith("https://")) {
+      base = pricing.checkoutUrl;
+      source = "api";
+    }
+  } catch {
+    // API yok → sabit bağlantı; ödeme asla bu yüzden engellenmez
+  }
+  const query: string[] = [];
+  if (POLAR_LOCALES.includes(locale)) query.push(`locale=${locale}`);
+  if (deviceId) query.push(`reference_id=${deviceId}`);
+  void capturePosthogServer("buy_redirect_polar", deviceId, { lang: locale, source });
+  return query.length ? `${base}${base.includes("?") ? "&" : "?"}${query.join("&")}` : base;
 }
 
 /** Uygulama cihazından geldiyse o cihazın kişisine, yoksa tek seferlik anonim kimliğe yazılır. */
