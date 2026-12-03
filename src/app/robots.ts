@@ -25,7 +25,8 @@ const AI_TARAYICILAR = [
 ];
 
 export default function robots(): MetadataRoute.Robots {
-  const yasak = ["/admin", "/myadmin/", "/api/", "/success"];
+  // /buy bir yönlendirme (Polar ödeme sayfasına gider): taranacak içerik değil, botlar her dilde tetikleyip ölçümü şişiriyordu
+  const yasak = ["/admin", "/myadmin/", "/api/", "/success", "/buy"];
 
   return {
     rules: [

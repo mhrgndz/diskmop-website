@@ -22,13 +22,20 @@ export async function GET(request: Request): Promise<Response> {
 
   const store = await cookies();
   const token = store.get(SESSION_COOKIE)?.value;
+  // Tarayıcı olmayan istemciler (arama motoru, yapay zekâ ve izleme botları) her dilin /buy?lang=xx bağlantısını
+  // gezer: 12-03'te "buy_page_opened web" günde 24-33'tü ve dillere neredeyse eşit dağılıyordu (4-4-4…), yani
+  // gerçek satın alma niyeti değil tarayıcı trafiğiydi. Botlar yönlendirilir ama ölçüme girmez.
+  const bot = isBotRequest(request);
   // /buy bir yönlendirme: tarayıcıda sayfa açılmadığı için olay sunucudan gider (beklenmez)
-  void capturePosthogServer("buy_page_opened", deviceId, {
-    client,
-    lang: locale,
-    signed_in: Boolean(token),
-    quantity,
-  });
+  if (!bot) {
+    void capturePosthogServer("buy_page_opened", deviceId, {
+      client,
+      lang: locale,
+      signed_in: Boolean(token),
+      quantity,
+      from_path: referrerPath(request),
+    });
+  }
   const back = `/buy?${url.searchParams.toString()}`;
   const toLogin = () =>
     redirectTo(
@@ -38,7 +45,7 @@ export async function GET(request: Request): Promise<Response> {
   if (!token) {
     // Oturum şartı yok: giriş yapmayan ziyaretçi doğrudan Polar ödeme sayfasına gider
     // (hesapsız alımı webhook zaten karşılıyor; e-postayı Polar sayfasında girer).
-    return redirectTo(await publicCheckoutUrl(request, locale, deviceId));
+    return redirectTo(await publicCheckoutUrl(request, locale, deviceId, bot));
   }
 
   // GA4 purchase olayı (API webhook'u yollar) bu ziyaretçinin oturumuna bağlansın
@@ -71,7 +78,30 @@ export async function GET(request: Request): Promise<Response> {
   }
 }
 
-const POLAR_LOCALES = ["en", "tr", "de", "fr", "es", "it", "pt", "ja", "ko", "pl"];
+const BOT_USER_AGENT =
+  /bot|crawl|spider|slurp|preview|headless|lighthouse|pingdom|uptime|monitor|python|curl|wget|java\/|go-http|axios|node-fetch|okhttp|libwww|facebookexternalhit|embedly|ahrefs|semrush|mj12|dataforseo|petalbot|bytespider/i;
+
+/** Tarayıcı olmayan istemci: kullanıcı aracısı yok ya da bilinen bir bot/araç adı taşıyor. */
+function isBotRequest(request: Request): boolean {
+  const agent = request.headers.get("user-agent") || "";
+  return agent === "" || BOT_USER_AGENT.test(agent);
+}
+
+/** Satın al düğmesine hangi sayfadan basıldı: yalnız kendi sitemizden gelen yönlendirmenin yolu (sorgu ve kişi bilgisi yok). */
+function referrerPath(request: Request): string | undefined {
+  const referer = request.headers.get("referer");
+  if (!referer) return undefined;
+  try {
+    const from = new URL(referer);
+    const self = new URL(request.url);
+    if (from.host !== self.host) return "external";
+    return from.pathname.slice(0, 80);
+  } catch {
+    return undefined;
+  }
+}
+
+const POLAR_LOCALES =["en", "tr", "de", "fr", "es", "it", "pt", "ja", "ko", "pl"];
 const FALLBACK_CHECKOUT =
   "https://buy.polar.sh/polar_cl_wou91uXU3RSe6IFmESbfYGBKDyReZ3ZsK7k2r31u2Fq";
 
@@ -80,6 +110,7 @@ async function publicCheckoutUrl(
   request: Request,
   locale: string,
   deviceId: string | undefined,
+  bot: boolean,
 ): Promise<string> {
   let base = FALLBACK_CHECKOUT;
   let source = "fallback";
@@ -98,7 +129,9 @@ async function publicCheckoutUrl(
   const query: string[] = [];
   if (POLAR_LOCALES.includes(locale)) query.push(`locale=${locale}`);
   if (deviceId) query.push(`reference_id=${deviceId}`);
-  void capturePosthogServer("buy_redirect_polar", deviceId, { lang: locale, source });
+  if (!bot) {
+    void capturePosthogServer("buy_redirect_polar", deviceId, { lang: locale, source });
+  }
   return query.length ? `${base}${base.includes("?") ? "&" : "?"}${query.join("&")}` : base;
 }
 

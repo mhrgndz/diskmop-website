@@ -126,6 +126,7 @@ export default async function AccountPage({ params }: Props) {
           </div>
           <a
             href={`/buy?lang=${locale}`}
+            rel="nofollow"
             className="inline-flex h-9 items-center rounded-xl bg-brand-500 px-4 text-sm font-medium text-white hover:bg-brand-600 transition-colors shadow-sm"
           >
             {t("buyMore")}
@@ -153,6 +154,7 @@ export default async function AccountPage({ params }: Props) {
               </p>
               <a
                 href={`/buy?lang=${locale}`}
+                rel="nofollow"
                 className="mt-4 inline-flex h-10 items-center rounded-xl bg-brand-500 px-4 text-sm font-medium text-white hover:bg-brand-600 transition-colors shadow-sm"
               >
                 {t("buyFirst")}

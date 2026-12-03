@@ -98,6 +98,7 @@ export function Pricing() {
           </p>
           <a
             href={`/buy?lang=${locale}`}
+            rel="nofollow"
             onClick={() => trackCheckout("pricing")}
             className="inline-flex min-h-[54px] items-center rounded-xl bg-white px-8 text-[17px] font-bold text-navy transition hover:brightness-95"
           >
