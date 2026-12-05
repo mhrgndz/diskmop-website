@@ -548,6 +548,8 @@
   "blog": {
     "title": "Blog",
     "subtitle": "Disk Mop'u rakipleriyle karşılaştırın. Hangisi sizin için en uygun?",
+    "metaTitle": "Disk Mop Blog: Disk Temizleme Rehberleri ve Karşılaştırmalar",
+    "metaDescription": "Windows, Mac, iPhone ve Android'de disk alanı açmak için adım adım rehberler ve Disk Mop'un diğer temizleyicilerle dürüst karşılaştırmaları.",
     "badge": "Karşılaştırmalar",
     "readMore": "Devamını Oku",
     "readingTime": "dk okuma",

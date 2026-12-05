@@ -1,15 +1,33 @@
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { useTranslations } from "next-intl";
 import { Navigation } from "@/components/navigation";
 import { Footer } from "@/components/footer";
 import type { Metadata } from "next";
 import { permanentRedirect } from "next/navigation";
 import { POLICY_LOCALES } from "@/lib/locales";
+import { alternatesFor, localeUrl, socialFor } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy — Disk Mop",
-  description: "Disk Mop Privacy Policy. Learn how we handle your data.",
-};
+/**
+ * Her dilin kendi başlığı, açıklaması ve canonical'ı. Eskiden başlık her dilde İngilizceydi ve canonical yoktu:
+ * Search Console de/fr gizlilik sayfalarını "kullanıcı tarafından seçilen standart sayfa olmadan kopya" saydı.
+ */
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  if (!POLICY_LOCALES.includes(locale)) return { alternates: { canonical: localeUrl("en", "/privacy") } };
+  const t = await getTranslations({ locale, namespace: "privacy" });
+  const title = `${t("title")} — Disk Mop`;
+  const description = t("sections.overview.content").replace(/s+/g, " ").trim().slice(0, 155);
+  return {
+    title,
+    description,
+    alternates: alternatesFor(locale, "/privacy", POLICY_LOCALES),
+    ...socialFor({ locale, path: "/privacy", title, description }),
+  };
+}
 
 function PrivacyContent() {
   const t = useTranslations("privacy");

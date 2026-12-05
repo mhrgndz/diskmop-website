@@ -532,6 +532,8 @@
   "blog": {
     "title": "المدونة",
     "subtitle": "قارن Disk Mop بمنافسيه. اعرف أيّها يناسبك.",
+    "metaTitle": "مدونة Disk Mop: أدلة تنظيف القرص ومقارنات",
+    "metaDescription": "أدلة خطوة بخطوة لتحرير مساحة القرص على Windows وMac وiPhone وAndroid، ومقارنات صريحة بين Disk Mop وأدوات التنظيف الأخرى.",
     "badge": "مقارنات",
     "readMore": "اقرأ المزيد",
     "readingTime": "دقائق قراءة",

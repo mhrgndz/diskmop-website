@@ -536,6 +536,8 @@
   "blog": {
     "title": "Blog",
     "subtitle": "Porównaj Disk Mop z konkurencją. Dowiedz się, które rozwiązanie jest dla Ciebie.",
+    "metaTitle": "Blog Disk Mop: poradniki czyszczenia dysku i porównania",
+    "metaDescription": "Poradniki krok po kroku, jak zwolnić miejsce w Windows, Mac, iPhonie i Androidzie, oraz uczciwe porównania Disk Mop z innymi czyszczarkami.",
     "badge": "Porównania",
     "readMore": "Czytaj dalej",
     "readingTime": "min czytania",

@@ -532,6 +532,8 @@
   "blog": {
     "title": "Blog",
     "subtitle": "Compară Disk Mop cu concurenții. Află care ți se potrivește.",
+    "metaTitle": "Blogul Disk Mop: ghiduri de curățare a discului și comparații",
+    "metaDescription": "Ghiduri pas cu pas pentru a elibera spațiu pe Windows, Mac, iPhone și Android, plus comparații sincere ale Disk Mop cu alte aplicații de curățare.",
     "badge": "Comparații",
     "readMore": "Citește mai mult",
     "readingTime": "min de citit",

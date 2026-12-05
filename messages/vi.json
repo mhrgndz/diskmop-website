@@ -536,6 +536,8 @@
   "blog": {
     "title": "Blog",
     "subtitle": "So sánh Disk Mop với các đối thủ. Tìm xem cái nào phù hợp với bạn.",
+    "metaTitle": "Blog Disk Mop: hướng dẫn dọn ổ đĩa và so sánh",
+    "metaDescription": "Hướng dẫn từng bước để giải phóng dung lượng trên Windows, Mac, iPhone và Android, cùng các so sánh trung thực giữa Disk Mop và những công cụ dọn dẹp khác.",
     "badge": "So sánh",
     "readMore": "Đọc thêm",
     "readingTime": "phút đọc",

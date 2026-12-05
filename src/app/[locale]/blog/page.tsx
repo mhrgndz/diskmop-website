@@ -14,8 +14,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "blog" });
-  const title = `${t("title")} — Disk Mop`;
-  const description = t("subtitle");
+  // Eskiden başlık yalnızca "Blog — Disk Mop"du ve açıklama "Karşılaştırmalar"ı anlatıyordu: 91 makalelik rehber blogunu tarif etmiyordu.
+  const title = t("metaTitle");
+  const description = t("metaDescription");
 
   return {
     title,
@@ -67,7 +68,7 @@ export default async function BlogPage({
               {t("title")}
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              {t("subtitle")}
+              {t("metaDescription")}
             </p>
           </div>
         </section>

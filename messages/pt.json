@@ -548,6 +548,8 @@
   "blog": {
     "title": "Blog",
     "subtitle": "Compare o Disk Mop com seus concorrentes. Descubra qual é o ideal para você.",
+    "metaTitle": "Blog do Disk Mop: guias de limpeza de disco e comparações",
+    "metaDescription": "Guias passo a passo para liberar espaço no Windows, Mac, iPhone e Android, e comparações honestas do Disk Mop com outros limpadores.",
     "badge": "Comparações",
     "readMore": "Leia Mais",
     "readingTime": "min de leitura",

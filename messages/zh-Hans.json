@@ -529,6 +529,8 @@
   "blog": {
     "title": "博客",
     "subtitle": "将 Disk Mop 与竞品对比，找到最适合你的那一款。",
+    "metaTitle": "Disk Mop 博客：磁盘清理指南与对比",
+    "metaDescription": "在 Windows、Mac、iPhone 和 Android 上释放存储空间的分步指南，以及 Disk Mop 与其他清理工具的坦诚对比。",
     "badge": "对比",
     "readMore": "阅读更多",
     "readingTime": "分钟阅读",

@@ -532,6 +532,8 @@
   "blog": {
     "title": "블로그",
     "subtitle": "Disk Mop을 경쟁 제품과 비교해 보세요. 나에게 맞는 제품을 찾아 보세요.",
+    "metaTitle": "Disk Mop 블로그: 디스크 정리 가이드와 비교",
+    "metaDescription": "Windows, Mac, iPhone, Android에서 저장 공간을 확보하는 단계별 가이드와 Disk Mop를 다른 정리 도구와 솔직하게 비교한 글.",
     "badge": "비교",
     "readMore": "더 읽기",
     "readingTime": "분 소요",

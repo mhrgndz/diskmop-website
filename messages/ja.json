@@ -548,6 +548,8 @@
   "blog": {
     "title": "ブログ",
     "subtitle": "Disk Mopと競合製品を比較しましょう。あなたに最適な製品を見つけてください。",
+    "metaTitle": "Disk Mop ブログ：ディスク整理ガイドと比較",
+    "metaDescription": "Windows・Mac・iPhone・Android の空き容量を増やす手順ガイドと、Disk Mop と他のクリーナーの率直な比較。",
     "badge": "比較",
     "readMore": "続きを読む",
     "readingTime": "分で読めます",
