@@ -12,7 +12,7 @@
  * ucu yok; elle yazılan numara bayatlıyordu). Yedekler yine de zaman zaman güncellenmeli.
  */
 export const APP_VERSIONS = {
-  windows: "1.1.32",
+  windows: "1.1.33",
   mac: "1.1.17",
   ios: "1.1.11",
 } as const;
