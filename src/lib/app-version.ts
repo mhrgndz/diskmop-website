@@ -13,7 +13,7 @@
  */
 export const APP_VERSIONS = {
   windows: "1.1.34",
-  mac: "1.1.17",
+  mac: "1.1.18",
   ios: "1.1.11",
 } as const;
 
