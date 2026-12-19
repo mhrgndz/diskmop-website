@@ -40,7 +40,7 @@ function getProductLinks(locale: string): FooterLink[] {
 }
 
 const companyLinks: FooterLink[] = [
-  { labelKey: "company.contact", href: "mailto:diskmopdev@gmail.com" },
+  { labelKey: "company.contact", href: "mailto:support@diskmop.com" },
 ];
 
 function getLegalLinks(locale: string): FooterLink[] {
@@ -52,7 +52,7 @@ function getLegalLinks(locale: string): FooterLink[] {
 }
 
 const supportLinks: FooterLink[] = [
-  { labelKey: "support.email", href: "mailto:diskmopdev@gmail.com" },
+  { labelKey: "support.email", href: "mailto:support@diskmop.com" },
 ];
 
 // github.com/diskmop 404 veriyor (2026-09-04 doğrulandı) — kaldırıldı.
@@ -64,7 +64,7 @@ const socialLinks: SocialLink[] = [
     icon: Instagram,
   },
   { label: "Twitter", href: "https://twitter.com/diskmop", icon: Twitter },
-  { label: "Email", href: "mailto:diskmopdev@gmail.com", icon: Mail },
+  { label: "Email", href: "mailto:support@diskmop.com", icon: Mail },
 ];
 
 function FooterColumn({

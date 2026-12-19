@@ -98,7 +98,7 @@ async function buildJsonLd(locale: string, versions: LiveVersions) {
         contactPoint: {
           "@type": "ContactPoint",
           contactType: "customer support",
-          email: "diskmopdev@gmail.com",
+          email: "support@diskmop.com",
           availableLanguage: [...LOCALES],
         },
       },

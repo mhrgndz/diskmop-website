@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 export function FloatingSupport() {
   return (
     <a
-      href="mailto:diskmopdev@gmail.com"
+      href="mailto:support@diskmop.com"
       className={cn(
         "fixed bottom-6 end-6 z-40",
         "w-14 h-14 bg-brand-600 text-white rounded-full shadow-lg shadow-brand-600/25",
