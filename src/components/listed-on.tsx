@@ -93,6 +93,9 @@ const CHANNELS = [
   { name: "Blogger", href: "https://diskmop-rehber.blogspot.com/" },
   { name: "WordPress", href: "https://diskmopblog.wordpress.com/" },
   { name: "Tumblr", href: "https://www.tumblr.com/diskmop" },
+  { name: "Beehiiv", href: "https://diskmop.beehiiv.com/" },
+  { name: "Kit", href: "https://disk-mop.kit.com/" },
+  { name: "Buttondown", href: "https://buttondown.com/diskmop" },
 ] as const;
 
 export function ListedOn() {
