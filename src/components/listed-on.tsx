@@ -65,6 +65,23 @@ const BADGES = [
     width: 223,
     height: 58,
   },
+  {
+    // Ücretsiz liste ancak bu rozet sitede görülünce yayına girer (haftalık denetim).
+    name: "Software Index",
+    href: "https://softwareindex.org/software/disk-mop",
+    src: "https://softwareindex.org/badges/disk-mop/listed.svg",
+    alt: "Software Index",
+    width: 220,
+    height: 64,
+  },
+  {
+    name: "NxGn Tools",
+    href: "https://www.nxgntools.com/tools/disk-mop?utm_source=disk-mop",
+    src: "https://www.nxgntools.com/api/embed/disk-mop?type=FIND_US_ON",
+    alt: "Find us on NxGn Tools",
+    width: 260,
+    height: 48,
+  },
 ] as const;
 
 /** Markanın kendi kanal ve blogları; ad markadır, çevrilmez. */

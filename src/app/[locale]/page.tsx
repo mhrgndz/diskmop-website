@@ -93,6 +93,8 @@ async function buildJsonLd(locale: string, versions: LiveVersions) {
           "https://www.producthunt.com/products/disk-mop",
           "https://alternativeto.net/software/disk-mop/about/",
           "https://www.saashub.com/disk-mop",
+          "https://softwareindex.org/software/disk-mop",
+          "https://www.nxgntools.com/tools/disk-mop",
           "https://medium.com/@diskmopdev",
           "https://diskmop.substack.com/",
           "https://diskmop.hashnode.dev/",
