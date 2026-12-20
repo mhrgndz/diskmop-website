@@ -139,6 +139,22 @@ const BADGES = [
     width: 200,
     height: 54,
   },
+  {
+    name: "ScrollLaunch",
+    href: "https://www.scrolllaunch.com/products/disk-mop?ref=badge",
+    src: "https://www.scrolllaunch.com/api/badge/disk-mop?variant=launched&theme=light",
+    alt: "Disk Mop - Featured on ScrollLaunch",
+    width: 188,
+    height: 48,
+  },
+  {
+    name: "TinyShelf",
+    href: "https://www.tinyshelf.co/?ref=diskmop.com",
+    src: "https://www.tinyshelf.co/badge/tinyshelf-badge-light-5ca4026a.svg",
+    alt: "Featured on TinyShelf",
+    width: 216,
+    height: 64,
+  },
 ] as const;
 
 /** Markanın kendi kanal ve blogları; ad markadır, çevrilmez. */
