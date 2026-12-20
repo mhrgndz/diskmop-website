@@ -109,11 +109,11 @@ const BADGES = [
   },
   {
     name: "Findly.tools",
-    href: "https://findly.tools",
+    href: "https://findly.tools/disk-mop?utm_source=disk-mop&utm_medium=badge",
     src: "https://findly.tools/badges/findly-tools-badge-light.svg",
-    alt: "Featured on findly.tools",
-    width: 200,
-    height: 54,
+    alt: "Featured on Findly.tools",
+    width: 175,
+    height: 55,
   },
   {
     name: "Startup Fame",
