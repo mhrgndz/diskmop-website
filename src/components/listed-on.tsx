@@ -123,6 +123,22 @@ const BADGES = [
     width: 171,
     height: 54,
   },
+  {
+    name: "OpenHunts",
+    href: "https://openhunts.com",
+    src: "https://cdn.openhunts.com/badges/club.webp",
+    alt: "OpenHunts Club Member",
+    width: 195,
+    height: 42,
+  },
+  {
+    name: "DodoLaunch",
+    href: "https://dodolaunch.com/p/disk-mop?ref=badge",
+    src: "https://dodolaunch.com/badge/disk-mop?theme=light",
+    alt: "Disk Mop on DodoLaunch",
+    width: 200,
+    height: 54,
+  },
 ] as const;
 
 /** Markanın kendi kanal ve blogları; ad markadır, çevrilmez. */
