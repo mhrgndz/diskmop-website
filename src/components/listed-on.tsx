@@ -82,6 +82,47 @@ const BADGES = [
     width: 260,
     height: 48,
   },
+  // Aşağıdaki beş ücretsiz liste rozet sitede durdukça yayında kalır (dizinler düzenli denetler).
+  {
+    name: "NativeShelf",
+    href: "https://nativeshelf.com?ref=badge",
+    src: "https://nativeshelf.com/badge/cobalt.png?v=7",
+    alt: "Featured on NativeShelf.com",
+    width: 232,
+    height: 68,
+  },
+  {
+    name: "Mac App Index",
+    href: "https://macappindex.com/apps/disk-mop?ref=badge",
+    src: "https://macappindex.com/apps/disk-mop/badge.svg?theme=light&height=40",
+    alt: "Disk Mop on Mac App Index",
+    width: 160,
+    height: 40,
+  },
+  {
+    name: "TryMacApps",
+    href: "https://www.trymacapps.com",
+    src: "https://www.trymacapps.com/badge.png",
+    alt: "Featured on TryMacApps",
+    width: 200,
+    height: 67,
+  },
+  {
+    name: "Findly.tools",
+    href: "https://findly.tools",
+    src: "https://findly.tools/badges/findly-tools-badge-light.svg",
+    alt: "Featured on findly.tools",
+    width: 200,
+    height: 54,
+  },
+  {
+    name: "Startup Fame",
+    href: "https://startupfa.me/s/disk-mop?utm_source=diskmop.com",
+    src: "https://startupfa.me/badge?t=classic&theme=default",
+    alt: "Disk Mop - Featured on Startup Fame",
+    width: 171,
+    height: 54,
+  },
 ] as const;
 
 /** Markanın kendi kanal ve blogları; ad markadır, çevrilmez. */
