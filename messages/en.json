@@ -880,6 +880,7 @@
     "inviteroll": "Online invitations with RSVP"
   },
   "listedOn": {
-    "title": "Listed on"
+    "title": "Listed on",
+    "follow": "Follow us:"
   }
 }

@@ -880,6 +880,7 @@
     "inviteroll": "Invitaciones online con confirmación de asistencia"
   },
   "listedOn": {
-    "title": "Aparece en"
+    "title": "Aparece en",
+    "follow": "Síguenos:"
   }
 }

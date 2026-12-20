@@ -759,6 +759,7 @@
     "inviteroll": "Zaproszenia online z potwierdzeniem obecności"
   },
   "listedOn": {
-    "title": "Obecny na"
+    "title": "Obecny na",
+    "follow": "Obserwuj nas:"
   }
 }

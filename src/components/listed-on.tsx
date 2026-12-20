@@ -6,9 +6,25 @@ import { useTranslations } from "next-intl";
  * ücretsiz listeyi ancak sayfada kendi rozet görselini ve nofollow OLMAYAN bağlantıyı görünce
  * yayınlar — bu yüzden bu bağlantılara rel="nofollow/sponsored/ugc" EKLEME, görseli de kendi
  * sunucumuza taşıma. Görseller sayfanın en altında olduğu için lazy yüklenir.
- * Yeni dizin onaylanınca (Uptodown, AlternativeTo) buraya eklenir.
+ * Yeni dizin onaylanınca (Uptodown) buraya eklenir.
  */
 const BADGES = [
+  {
+    name: "Product Hunt",
+    href: "https://www.producthunt.com/products/disk-mop?embed=true&utm_source=badge-follow&utm_medium=badge&utm_campaign=badge-disk-mop",
+    src: "https://api.producthunt.com/widgets/embed-image/v1/follow.svg?product_id=1227868&theme=light",
+    alt: "Disk Mop on Product Hunt",
+    width: 250,
+    height: 54,
+  },
+  {
+    name: "AlternativeTo",
+    href: "https://alternativeto.net/software/disk-mop/about/?utm_source=badge&utm_medium=referral",
+    src: "https://alternativeto.net/static/badges/badge-compact-color.svg",
+    alt: "Disk Mop | AlternativeTo",
+    width: 244,
+    height: 79,
+  },
   {
     name: "SaaSHub",
     href: "https://www.saashub.com/disk-mop?utm_source=badge&utm_campaign=badge&utm_content=disk-mop&badge_variant=color&badge_kind=approved",
@@ -51,6 +67,17 @@ const BADGES = [
   },
 ] as const;
 
+/** Markanın kendi kanal ve blogları; ad markadır, çevrilmez. */
+const CHANNELS = [
+  { name: "YouTube", href: "https://www.youtube.com/@diskmopapp" },
+  { name: "Medium", href: "https://medium.com/@diskmopdev" },
+  { name: "Substack", href: "https://diskmop.substack.com/" },
+  { name: "Hashnode", href: "https://diskmop.hashnode.dev/" },
+  { name: "Blogger", href: "https://diskmop-rehber.blogspot.com/" },
+  { name: "WordPress", href: "https://diskmopblog.wordpress.com/" },
+  { name: "Tumblr", href: "https://www.tumblr.com/diskmop" },
+] as const;
+
 export function ListedOn() {
   const t = useTranslations("listedOn");
   return (
@@ -88,6 +115,20 @@ export function ListedOn() {
           </li>
         ))}
       </ul>
+      <p className="mt-8 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-sm text-gray-500">
+        <span className="font-semibold">{t("follow")}</span>
+        {CHANNELS.map((channel) => (
+          <a
+            key={channel.name}
+            href={channel.href}
+            target="_blank"
+            rel="noopener"
+            className="underline-offset-4 transition-colors hover:text-brand-600 hover:underline"
+          >
+            {channel.name}
+          </a>
+        ))}
+      </p>
     </section>
   );
 }

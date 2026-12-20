@@ -752,6 +752,7 @@
     "inviteroll": "带回执的在线邀请函"
   },
   "listedOn": {
-    "title": "收录平台"
+    "title": "收录平台",
+    "follow": "关注我们："
   }
 }

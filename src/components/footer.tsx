@@ -2,7 +2,7 @@
 
 import { POLICY_LOCALES } from "@/lib/locales";
 import { useTranslations, useLocale } from "next-intl";
-import { Twitter, Instagram, Mail } from "lucide-react";
+import { Twitter, Instagram, Youtube, Mail } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import Link from "next/link";
 import { localeHref } from "@/lib/locale-path";
@@ -64,6 +64,7 @@ const socialLinks: SocialLink[] = [
     icon: Instagram,
   },
   { label: "Twitter", href: "https://twitter.com/diskmop", icon: Twitter },
+  { label: "YouTube", href: "https://www.youtube.com/@diskmopapp", icon: Youtube },
   { label: "Email", href: "mailto:support@diskmop.com", icon: Mail },
 ];
 

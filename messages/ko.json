@@ -755,6 +755,7 @@
     "inviteroll": "참석 여부를 받는 온라인 초대장"
   },
   "listedOn": {
-    "title": "등록된 플랫폼"
+    "title": "등록된 플랫폼",
+    "follow": "팔로우:"
   }
 }

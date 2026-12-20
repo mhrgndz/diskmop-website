@@ -88,6 +88,15 @@ async function buildJsonLd(locale: string, versions: LiveVersions) {
         sameAs: [
           "https://www.instagram.com/diskmop/",
           "https://twitter.com/diskmop",
+          // Tanıtım kampanyası (2026-12-20): markanın kendi hesapları ve dizin sayfaları.
+          "https://www.youtube.com/@diskmopapp",
+          "https://www.producthunt.com/products/disk-mop",
+          "https://alternativeto.net/software/disk-mop/about/",
+          "https://www.saashub.com/disk-mop",
+          "https://medium.com/@diskmopdev",
+          "https://diskmop.substack.com/",
+          "https://diskmop.hashnode.dev/",
+          "https://www.tumblr.com/diskmop",
           STORE_URLS.android,
           STORE_URLS.ios,
         ],
