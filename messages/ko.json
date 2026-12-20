@@ -753,5 +753,8 @@
     "offerlime": "견적서와 PDF를 1분 만에",
     "diskmend": "디스크, USB 드라이브, SD 카드에서 삭제된 파일 복구",
     "inviteroll": "참석 여부를 받는 온라인 초대장"
+  },
+  "listedOn": {
+    "title": "등록된 플랫폼"
   }
 }

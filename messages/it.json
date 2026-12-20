@@ -878,5 +878,8 @@
     "offerlime": "Preventivi e PDF in un minuto",
     "diskmend": "Recupera i file eliminati da dischi, chiavette USB e schede SD",
     "inviteroll": "Inviti online con conferma di partecipazione"
+  },
+  "listedOn": {
+    "title": "Presente su"
   }
 }

@@ -757,5 +757,8 @@
     "offerlime": "Penawaran harga dan PDF dalam semenit",
     "diskmend": "Pulihkan file yang terhapus dari disk, flash disk USB, dan kartu SD",
     "inviteroll": "Undangan online dengan RSVP"
+  },
+  "listedOn": {
+    "title": "Terdaftar di"
   }
 }

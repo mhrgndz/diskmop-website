@@ -757,5 +757,8 @@
     "offerlime": "Báo giá và PDF trong một phút",
     "diskmend": "Khôi phục tệp đã xóa từ ổ đĩa, USB và thẻ SD",
     "inviteroll": "Thiệp mời trực tuyến có xác nhận tham dự"
+  },
+  "listedOn": {
+    "title": "Có mặt trên"
   }
 }

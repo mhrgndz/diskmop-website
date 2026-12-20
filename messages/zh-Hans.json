@@ -750,5 +750,8 @@
     "offerlime": "一分钟生成报价单和 PDF",
     "diskmend": "从硬盘、U 盘和 SD 卡中恢复已删除的文件",
     "inviteroll": "带回执的在线邀请函"
+  },
+  "listedOn": {
+    "title": "收录平台"
   }
 }

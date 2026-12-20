@@ -878,5 +878,8 @@
     "offerlime": "Presupuestos y PDF en un minuto",
     "diskmend": "Recupera archivos borrados de discos, USB y tarjetas SD",
     "inviteroll": "Invitaciones online con confirmación de asistencia"
+  },
+  "listedOn": {
+    "title": "Aparece en"
   }
 }

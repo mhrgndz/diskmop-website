@@ -753,5 +753,8 @@
     "offerlime": "Oferte și PDF-uri într-un minut",
     "diskmend": "Recuperează fișierele șterse de pe discuri, stickuri USB și carduri SD",
     "inviteroll": "Invitații online cu confirmare de participare"
+  },
+  "listedOn": {
+    "title": "Listat pe"
   }
 }

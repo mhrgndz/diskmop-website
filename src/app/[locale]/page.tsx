@@ -10,6 +10,7 @@ import { HowItWorks } from "@/components/how-it-works";
 import { Pricing } from "@/components/pricing";
 import { FAQ } from "@/components/faq";
 import { FinalCTA } from "@/components/final-cta";
+import { ListedOn } from "@/components/listed-on";
 import { Footer } from "@/components/footer";
 import { CookieBanner } from "@/components/cookie-banner";
 import { FloatingSupport } from "@/components/floating-support";
@@ -182,6 +183,7 @@ export default async function HomePage({
         <Pricing />
         <FAQ />
         <FinalCTA />
+        <ListedOn />
       </main>
       <Footer />
       <CookieBanner />

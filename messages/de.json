@@ -878,5 +878,8 @@
     "offerlime": "Angebote und PDFs in einer Minute",
     "diskmend": "Gelöschte Dateien von Festplatten, USB-Sticks und SD-Karten wiederherstellen",
     "inviteroll": "Online-Einladungen mit Zu- und Absage"
+  },
+  "listedOn": {
+    "title": "Gelistet auf"
   }
 }
