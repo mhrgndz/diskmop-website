@@ -212,7 +212,7 @@ export function ListedOn() {
   return (
     <section
       aria-labelledby="listed-on-title"
-      className="mx-auto mt-16 max-w-7xl px-4 pb-12 sm:px-6 lg:px-8"
+      className="mx-auto mt-12 max-w-7xl px-4 pb-10 sm:px-6 lg:px-8"
     >
       <h2
         id="listed-on-title"
@@ -220,7 +220,7 @@ export function ListedOn() {
       >
         {t("title")}
       </h2>
-      <ul className="mt-6 flex flex-wrap items-center justify-center gap-x-8 gap-y-5">
+      <ul className="mx-auto mt-5 flex max-w-5xl flex-wrap items-center justify-center gap-x-5 gap-y-3">
         {BADGES.map((badge) => (
           <li key={badge.name}>
             <a
@@ -228,7 +228,7 @@ export function ListedOn() {
               target="_blank"
               rel="noopener"
               title={badge.name}
-              className="block opacity-90 transition-opacity hover:opacity-100"
+              className="block opacity-60 grayscale transition hover:opacity-100 hover:grayscale-0 focus-visible:opacity-100 focus-visible:grayscale-0"
             >
               {/* eslint-disable-next-line @next/next/no-img-element -- dizinler kendi görsel adreslerini doğruluyor */}
               <img
@@ -238,13 +238,13 @@ export function ListedOn() {
                 height={badge.height}
                 loading="lazy"
                 decoding="async"
-                className="h-12 w-auto"
+                className="h-7 w-auto"
               />
             </a>
           </li>
         ))}
       </ul>
-      <p className="mt-8 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-sm text-gray-500">
+      <p className="mt-6 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-sm text-gray-500">
         <span className="font-semibold">{t("follow")}</span>
         {CHANNELS.map((channel) => (
           <a
