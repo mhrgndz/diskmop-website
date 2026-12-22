@@ -204,6 +204,7 @@ const CHANNELS = [
   { name: "Beehiiv", href: "https://diskmop.beehiiv.com/" },
   { name: "Kit", href: "https://disk-mop.kit.com/" },
   { name: "Buttondown", href: "https://buttondown.com/diskmop" },
+  { name: "Mastodon", href: "https://mastodon.social/@diskmop" },
 ] as const;
 
 export function ListedOn() {
@@ -250,7 +251,8 @@ export function ListedOn() {
             key={channel.name}
             href={channel.href}
             target="_blank"
-            rel="noopener"
+            // "me": Mastodon profildeki site bağlantısını bu karşılıklı bağlantıyla doğrular.
+            rel="me noopener"
             className="underline-offset-4 transition-colors hover:text-brand-600 hover:underline"
           >
             {channel.name}
