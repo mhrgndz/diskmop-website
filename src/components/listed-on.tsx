@@ -205,6 +205,7 @@ const CHANNELS = [
   { name: "Kit", href: "https://disk-mop.kit.com/" },
   { name: "Buttondown", href: "https://buttondown.com/diskmop" },
   { name: "Mastodon", href: "https://mastodon.social/@diskmop" },
+  { name: "Bluesky", href: "https://bsky.app/profile/diskmop.bsky.social" },
 ] as const;
 
 export function ListedOn() {
