@@ -172,6 +172,24 @@ const BADGES = [
     width: 200,
     height: 54,
   },
+  {
+    // Rozet sitede durdukça Evershipped listesi doğrudan siteye bağlanır.
+    name: "Evershipped",
+    href: "https://evershipped.com/p/disk-mop?utm_source=evershipped_badge&utm_medium=badge&utm_campaign=light",
+    src: "https://evershipped.com/badge/disk-mop.svg?variant=compact&theme=light",
+    alt: "Disk Mop on Evershipped",
+    width: 228,
+    height: 48,
+  },
+  {
+    // Ücretsiz lansman ancak bu rozet sitede görülünce açılır.
+    name: "What's New Today",
+    href: "https://whatisnew.today/p/disk-mop?ref=badge",
+    src: "https://whatisnew.today/badge/disk-mop.svg?theme=light",
+    alt: "Disk Mop on What’s New Today",
+    width: 172,
+    height: 40,
+  },
 ] as const;
 
 /** Markanın kendi kanal ve blogları; ad markadır, çevrilmez. */
