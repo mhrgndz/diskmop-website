@@ -155,6 +155,23 @@ const BADGES = [
     width: 216,
     height: 64,
   },
+  {
+    // Rozet sitede durursa MacBase bağlantısı takip edilir (dofollow) ve sayfada onay işareti çıkar.
+    name: "MacBase",
+    href: "https://macbase.app/apps/disk-mop?ref=badge",
+    src: "https://macbase.app/badge/featured-on-macbase.svg",
+    alt: "Disk Mop is featured on MacBase",
+    width: 169,
+    height: 54,
+  },
+  {
+    name: "Dockyard",
+    href: "https://favtray.com/mac-apps/app/view#disk-mop",
+    src: "https://favtray.com/badges/dockyard-listed-light.svg",
+    alt: "Listed on Dockyard",
+    width: 200,
+    height: 54,
+  },
 ] as const;
 
 /** Markanın kendi kanal ve blogları; ad markadır, çevrilmez. */
