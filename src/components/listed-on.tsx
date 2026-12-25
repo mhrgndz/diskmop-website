@@ -190,6 +190,24 @@ const BADGES = [
     width: 172,
     height: 40,
   },
+  {
+    // Ücretsiz editör kuyruğu ancak bu rozet sitede görülünce açılır.
+    name: "SaaSCity",
+    href: "https://saascity.io",
+    src: "https://saascity.io/badges/featured-light.svg",
+    alt: "Featured on SaaSCity",
+    width: 150,
+    height: 54,
+  },
+  {
+    // Ücretsiz lansmanın şartı: rozet ana sayfada dursun.
+    name: "Fazier",
+    href: "https://fazier.com",
+    src: "https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light",
+    alt: "Launched on Fazier",
+    width: 105,
+    height: 54,
+  },
 ] as const;
 
 /** Markanın kendi kanal ve blogları; ad markadır, çevrilmez. */
