@@ -5,7 +5,7 @@ export const windowsUpdateNotEnoughSpace: Article = {
   type: "guide",
   category: "Windows Tips",
   date: "2026-08-17",
-  updated: "2026-11-06",
+  updated: "2027-01-01",
   readingTime: 8,
   content: {
     tr: {
@@ -78,6 +78,13 @@ export const windowsUpdateNotEnoughSpace: Article = {
             "C:\\Windows\\SoftwareDistribution\\Download klasörü, Windows Update'in indirdiği paketleri tuttuğu yerdir. Başarısız veya yarım kalmış güncelleme denemeleri burada birikir ve zamanla gigabaytlara ulaşır. Klasörün içindekileri silmek güvenlidir; Windows ihtiyaç duyduğu paketleri yeniden indirir.",
             "Doğru sıra önce servisleri durdurmaktır: yönetici komut isteminde net stop wuauserv ve net stop bits yazın, klasörün içeriğini silin, ardından net start wuauserv ve net start bits ile servisleri geri açın. Servisleri durdurmadan silmeye çalışırsanız kullanımda olan dosyalar hata verir.",
             "İkinci ileri adım bileşen deposudur. DISM /Online /Cleanup-Image /StartComponentCleanup komutu, WinSxS klasöründeki artık kullanılmayan eski bileşen sürümlerini kaldırır ve birkaç gigabayt kazandırabilir. WinSxS klasörüne asla elle dokunmayın; bu komut o işi güvenli biçimde yapan tek yöntemdir.",
+          ],
+        },
+        {
+          title: "Disk Mop'ta Tek Listeden Yapmak",
+          content: [
+            "Windows için Disk Mop'ta (1.1.41 ve sonrası, diskmop.com'dan indirilen) Windows alanı sayfasında \"Güncellemeye yer aç\" düğmesi vardır. Güncelleme öncesi silinebilecekleri tek listede toplar: geçici dosyalar, indirilmiş güncelleme dosyaları (SoftwareDistribution\\Download), önceki Windows kurulumu (Windows.old), Teslim İyileştirme önbelleği, bileşen deposu temizliği ve hazırda bekletme dosyası; ardından sistem sürücüsünde ne kadar boş yer olduğunu gösterir.",
+            "Windows.old ve hazırda bekletme işaretsiz gelir: Windows.old silinince önceki sürüme dönemezsiniz, hazırda bekletmeyi kapatmak Hızlı Başlangıç'ı da kapatır. Kalemlerin çoğu yönetici yetkisi ister; geçici dosyalar ve güncelleme dosyaları Geri Dönüşüm Kutusu'na gitmez, kalıcı olarak silinir. Temizlik 1 GB'lık ücretsiz haktan düşer; fazlası için lisans gerekir.",
           ],
         },
         {
@@ -249,6 +256,13 @@ export const windowsUpdateNotEnoughSpace: Article = {
           ],
         },
         {
+          title: "Doing It From One List in Disk Mop",
+          content: [
+            "Disk Mop for Windows (version 1.1.41 or later, downloaded from diskmop.com) has a \"Make room for an update\" button on its Windows space page. It gathers into one list what can go before an update: temporary files, downloaded update files (SoftwareDistribution\\Download), the previous Windows installation (Windows.old), the Delivery Optimization cache, the component store cleanup and the hibernation file, and then shows how much is free on the system drive.",
+            "Windows.old and hibernation come unticked: without Windows.old you cannot go back, and turning hibernation off also turns off Fast Startup. Most items need administrator rights, and temporary and update files are deleted for good rather than sent to the Recycle Bin. Cleaning counts against the free allowance of 1 GB; beyond that you need a licence.",
+          ],
+        },
+        {
           title: "Reserved Storage and the External USB Offer",
           content: [
             "Since Windows 10 version 2004 there is a feature called Reserved Storage: Windows sets aside roughly 7 GB on the system drive for updates and temporary files. Its entire purpose is preventing this exact error.",
@@ -415,6 +429,13 @@ export const windowsUpdateNotEnoughSpace: Article = {
             "In C:\\Windows\\SoftwareDistribution\\Download legt Windows Update die heruntergeladenen Pakete ab. Fehlgeschlagene und abgebrochene Update-Versuche sammeln sich dort an und wachsen mit der Zeit auf mehrere Gigabyte. Den Inhalt zu löschen ist sicher; Windows lädt benötigte Pakete erneut herunter.",
             "Die richtige Reihenfolge beginnt mit dem Stoppen der Dienste: In einer Eingabeaufforderung als Administrator net stop wuauserv und net stop bits ausführen, den Ordnerinhalt löschen und die Dienste anschließend mit net start wuauserv und net start bits wieder starten. Ohne vorheriges Stoppen erzeugen gesperrte Dateien Fehlermeldungen.",
             "Der zweite fortgeschrittene Schritt betrifft den Komponentenspeicher. DISM /Online /Cleanup-Image /StartComponentCleanup entfernt überholte Komponentenversionen aus WinSxS und kann mehrere Gigabyte freigeben. Fassen Sie den WinSxS-Ordner niemals von Hand an — dieser Befehl ist die einzige Methode, die diese Aufgabe sicher erledigt.",
+          ],
+        },
+        {
+          title: "Alles aus einer Liste mit Disk Mop",
+          content: [
+            "Disk Mop für Windows (ab Version 1.1.41, von diskmop.com) hat auf der Seite Windows-Speicher die Schaltfläche „Platz für ein Update schaffen“. Sie fasst in einer Liste zusammen, was vor einem Update wegkann: temporäre Dateien, heruntergeladene Updatedateien (SoftwareDistribution\\Download), die vorherige Windows-Installation (Windows.old), den Cache der Übermittlungsoptimierung, die Bereinigung des Komponentenspeichers und die Ruhezustandsdatei, und zeigt danach, wie viel auf dem Systemlaufwerk frei ist.",
+            "Windows.old und der Ruhezustand sind nicht angehakt: Ohne Windows.old gibt es kein Zurück, und wer den Ruhezustand abschaltet, schaltet auch den Schnellstart ab. Die meisten Einträge brauchen Administratorrechte; temporäre Dateien und Updatedateien werden endgültig gelöscht und landen nicht im Papierkorb. Das Bereinigen zählt zum kostenlosen Kontingent von 1 GB; darüber hinaus ist eine Lizenz nötig.",
           ],
         },
         {
@@ -588,6 +609,13 @@ export const windowsUpdateNotEnoughSpace: Article = {
             "C:\\Windows\\SoftwareDistribution\\Download est l'endroit où Windows Update conserve les paquets qu'il télécharge. Les tentatives de mise à jour échouées ou abandonnées s'y accumulent et atteignent plusieurs gigaoctets avec le temps. En supprimer le contenu ne présente aucun risque : Windows retélécharge ce dont il a besoin.",
             "Le bon ordre consiste à arrêter d'abord les services : dans une invite de commandes en tant qu'administrateur, exécutez net stop wuauserv et net stop bits, supprimez le contenu du dossier, puis relancez les services avec net start wuauserv et net start bits. Sans cet arrêt préalable, les fichiers verrouillés provoquent des erreurs de fichier en cours d'utilisation.",
             "La deuxième étape avancée concerne le magasin de composants. DISM /Online /Cleanup-Image /StartComponentCleanup retire de WinSxS les versions de composants remplacées et peut libérer plusieurs gigaoctets. Ne touchez jamais au dossier WinSxS à la main : cette commande est la seule méthode qui fasse ce travail en toute sécurité.",
+          ],
+        },
+        {
+          title: "Tout depuis une seule liste avec Disk Mop",
+          content: [
+            "Disk Mop pour Windows (version 1.1.41 ou ultérieure, téléchargée sur diskmop.com) propose sur la page Espace Windows le bouton « Faire de la place pour une mise à jour ». Il réunit en une liste ce qui peut partir avant une mise à jour : fichiers temporaires, fichiers de mise à jour téléchargés (SoftwareDistribution\\Download), ancienne installation de Windows (Windows.old), cache d'optimisation de la distribution, nettoyage du magasin de composants et fichier de mise en veille prolongée, puis indique l'espace libre sur le disque système.",
+            "Windows.old et la mise en veille prolongée ne sont pas cochés : sans Windows.old, pas de retour en arrière, et désactiver la veille prolongée désactive aussi le démarrage rapide. La plupart des éléments demandent les droits d'administrateur, et les fichiers temporaires et de mise à jour sont supprimés définitivement, sans passer par la Corbeille. Le nettoyage compte dans le quota gratuit de 1 Go ; au-delà, une licence est nécessaire.",
           ],
         },
         {
@@ -765,6 +793,13 @@ export const windowsUpdateNotEnoughSpace: Article = {
           ],
         },
         {
+          title: "Hacerlo desde una sola lista en Disk Mop",
+          content: [
+            "Disk Mop para Windows (versión 1.1.41 o posterior, descargada de diskmop.com) tiene en la página Espacio de Windows el botón «Liberar espacio para actualizar». Reúne en una lista lo que se puede quitar antes de actualizar: archivos temporales, archivos de actualización descargados (SoftwareDistribution\\Download), la instalación anterior de Windows (Windows.old), la caché de optimización de distribución, la limpieza del almacén de componentes y el archivo de hibernación, y después muestra cuánto espacio libre hay en la unidad del sistema.",
+            "Windows.old y la hibernación vienen sin marcar: sin Windows.old no se puede volver atrás, y desactivar la hibernación desactiva también el inicio rápido. La mayoría de los elementos requieren permisos de administrador, y los archivos temporales y de actualización se borran definitivamente, sin pasar por la Papelera de reciclaje. La limpieza cuenta para el cupo gratuito de 1 GB; a partir de ahí hace falta una licencia.",
+          ],
+        },
+        {
           title: "El almacenamiento reservado y la oferta del USB externo",
           content: [
             "Desde Windows 10 versión 2004 existe una función llamada almacenamiento reservado (Reserved Storage): Windows aparta unos 7 GB del disco del sistema para actualizaciones y archivos temporales. Su único propósito es evitar exactamente este error.",
@@ -936,6 +971,13 @@ export const windowsUpdateNotEnoughSpace: Article = {
             "In C:\\Windows\\SoftwareDistribution\\Download Windows Update conserva i pacchetti che scarica. I tentativi di aggiornamento falliti o interrotti si accumulano lì e con il tempo crescono fino a diversi gigabyte. Eliminarne il contenuto è sicuro: Windows riscarica quello che gli serve.",
             "L'ordine corretto parte dallo stop dei servizi: in un prompt dei comandi come amministratore esegui net stop wuauserv e net stop bits, elimina il contenuto della cartella e poi riavvia i servizi con net start wuauserv e net start bits. Se elimini senza fermarli, i file bloccati generano errori di file in uso.",
             "Il secondo passaggio avanzato riguarda l'archivio componenti. DISM /Online /Cleanup-Image /StartComponentCleanup rimuove da WinSxS le versioni di componenti sostituite e può liberare diversi gigabyte. Non toccare mai la cartella WinSxS a mano: questo comando è l'unico metodo che svolge quel lavoro in sicurezza.",
+          ],
+        },
+        {
+          title: "Tutto da un unico elenco con Disk Mop",
+          content: [
+            "Disk Mop per Windows (versione 1.1.41 o successiva, scaricata da diskmop.com) ha nella pagina Spazio di Windows il pulsante «Fai spazio per un aggiornamento». Raccoglie in un elenco ciò che si può togliere prima di aggiornare: file temporanei, file di aggiornamento scaricati (SoftwareDistribution\\Download), l'installazione precedente di Windows (Windows.old), la cache di Ottimizzazione recapito, la pulizia dell'archivio componenti e il file di ibernazione, e poi mostra quanto spazio è libero sull'unità di sistema.",
+            "Windows.old e l'ibernazione non sono selezionati: senza Windows.old non si torna indietro, e disattivare l'ibernazione disattiva anche l'avvio rapido. La maggior parte delle voci richiede i diritti di amministratore, e i file temporanei e di aggiornamento vengono eliminati definitivamente, senza passare dal Cestino. La pulizia consuma la quota gratuita di 1 GB; oltre serve una licenza.",
           ],
         },
         {
@@ -1112,6 +1154,13 @@ export const windowsUpdateNotEnoughSpace: Article = {
           ],
         },
         {
+          title: "Fazer tudo em uma lista no Disk Mop",
+          content: [
+            "O Disk Mop para Windows (versão 1.1.41 ou mais nova, baixada em diskmop.com) tem na página Espaço do Windows o botão “Liberar espaço para atualizar”. Ele reúne em uma lista o que pode sair antes de uma atualização: arquivos temporários, arquivos de atualização baixados (SoftwareDistribution\\Download), a instalação anterior do Windows (Windows.old), o cache de Otimização de Entrega, a limpeza do repositório de componentes e o arquivo de hibernação, e depois mostra quanto há de espaço livre na unidade do sistema.",
+            "Windows.old e a hibernação vêm desmarcados: sem o Windows.old não dá para voltar, e desligar a hibernação desliga também a Inicialização Rápida. A maioria dos itens exige permissão de administrador, e os arquivos temporários e de atualização são apagados de vez, sem passar pela Lixeira. A limpeza conta na cota gratuita de 1 GB; acima disso é preciso uma licença.",
+          ],
+        },
+        {
           title: "O armazenamento reservado e a oferta do pen drive",
           content: [
             "Desde o Windows 10 versão 2004 existe um recurso chamado armazenamento reservado (Reserved Storage): o Windows separa cerca de 7 GB no disco do sistema para atualizações e arquivos temporários. Sua única finalidade é evitar exatamente esse erro.",
@@ -1278,6 +1327,13 @@ export const windowsUpdateNotEnoughSpace: Article = {
             "C:\\Windows\\SoftwareDistribution\\Download は、Windows Updateがダウンロードしたパッケージを保管している場所です。失敗した更新や途中で止まった更新の残骸がここにたまり、時間とともに数ギガバイトにまで膨らみます。中身を削除しても安全です。必要なパッケージはWindowsが改めてダウンロードします。",
             "正しい手順は、まずサービスを停止することです。管理者としてコマンド プロンプトを開いて net stop wuauserv と net stop bits を実行し、フォルダーの中身を削除してから、net start wuauserv と net start bits でサービスを戻します。停止せずに削除しようとすると、使用中のファイルでエラーになります。",
             "もう1つの一歩進んだ手順が、コンポーネント ストアです。DISM /Online /Cleanup-Image /StartComponentCleanup を実行すると、WinSxS の中で使われなくなった古いコンポーネントのバージョンが取り除かれ、数ギガバイトを取り戻せることがあります。WinSxS フォルダーには決して手作業で触らないでください。この作業を安全に行える方法は、このコマンドだけです。",
+          ],
+        },
+        {
+          title: "Disk Mopの一覧からまとめて行う",
+          content: [
+            "Windows版Disk Mop（diskmop.comからダウンロードしたバージョン1.1.41以降）の［Windowsの使用領域］ページには［更新用の空きを作る］ボタンがあります。更新の前に削除できるもの（一時ファイル、ダウンロード済みの更新ファイル（SoftwareDistribution\\Download）、以前のWindows（Windows.old）、配信の最適化のキャッシュ、コンポーネントストアの整理、休止状態ファイル）を一つの一覧にまとめ、その後システムドライブの空き容量を表示します。",
+            "Windows.oldと休止状態はチェックされていません。Windows.oldを削除すると以前のバージョンに戻せず、休止状態を無効にすると高速スタートアップも無効になります。多くの項目には管理者権限が必要で、一時ファイルと更新ファイルはごみ箱に移動せず完全に削除されます。掃除は1 GBの無料枠に数えられ、それを超える場合はライセンスが必要です。",
           ],
         },
         {

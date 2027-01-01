@@ -5,7 +5,7 @@ export const windowsInstallerFolderCleanup: Article = {
   type: "guide",
   category: "Windows",
   date: "2026-09-04",
-  updated: "2026-11-06",
+  updated: "2027-01-01",
   readingTime: 8,
   content: {
     tr: {
@@ -105,6 +105,13 @@ export const windowsInstallerFolderCleanup: Article = {
             "En büyük ve en güvenli kazanç, klasörün kendisiyle değil, onu besleyen programlarla uğraşmaktan gelir. Ayarlar > Uygulamalar listesinde artık kullanmadığınız eski Office sürümleri, birden fazla Visual Studio kurulumu veya eski SQL Server örnekleri varsa bunları düzgün biçimde kaldırın. Kaldırma işlemi kendi MSI ve MSP dosyalarını da temizler; tek bir eski Office sürümünün kaldırılması sıklıkla 5-10 GB açar.",
             "İkinci adım, çoğu kullanıcının aslında karıştırdığı yerdir: bileşen deposu. `DISM /Online /Cleanup-Image /StartComponentCleanup` komutu `C:\\Windows\\WinSxS` klasöründeki eski bileşen sürümlerini temizler. Installer klasörüne dokunmaz ama Windows klasörünü şişiren asıl kalem çoğu zaman odur.",
             "Üçüncü adım olan öksüz yama temizliği ise ancak yükleyici veritabanıyla karşılaştırma yapan bir araçla güvenlidir. Böyle bir araç, klasördeki her dosyayı kurulu ürünlerin referans listesiyle eşleştirir ve yalnızca hiçbir ürünün sahiplenmediği dosyaları işaretler. Bunu elle yapmaya çalışmayın ve işlem öncesi mutlaka bir geri yükleme noktası oluşturun.",
+          ],
+        },
+        {
+          title: "Disk Mop ile Artık Kurulum Dosyalarına Bakmak",
+          content: [
+            "Windows için Disk Mop (1.1.41 ve sonrası, diskmop.com'dan indirilen) bu kontrolü sizin yerinize yapar. Windows alanı sayfasındaki \"Artık kurulum dosyaları\" satırı, C:\\Windows\\Installer içindeki .msi ve .msp paketlerinden hiçbir kurulu programın ya da yamanın kullanmadıklarını kapsar; karşılaştırma hem Windows Installer hizmetiyle hem kayıt defteriyle yapılır. Yönetici yetkisi gerekir.",
+            "Klasöre son 7 gün içinde gelen dosyalara dokunmaz, bir kurulum sürerken çalışmaz ve $PatchCache$ klasörüne karışmaz. Dosyalar Geri Dönüşüm Kutusu'na gider, geri alabilirsiniz; yer, kutu boşaltılınca açılır. Miktar bilgisayardan bilgisayara çok değişir, küçük de olabilir. Bu dosyaları silmek 1 GB'lık ücretsiz haktan düşer; fazlası için lisans gerekir.",
           ],
         },
         {
@@ -246,6 +253,13 @@ export const windowsInstallerFolderCleanup: Article = {
           ],
         },
         {
+          title: "Checking for Leftover Installer Files with Disk Mop",
+          content: [
+            "Disk Mop for Windows (version 1.1.41 or later, downloaded from diskmop.com) does this check for you. On the Windows space page, the \"Leftover installer files\" row covers the .msi and .msp packages in C:\\Windows\\Installer that no installed program or patch refers to, compared with both the Windows Installer service and the registry. It needs administrator rights.",
+            "It leaves alone anything that arrived in the folder within the last 7 days, does not run while an installation is in progress and does not touch $PatchCache$. The files go to the Recycle Bin, so you can restore them; empty it to get the space. The amount differs a lot from PC to PC and can be small. Removing them counts against the free allowance of 1 GB; beyond that you need a licence.",
+          ],
+        },
+        {
           title: "Where Else Is Space Hiding on Your Disk?",
           content: [
             'Most people researching the Installer folder arrive with a broader question: "my C drive is full and I cannot find what is filling it." This folder ranks high on the list, but it is rarely the sole culprit.',
@@ -381,6 +395,13 @@ export const windowsInstallerFolderCleanup: Article = {
             "Der größte und sicherste Gewinn kommt nicht vom Ordner selbst, sondern von den Programmen, die ihn füllen. Listet Einstellungen > Apps alte Office-Versionen auf, die Sie nicht mehr nutzen, mehrere Visual-Studio-Installationen oder alte SQL-Server-Instanzen, deinstallieren Sie sie ordentlich. Die Deinstallation räumt auch deren MSI- und MSP-Dateien ab; allein das Entfernen einer alten Office-Version gibt oft 5-10 GB frei.",
             "Der zweite Schritt ist die Stelle, die die meisten tatsächlich verwechseln: der Komponentenspeicher. `DISM /Online /Cleanup-Image /StartComponentCleanup` entfernt überholte Komponentenversionen in `C:\\Windows\\WinSxS`. Der Installer-Ordner bleibt unberührt, aber WinSxS ist häufig der Posten, der den Windows-Ordner wirklich aufbläht.",
             "Der dritte Schritt, das Entfernen verwaister Patches, ist nur mit einem Werkzeug sicher, das gegen die Installer-Datenbank abgleicht. Ein solches Werkzeug prüft jede Datei im Ordner gegen die Referenzliste installierter Produkte und markiert nur Dateien, zu denen sich kein Produkt bekennt. Versuchen Sie das nicht von Hand und legen Sie vorher immer einen Wiederherstellungspunkt an.",
+          ],
+        },
+        {
+          title: "Übrige Installationsdateien mit Disk Mop prüfen",
+          content: [
+            "Disk Mop für Windows (ab Version 1.1.41, von diskmop.com) übernimmt diese Prüfung. Auf der Seite Windows-Speicher erfasst die Zeile „Übrige Installationsdateien“ die .msi- und .msp-Pakete in C:\\Windows\\Installer, auf die kein installiertes Programm und kein Patch verweist, abgeglichen mit dem Windows-Installer-Dienst und der Registrierung. Dafür sind Administratorrechte nötig.",
+            "Was in den letzten 7 Tagen in den Ordner gekommen ist, bleibt unangetastet; während einer laufenden Installation wird nicht gesucht, und $PatchCache$ bleibt unberührt. Die Dateien landen im Papierkorb und lassen sich wiederherstellen; erst das Leeren gibt den Platz frei. Die Menge ist von PC zu PC sehr verschieden und kann klein sein. Das Entfernen zählt zum kostenlosen Kontingent von 1 GB; darüber hinaus ist eine Lizenz nötig.",
           ],
         },
         {
@@ -524,6 +545,13 @@ export const windowsInstallerFolderCleanup: Article = {
           ],
         },
         {
+          title: "Vérifier les fichiers d'installation orphelins avec Disk Mop",
+          content: [
+            "Disk Mop pour Windows (version 1.1.41 ou ultérieure, téléchargée sur diskmop.com) fait cette vérification pour vous. Sur la page Espace Windows, la ligne « Fichiers d'installation orphelins » regroupe les paquets .msi et .msp de C:\\Windows\\Installer qu'aucun programme installé ni correctif ne référence, après comparaison avec le service Windows Installer et le registre. Les droits d'administrateur sont nécessaires.",
+            "Les fichiers arrivés dans le dossier depuis moins de 7 jours sont laissés en place, la recherche n'a pas lieu pendant une installation et $PatchCache$ n'est pas touché. Les fichiers vont à la Corbeille et peuvent être restaurés ; videz-la pour libérer la place. La quantité varie beaucoup d'un PC à l'autre et peut être faible. Cette suppression compte dans le quota gratuit de 1 Go ; au-delà, une licence est nécessaire.",
+          ],
+        },
+        {
           title: "Où l'espace se cache-t-il ailleurs sur le disque ?",
           content: [
             "La plupart des gens qui se renseignent sur le dossier Installer arrivent avec une question plus large : « mon disque C est plein et je ne trouve pas ce qui l'occupe ». Ce dossier figure haut dans la liste, mais il est rarement seul en cause.",
@@ -660,6 +688,13 @@ export const windowsInstallerFolderCleanup: Article = {
             "La ganancia más grande y segura no viene de la carpeta en sí, sino de los programas que la alimentan. Si Configuración > Aplicaciones muestra versiones antiguas de Office que ya no usas, varias instalaciones de Visual Studio o instancias viejas de SQL Server, desinstálalas correctamente. La desinstalación limpia también sus archivos MSI y MSP; quitar una sola versión antigua de Office suele liberar 5-10 GB.",
             "El segundo paso es donde la mayoría se confunde de verdad: el almacén de componentes. `DISM /Online /Cleanup-Image /StartComponentCleanup` elimina versiones de componentes reemplazadas en `C:\\Windows\\WinSxS`. No toca la carpeta Installer, pero WinSxS es a menudo lo que realmente infla la carpeta Windows.",
             "El tercer paso, quitar parches huérfanos, solo es seguro con una herramienta que compare con la base de datos del instalador. Esa herramienta contrasta cada archivo de la carpeta con la lista de referencia de productos instalados y marca únicamente los que ningún producto reclama. No lo intentes a mano y crea siempre un punto de restauración antes.",
+          ],
+        },
+        {
+          title: "Buscar archivos de instalación huérfanos con Disk Mop",
+          content: [
+            "Disk Mop para Windows (versión 1.1.41 o posterior, descargada de diskmop.com) hace esta comprobación por usted. En la página Espacio de Windows, la fila «Archivos de instalación huérfanos» reúne los paquetes .msi y .msp de C:\\Windows\\Installer a los que ningún programa instalado ni parche hace referencia, comparados con el servicio Windows Installer y con el registro. Requiere permisos de administrador.",
+            "No toca lo que haya llegado a la carpeta en los últimos 7 días, no actúa mientras hay una instalación en curso y no toca $PatchCache$. Los archivos van a la Papelera de reciclaje y se pueden restaurar; vacíela para recuperar el espacio. La cantidad varía mucho de un PC a otro y puede ser pequeña. Eliminarlos cuenta para el cupo gratuito de 1 GB; a partir de ahí hace falta una licencia.",
           ],
         },
         {
@@ -800,6 +835,13 @@ export const windowsInstallerFolderCleanup: Article = {
           ],
         },
         {
+          title: "Controllare i file di installazione orfani con Disk Mop",
+          content: [
+            "Disk Mop per Windows (versione 1.1.41 o successiva, scaricata da diskmop.com) fa questo controllo al posto vostro. Nella pagina Spazio di Windows, la riga «File di installazione orfani» comprende i pacchetti .msi e .msp di C:\\Windows\\Installer a cui nessun programma installato né patch fa riferimento, confrontati con il servizio Windows Installer e con il registro. Servono i diritti di amministratore.",
+            "Non tocca ciò che è arrivato nella cartella negli ultimi 7 giorni, non agisce mentre è in corso un'installazione e non tocca $PatchCache$. I file vanno nel Cestino e si possono ripristinare; svuotatelo per recuperare lo spazio. La quantità cambia molto da PC a PC e può essere piccola. La rimozione consuma la quota gratuita di 1 GB; oltre serve una licenza.",
+          ],
+        },
+        {
           title: "Dove altro si nasconde lo spazio sul disco?",
           content: [
             "Chi si informa sulla cartella Installer arriva quasi sempre con una domanda più ampia: «il disco C è pieno e non trovo cosa lo occupa». Questa cartella è in cima alla lista, ma raramente è l'unica colpevole.",
@@ -936,6 +978,13 @@ export const windowsInstallerFolderCleanup: Article = {
           ],
         },
         {
+          title: "Verificar arquivos de instalação órfãos com o Disk Mop",
+          content: [
+            "O Disk Mop para Windows (versão 1.1.41 ou mais nova, baixada em diskmop.com) faz essa verificação por você. Na página Espaço do Windows, a linha “Arquivos de instalação órfãos” reúne os pacotes .msi e .msp de C:\\Windows\\Installer que nenhum programa instalado ou patch referencia, comparados com o serviço Windows Installer e com o registro. É preciso permissão de administrador.",
+            "Ele não mexe no que chegou à pasta nos últimos 7 dias, não atua enquanto há uma instalação em andamento e não toca em $PatchCache$. Os arquivos vão para a Lixeira e podem ser restaurados; esvazie-a para liberar o espaço. A quantidade varia muito de um PC para outro e pode ser pequena. A remoção conta na cota gratuita de 1 GB; acima disso é preciso uma licença.",
+          ],
+        },
+        {
           title: "Onde mais o espaço se esconde no seu disco?",
           content: [
             "A maioria de quem pesquisa a pasta Installer chega com uma pergunta mais ampla: «meu disco C está cheio e não encontro o que está ocupando». Essa pasta fica no topo da lista, mas raramente é a única culpada.",
@@ -1069,6 +1118,13 @@ export const windowsInstallerFolderCleanup: Article = {
             "最大かつ最も安全な効果は、フォルダー自体ではなく、それを太らせているプログラム側から得られます。設定 > アプリ に、もう使っていない古い Office、複数の Visual Studio、古い SQL Server インスタンスが並んでいるなら、正しくアンインストールしてください。アンインストールは自身の MSI と MSP も片付けます。古い Office を 1 つ削除するだけで 5〜10 GB 空くことがよくあります。",
             "2 番目の手順は、多くの人が実際に取り違えている場所です。コンポーネント ストアです。`DISM /Online /Cleanup-Image /StartComponentCleanup` は `C:\\Windows\\WinSxS` にある置き換え済みのコンポーネントを削除します。Installer フォルダーには触れませんが、Windows フォルダーを本当に膨らませているのは WinSxS であることが多いのです。",
             "3 番目の孤立パッチの削除は、インストーラーのデータベースと照合するツールを使う場合にのみ安全です。そうしたツールはフォルダー内の各ファイルをインストール済み製品の参照リストと突き合わせ、どの製品も所有していないファイルだけを印付けします。手作業で試みず、作業前に必ず復元ポイントを作成してください。",
+          ],
+        },
+        {
+          title: "Disk Mopで残ったインストーラーファイルを確認する",
+          content: [
+            "Windows版Disk Mop（diskmop.comからダウンロードしたバージョン1.1.41以降）はこの確認を代わりに行います。［Windowsの使用領域］ページの「残ったインストーラーファイル」は、C:\\Windows\\Installer内の.msiと.mspのうち、インストール済みのどのプログラムやパッチからも参照されていないものを対象にします。Windows Installerサービスとレジストリの両方と照合します。管理者権限が必要です。",
+            "直近7日以内にフォルダーに入ったファイルには触れず、インストールの実行中は調べず、$PatchCache$も対象外です。ファイルはごみ箱に移動するので元に戻せます。空にすると容量が空きます。量はパソコンによって大きく異なり、わずかな場合もあります。削除は1 GBの無料枠に数えられ、それを超える場合はライセンスが必要です。",
           ],
         },
         {
