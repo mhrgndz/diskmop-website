@@ -86,6 +86,8 @@ import { findLargeFilesMac } from "./find-large-files-mac";
 import { removeStartupItemsMac } from "./remove-startup-items-mac";
 import { deleteAppLeftoversMac } from "./delete-app-leftovers-mac";
 import { xcodeDockerStorageMac } from "./xcode-docker-storage-mac";
+import { uninstallAppsOnMac } from "./uninstall-apps-on-mac";
+import { deleteLocalAiModels } from "./delete-local-ai-models";
 import { howToFreeUpRamWindows11 } from "./how-to-free-up-ram-windows-11";
 import { cleanTempFilesCommandLineWindows } from "./clean-temp-files-command-line-windows";
 import { ssdOverprovisioningGuide } from "./ssd-overprovisioning-guide";
@@ -93,6 +95,9 @@ import { systemVolumeInformationHugeFix } from "./system-volume-information-huge
 import { browserCacheVsCookiesCleanup } from "./browser-cache-vs-cookies-cleanup";
 
 export const articles: Article[] = [
+  // 2027-01-01: Mac 1.1.22 (Uygulamalar sayfası, Yapay zekâ ve geliştirici sekmesi) rehberleri; iddialar Mac kaynak koduyla doğrulandı. 18 dil.
+  uninstallAppsOnMac,
+  deleteLocalAiModels,
   howToFreeUpRamWindows11,
   cleanTempFilesCommandLineWindows,
   ssdOverprovisioningGuide,

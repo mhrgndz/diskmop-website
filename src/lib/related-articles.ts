@@ -30,6 +30,8 @@ const ANDROID_SLUGS = new Set([
 ]);
 
 const MAC_SLUGS = new Set([
+  "uninstall-apps-on-mac",
+  "delete-local-ai-models",
   "clear-system-data-mac",
   "mac-startup-disk-almost-full",
   "icloud-taking-up-mac-storage",
@@ -83,6 +85,8 @@ export function getPlatformForSlug(slug: string): Platform {
  */
 const HANDPICKED_RELATED: Record<string, string[]> = {
   // Mac Kümesi
+  "uninstall-apps-on-mac": ["delete-app-leftovers-mac", "mac-startup-disk-almost-full", "disk-mop-vs-cleanmymac"],
+  "delete-local-ai-models": ["xcode-docker-storage-mac", "find-large-files-mac", "mac-startup-disk-almost-full"],
   "clear-system-data-mac": [
     "disk-mop-vs-cleanmymac",
     "mac-startup-disk-almost-full",
