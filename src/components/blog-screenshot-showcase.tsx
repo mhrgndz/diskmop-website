@@ -19,7 +19,7 @@ interface FeatureInfo {
   id: string;
   tabIndex: number;
   /** Urun vitrininde sekmesi olmayan ozellik: ad ve aciklama blog.<key>Name / <key>Description'dan gelir. */
-  blogKey?: "appdataMap";
+  blogKey?: "appdataMap" | "macApps" | "macAiDev";
 }
 
 const MOBILE_SLUGS = new Set([
@@ -82,6 +82,13 @@ const SLUG_FEATURE_MAP: Record<string, FeatureInfo> = {
   "uninstall-leftovers-cleaner": { id: "uninstall-leftovers", tabIndex: 16 },
 
   // macOS ozel makaleleri
+  "uninstall-apps-on-mac": { id: "applications", tabIndex: -1, blogKey: "macApps" },
+  "delete-local-ai-models": { id: "ai-developer", tabIndex: -1, blogKey: "macAiDev" },
+  "delete-app-leftovers-mac": { id: "uninstall-leftovers", tabIndex: 16 },
+  "find-duplicate-files-mac": { id: "duplicates", tabIndex: 3 },
+  "find-large-files-mac": { id: "large-files", tabIndex: 2 },
+  "remove-startup-items-mac": { id: "startup", tabIndex: 10 },
+  "xcode-docker-storage-mac": { id: "mac-space", tabIndex: 6 },
   "clear-system-data-mac": { id: "cache", tabIndex: 6 },
   "mac-purgeable-space-local-snapshots": { id: "disk-analysis", tabIndex: 1 },
   "mac-startup-disk-almost-full": { id: "disk-analysis", tabIndex: 1 },
@@ -147,13 +154,17 @@ export function BlogScreenshotShowcase({
   const osLabel = isMac ? "macOS" : win.label;
   const downloadPlatform: DownloadPlatform = isMac ? "mac" : win.platform;
 
-  const shotSrc = appShotSrc(shotForFeature(feature.id), locale);
+  const shotSrc = appShotSrc(
+    shotForFeature(feature.id),
+    locale,
+    isMac ? "mac" : "windows",
+  );
 
   return (
     <div className="my-10 overflow-hidden rounded-2xl border border-border/80 bg-gradient-to-b from-card to-card/50 shadow-xl shadow-brand-500/5 ring-1 ring-border/50">
       {/* Pencere Mock Basligi */}
       <div className="flex items-center justify-between border-b border-border/70 bg-muted/60 px-4 py-3 backdrop-blur-sm">
-        <div className="flex items-center gap-2">
+        <div className={`flex items-center gap-2 ${isMac ? "invisible" : ""}`}>
           <span className="h-3 w-3 rounded-full bg-red-500/80 shadow-sm" />
           <span className="h-3 w-3 rounded-full bg-amber-500/80 shadow-sm" />
           <span className="h-3 w-3 rounded-full bg-emerald-500/80 shadow-sm" />

@@ -21,7 +21,10 @@ export function Hero({ versions }: { versions?: Pick<LiveVersions, "windows"> })
   // iPhone/iPad ziyaretçisine masaüstü ürünü değil iPhone uygulaması anlatılır:
   // metinler `hero.ios.*`'tan gelir, ana düğme doğrudan App Store'a gider ve
   // Windows ekran görüntüsü gösterilmez.
-  const isIOS = useOSDetection() === "ios";
+  const os = useOSDetection();
+  const isIOS = os === "ios";
+  // Mac ziyaretçisi Mac uygulamasını görür (sunucu çıktısı Windows; tarayıcıda değişir).
+  const isMac = os === "mac";
   // Sunucunun canlı değeri ilk çıktıda basılır; tarayıcıda API yeniden okunur (sabit sayı yalnız yedek).
   const { windowsVersion } = useAppInfo();
   const winVersion = windowsVersion || versions?.windows || APP_VERSIONS.windows;
@@ -158,7 +161,7 @@ export function Hero({ versions }: { versions?: Pick<LiveVersions, "windows"> })
             >
               <div className="overflow-hidden rounded-[14px] bg-navy shadow-[0_40px_70px_-28px_rgba(11,27,51,0.5),0_0_0_1px_rgba(11,27,51,0.14)]">
                 <Image
-                  src={appShotSrc("overview", locale)}
+                  src={appShotSrc("overview", locale, isMac ? "mac" : "windows")}
                   alt={tApp("screenshotAlt")}
                   width={1076}
                   height={759}
@@ -168,7 +171,7 @@ export function Hero({ versions }: { versions?: Pick<LiveVersions, "windows"> })
                 />
               </div>
               <figcaption className="mt-3.5 font-mono text-[12.5px] text-muted-foreground">
-                DiskMop {winVersion} · Windows
+                DiskMop {isMac ? APP_VERSIONS.mac : winVersion} · {isMac ? "macOS" : "Windows"}
               </figcaption>
             </motion.figure>
           )}
