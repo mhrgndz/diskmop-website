@@ -570,7 +570,6 @@
     "appdataMapDescription": "Doar Windows: vezi ce aplicații umplu Local, LocalLow și Roaming și golește doar folderele lor de cache, fișiere temporare, dump-uri de eroare și jurnale. Setările și datele aplicațiilor rămân neatinse.",
     "showcaseCaption": "DiskMop automatizează tot acest proces, ca să scanezi și să cureți în siguranță cu un singur clic, fără să umbli la setări manuale.",
     "tableOfContents": "Cuprins",
-    "testedOn": "Testat pe",
     "verifiedSafe": "Verificat ca sigur de echipa de inginerie de sisteme Disk Mop",
     "lastUpdated": "Ultima actualizare",
     "share": "Distribuie",

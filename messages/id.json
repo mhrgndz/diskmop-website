@@ -574,7 +574,6 @@
     "appdataMapDescription": "Khusus Windows: lihat aplikasi mana yang memenuhi Local, LocalLow, dan Roaming, lalu kosongkan hanya folder cache, file sementara, crash dump, dan log-nya. Pengaturan dan data aplikasi tetap utuh.",
     "showcaseCaption": "DiskMop mengotomatiskan seluruh proses ini, sehingga Anda bisa memindai dan membersihkan dengan aman dalam satu klik tanpa menyentuh pengaturan manual.",
     "tableOfContents": "Daftar Isi",
-    "testedOn": "Diuji Pada",
     "verifiedSafe": "Diverifikasi aman oleh Tim Rekayasa Sistem Disk Mop",
     "lastUpdated": "Terakhir diperbarui",
     "share": "Bagikan",

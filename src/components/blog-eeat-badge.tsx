@@ -3,7 +3,6 @@ import { ShieldCheck, Cpu, CheckCircle2 } from "lucide-react";
 interface BlogEeatBadgeProps {
   platform?: "windows" | "mac" | "ios" | "android" | "all";
   updatedDate: string;
-  testedOnLabel: string;
   verifiedSafeLabel: string;
   lastUpdatedLabel: string;
 }
@@ -11,20 +10,17 @@ interface BlogEeatBadgeProps {
 export function BlogEeatBadge({
   platform = "all",
   updatedDate,
-  testedOnLabel,
   verifiedSafeLabel,
   lastUpdatedLabel,
 }: BlogEeatBadgeProps) {
-  let platformDetails = "Windows 11 24H2 & macOS Sequoia";
-  if (platform === "windows") {
-    platformDetails = "Windows 11 24H2 & 10 (Build 26100+)";
-  } else if (platform === "mac") {
-    platformDetails = "macOS Sequoia 15.1 & Sonoma 14";
-  } else if (platform === "ios") {
-    platformDetails = "iOS 18 & iPadOS 18 (PhotoKit)";
-  } else if (platform === "android") {
-    platformDetails = "Android 15 & 14 (Scoped Storage)";
-  }
+  // Yazının ilgili olduğu sistem. Sürüm numarası ve "test edildi" yazılmaz: yazı başına test kaydı yok.
+  const platformName = {
+    windows: "Windows 10 & 11",
+    mac: "macOS",
+    ios: "iOS & iPadOS",
+    android: "Android",
+    all: "Windows & macOS",
+  }[platform];
 
   return (
     <aside
@@ -44,10 +40,7 @@ export function BlogEeatBadge({
         <div className="flex flex-wrap items-center gap-4 text-xs text-muted-foreground">
           <span className="flex items-center gap-1.5 font-mono">
             <Cpu className="h-3.5 w-3.5 text-brand-600 dark:text-brand-400" />
-            <strong className="text-foreground/90 font-medium">
-              {testedOnLabel}:
-            </strong>{" "}
-            {platformDetails}
+            {platformName}
           </span>
           <span className="flex items-center gap-1.5">
             <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" />

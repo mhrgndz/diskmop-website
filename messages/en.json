@@ -586,7 +586,6 @@
     "appdataMapDescription": "Windows only: see which apps fill Local, LocalLow and Roaming, and empty just their cache, temp, crash-dump and log folders. Settings and app data stay untouched.",
     "showcaseCaption": "DiskMop automates this entire process, letting you safely scan and clean in one click without touching manual settings.",
     "tableOfContents": "Table of Contents",
-    "testedOn": "Tested On",
     "verifiedSafe": "Verified safe by Disk Mop Systems Engineering Team",
     "lastUpdated": "Last updated",
     "share": "Share",

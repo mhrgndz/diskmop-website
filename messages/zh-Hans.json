@@ -567,7 +567,6 @@
     "appdataMapDescription": "仅限 Windows：查看哪些应用占满了 Local、LocalLow 和 Roaming，只清空它们的缓存、临时文件、崩溃转储和日志文件夹。设置和应用数据保持不变。",
     "showcaseCaption": "DiskMop 将整个过程自动化，让你无需手动设置，一键即可安全扫描和清理。",
     "tableOfContents": "目录",
-    "testedOn": "测试环境",
     "verifiedSafe": "已由 Disk Mop 系统工程团队验证安全",
     "lastUpdated": "最后更新",
     "share": "分享",

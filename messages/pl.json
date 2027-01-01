@@ -574,7 +574,6 @@
     "appdataMapDescription": "Tylko Windows: zobacz, które aplikacje zapełniają Local, LocalLow i Roaming, i opróżniaj wyłącznie ich foldery pamięci podręcznej, plików tymczasowych, zrzutów awarii i dzienników. Ustawienia i dane aplikacji pozostają nietknięte.",
     "showcaseCaption": "DiskMop automatyzuje cały ten proces, dzięki czemu możesz bezpiecznie skanować i czyścić jednym kliknięciem, nie ruszając ustawień ręcznych.",
     "tableOfContents": "Spis treści",
-    "testedOn": "Testowano na",
     "verifiedSafe": "Bezpieczeństwo zweryfikowane przez zespół inżynierii systemowej Disk Mop",
     "lastUpdated": "Ostatnia aktualizacja",
     "share": "Udostępnij",

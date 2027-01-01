@@ -586,7 +586,6 @@
     "appdataMapDescription": "Só no Windows: veja quais aplicativos enchem Local, LocalLow e Roaming e esvazie apenas as pastas de cache, temporários, despejos de falha e logs. Configurações e dados dos aplicativos ficam intactos.",
     "showcaseCaption": "O DiskMop automatiza todo o processo, permitindo que você verifique e limpe com segurança em um clique, sem configurações manuais.",
     "tableOfContents": "Índice de conteúdo",
-    "testedOn": "Testado em",
     "verifiedSafe": "Verificado e testado pela equipe de engenharia do Disk Mop",
     "lastUpdated": "Última atualização",
     "share": "Compartilhar",

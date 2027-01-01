@@ -257,7 +257,6 @@ export default async function ArticlePage({
           <BlogEeatBadge
             platform={platform}
             updatedDate={article.updated || article.date}
-            testedOnLabel={t("testedOn")}
             verifiedSafeLabel={t("verifiedSafe")}
             lastUpdatedLabel={t("lastUpdated")}
           />
