@@ -72,6 +72,11 @@ const WINDOWS_COMPARISON_SLUGS = new Set([
   "disk-mop-vs-storage-sense",
 ]);
 
+/** Hem Mac hem Windows anlatan yazılar: indirme düğmesi ve ekran görüntüsü ziyaretçinin sistemine göre seçilir. */
+export function isMacAndWindowsArticle(slug: string): boolean {
+  return slug === "delete-local-ai-models";
+}
+
 export function getPlatformForSlug(slug: string): Platform {
   if (IOS_SLUGS.has(slug)) return "ios";
   if (ANDROID_SLUGS.has(slug)) return "android";
@@ -84,6 +89,7 @@ export function getPlatformForSlug(slug: string): Platform {
  * manuel iç link öncelik haritası.
  */
 const HANDPICKED_RELATED: Record<string, string[]> = {
+  "uninstall-programs-windows": ["appdata-folder-cleanup", "c-drive-full-for-no-reason", "free-up-disk-space-for-gaming"],
   // Mac Kümesi
   "uninstall-apps-on-mac": ["delete-app-leftovers-mac", "mac-startup-disk-almost-full", "disk-mop-vs-cleanmymac"],
   "delete-local-ai-models": ["xcode-docker-storage-mac", "find-large-files-mac", "mac-startup-disk-almost-full"],

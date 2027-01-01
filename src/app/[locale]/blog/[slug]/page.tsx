@@ -13,7 +13,7 @@ import {
   articlesIn,
 } from "@/content/articles";
 import { AvailableLocales } from "@/components/available-locales";
-import { getRelatedArticles, getPlatformForSlug } from "@/lib/related-articles";
+import { getRelatedArticles, getPlatformForSlug, isMacAndWindowsArticle } from "@/lib/related-articles";
 import { FormattedText } from "@/components/formatted-text";
 import { localeHref } from "@/lib/locale-path";
 import { alternatesFor, socialFor } from "@/lib/seo";
@@ -95,6 +95,8 @@ export default async function ArticlePage({
 
   const related = getRelatedArticles(article, articlesIn(locale), 3);
   const platform = getPlatformForSlug(slug);
+  // undefined = düğme ve görsel ziyaretçinin sistemine göre seçilir.
+  const ctaPlatform = isMacAndWindowsArticle(slug) ? undefined : platform;
 
   const tocItems: TocItem[] = [];
   if (content.keyTakeaways && content.keyTakeaways.length > 0) {
@@ -255,7 +257,7 @@ export default async function ArticlePage({
           </p>
 
           <BlogEeatBadge
-            platform={platform}
+            platform={ctaPlatform ?? "all"}
             updatedDate={article.updated || article.date}
             verifiedSafeLabel={t("verifiedSafe")}
             lastUpdatedLabel={t("lastUpdated")}
@@ -320,7 +322,7 @@ export default async function ArticlePage({
           variant="inline"
           customTitle={content.ctaText}
           customSubtitle={t("inlineCtaSubtitle")}
-          articlePlatform={platform}
+          articlePlatform={ctaPlatform}
           articleSlug={slug}
         />
 
@@ -554,7 +556,7 @@ export default async function ArticlePage({
                 <BlogScreenshotShowcase
                   slug={slug}
                   locale={locale}
-                  articlePlatform={platform}
+                  articlePlatform={ctaPlatform}
                 />
               )}
             </Fragment>
@@ -615,7 +617,7 @@ export default async function ArticlePage({
           variant="bottom"
           customTitle={content.ctaText}
           customSubtitle={t("inlineCtaSubtitle")}
-          articlePlatform={platform}
+          articlePlatform={ctaPlatform}
           articleSlug={slug}
         />
 
@@ -668,7 +670,7 @@ export default async function ArticlePage({
       </main>
       <BlogStickyBar
         customTitle={content.ctaText}
-        articlePlatform={platform}
+        articlePlatform={ctaPlatform}
         articleSlug={slug}
       />
       <Footer />

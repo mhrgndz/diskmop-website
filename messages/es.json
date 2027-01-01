@@ -582,6 +582,8 @@
     "macAppsDescription": "Quite una app junto con lo que dejó en su Biblioteca. Todo va a la Papelera.",
     "macAiDevName": "IA y desarrollo",
     "macAiDevDescription": "Modelos de IA descargados y los node_modules de sus proyectos. Nada está marcado: un modelo habrá que volver a descargarlo, node_modules vuelve con npm install.",
+    "winAppsName": "Aplicaciones",
+    "winAppsDescription": "Programas ordenados por tamaño, eliminados con sus propios desinstaladores. Nada está marcado.",
     "appdataMapName": "Mapa de AppData",
     "appdataMapDescription": "Solo Windows: mira qué aplicaciones llenan Local, LocalLow y Roaming y vacía solo sus carpetas de caché, temporales, volcados de errores y registros. La configuración y los datos de las aplicaciones no se tocan.",
     "showcaseCaption": "DiskMop automatiza todo este proceso, permitiéndote escanear y limpiar de forma segura en un solo clic sin ajustes manuales.",

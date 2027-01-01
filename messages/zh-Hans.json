@@ -563,6 +563,8 @@
     "macAppsDescription": "删除应用及其在资源库中留下的数据。所有内容都会移到废纸篓。",
     "macAiDevName": "AI 与开发",
     "macAiDevDescription": "已下载的 AI 模型和项目的 node_modules。默认不勾选任何项目：模型需要重新下载，node_modules 可用 npm install 恢复。",
+    "winAppsName": "应用程序",
+    "winAppsDescription": "程序按大小列出，使用各自的卸载程序删除。默认不勾选。",
     "appdataMapName": "AppData 地图",
     "appdataMapDescription": "仅限 Windows：查看哪些应用占满了 Local、LocalLow 和 Roaming，只清空它们的缓存、临时文件、崩溃转储和日志文件夹。设置和应用数据保持不变。",
     "showcaseCaption": "DiskMop 将整个过程自动化，让你无需手动设置，一键即可安全扫描和清理。",

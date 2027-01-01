@@ -1,6 +1,6 @@
 // Uygulama ekran görüntüleri, uydurma "Alex" bilgisayarının demo verisiyle alınır (gerçek dosya adı görünmez).
 // Uygulamanın ekranı değişince yeniden çekilir.
-// - Windows: public/screenshots/<dil>/<ekran>.webp (8 dil × 11 ekran, 1076×759)
+// - Windows: public/screenshots/<dil>/<ekran>.webp (18 dil × 13 ekran, 1076×759; Windows 1.1.41)
 // - macOS:   public/screenshots/mac/<dil>/<ekran>.webp (18 dil × 13 ekran, 1614×1138; Mac 1.1.22)
 // APP_SHOT_W/H yalnız en-boy oranıdır; iki platformda aynıdır.
 
@@ -21,25 +21,19 @@ export type AppShot =
   | "health"
   | "privacy"
   | "settings"
-  // yalnız macOS uygulamasında
   | "applications"
   | "ai-developer";
 
 export type ShotPlatform = "windows" | "mac";
 
-/** Windows çekimi olan diller; sitenin diğer dilleri (varsa) İngilizce görüntüye düşer. */
-const SHOT_LOCALES = ["en", "tr", "de", "fr", "es", "it", "pt", "ja"];
-
-const MAC_ONLY_SHOTS: AppShot[] = ["applications", "ai-developer"];
-
 export const appShotSrc = (
   shot: AppShot,
   locale: string,
   platform: ShotPlatform = "windows",
-) =>
-  platform === "mac" || MAC_ONLY_SHOTS.includes(shot)
-    ? `/screenshots/mac/${(LOCALES as readonly string[]).includes(locale) ? locale : "en"}/${shot}.webp`
-    : `/screenshots/${SHOT_LOCALES.includes(locale) ? locale : "en"}/${shot}.webp`;
+) => {
+  const folder = (LOCALES as readonly string[]).includes(locale) ? locale : "en";
+  return `/screenshots/${platform === "mac" ? "mac/" : ""}${folder}/${shot}.webp`;
+};
 
 /**
  * Eski sekme/özellik kimlikleri (blog eşlemesi ve ürün vitrini) → uygulamadaki en yakın ekran.

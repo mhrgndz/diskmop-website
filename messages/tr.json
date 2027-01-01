@@ -582,6 +582,8 @@
     "macAppsDescription": "Bir uygulamayı Library'de bıraktıklarıyla birlikte kaldırın. Her şey Çöp Kutusu'na gider.",
     "macAiDevName": "Yapay zekâ ve geliştirici",
     "macAiDevDescription": "İndirilmiş yapay zekâ modelleri ve projelerinizin node_modules klasörleri. Hiçbiri işaretli gelmez: model yeniden indirilir, node_modules npm install ile geri gelir.",
+    "winAppsName": "Uygulamalar",
+    "winAppsDescription": "Programlar boyutuna göre listelenir, kendi kaldırıcılarıyla silinir. Hiçbiri işaretli gelmez.",
     "appdataMapName": "AppData Haritası",
     "appdataMapDescription": "Yalnız Windows: Local, LocalLow ve Roaming klasörlerini hangi uygulamaların doldurduğunu görün, yalnızca önbellek, geçici dosya, çökme dökümü ve günlük klasörlerini boşaltın. Ayarlar ve uygulama verileri olduğu gibi kalır.",
     "showcaseCaption": "DiskMop bu işlemi otomatikleştirir; karmaşık ayarlarla uğraşmadan tek tıkla güvenle temizlemenizi sağlar.",

@@ -19,7 +19,7 @@ interface FeatureInfo {
   id: string;
   tabIndex: number;
   /** Urun vitrininde sekmesi olmayan ozellik: ad ve aciklama blog.<key>Name / <key>Description'dan gelir. */
-  blogKey?: "appdataMap" | "macApps" | "macAiDev";
+  blogKey?: "appdataMap" | "macApps" | "macAiDev" | "winApps";
 }
 
 const MOBILE_SLUGS = new Set([
@@ -82,6 +82,7 @@ const SLUG_FEATURE_MAP: Record<string, FeatureInfo> = {
   "uninstall-leftovers-cleaner": { id: "uninstall-leftovers", tabIndex: 16 },
 
   // macOS ozel makaleleri
+  "uninstall-programs-windows": { id: "applications", tabIndex: -1, blogKey: "winApps" },
   "uninstall-apps-on-mac": { id: "applications", tabIndex: -1, blogKey: "macApps" },
   "delete-local-ai-models": { id: "ai-developer", tabIndex: -1, blogKey: "macAiDev" },
   "delete-app-leftovers-mac": { id: "uninstall-leftovers", tabIndex: 16 },

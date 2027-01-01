@@ -582,6 +582,8 @@
     "macAppsDescription": "Entfernen Sie ein Programm samt allem, was es in Ihrer Library abgelegt hat. Alles landet im Papierkorb.",
     "macAiDevName": "KI & Entwicklung",
     "macAiDevDescription": "Heruntergeladene KI-Modelle und die node_modules Ihrer Projekte. Nichts ist angehakt: Ein Modell muss neu geladen werden, node_modules kommt mit npm install zurück.",
+    "winAppsName": "Programme",
+    "winAppsDescription": "Programme nach Größe, entfernt mit ihren eigenen Deinstallationsprogrammen. Nichts ist angehakt.",
     "appdataMapName": "AppData-Karte",
     "appdataMapDescription": "Nur Windows: Sehen Sie, welche Apps Local, LocalLow und Roaming füllen, und leeren Sie nur deren Cache-, Temp-, Absturzabbild- und Protokollordner. Einstellungen und App-Daten bleiben unberührt.",
     "showcaseCaption": "DiskMop automatisiert diesen Vorgang vollständig: Scannen und bereinigen Sie sicher mit einem Klick ohne manuelle Einstellungen.",

@@ -57,7 +57,7 @@ export const deleteLocalAiModels: Article = {
         ]
       },
       "howTo": {
-        "name": "Remove unused AI models and node_modules with Disk Mop on Mac",
+        "name": "Remove unused AI models and node_modules with Disk Mop",
         "totalTime": "PT10M",
         "steps": [
           {
@@ -73,8 +73,8 @@ export const deleteLocalAiModels: Article = {
             "text": "Check the name of each model and project before ticking it."
           },
           {
-            "name": "Move to Trash",
-            "text": "Move the ticked items to the Trash, then empty the Trash to free the space."
+            "name": "Move to Trash or Recycle Bin",
+            "text": "Move the ticked items to the Trash (the Recycle Bin on Windows), then empty it to free the space."
           }
         ]
       },
@@ -106,6 +106,13 @@ export const deleteLocalAiModels: Article = {
             "Disk Mop for Mac (version 1.1.22 or later, downloaded from diskmop.com) gathers LM Studio, Hugging Face and Ollama models and project node_modules folders in the AI & developer tab.",
             "It looks in the default model folders only, keeps Ollama files that another model still uses, and does not search other disks or network shares."
           ]
+        },
+        {
+          "title": "Seeing Everything in One List on Windows",
+          "content": [
+            "Disk Mop for Windows (version 1.1.41 or later, downloaded from diskmop.com) has the same AI & developer tab under Large & duplicate files. It lists LM Studio, Hugging Face and Ollama models and the node_modules folders of your projects; nothing is ticked, and what you remove goes to the Recycle Bin.",
+            "Models are looked for in their default folders and where OLLAMA_MODELS or HF_HOME point. node_modules folders are searched in your user folder, or in the drive or folder you choose, and only where a package.json sits beside them; hidden folders, AppData and Windows folders are skipped."
+          ]
         }
       ],
       "faq": [
@@ -123,13 +130,13 @@ export const deleteLocalAiModels: Article = {
         },
         {
           "question": "Why is the disk still full after moving models to the Trash?",
-          "answer": "Files in the Trash still use space. Empty the Trash to get it back."
+          "answer": "Files in the Trash or Recycle Bin still use space. Empty it to get the space back."
         }
       ],
       "verdict": [
         "Check the three model folders first, then your old projects. Removing what you can download again is usually the quickest way to win back tens of gigabytes on a developer machine."
       ],
-      "ctaText": "Download Disk Mop for Mac free"
+      "ctaText": "Download Disk Mop free"
     },
     "tr": {
       "title": "Ollama ve LM Studio Modelleri Nerede Saklanır, Nasıl Silinir?",
@@ -180,7 +187,7 @@ export const deleteLocalAiModels: Article = {
         ]
       },
       "howTo": {
-        "name": "Mac'te Disk Mop ile kullanılmayan modelleri ve node_modules klasörlerini kaldırma",
+        "name": "Kullanılmayan yapay zekâ modellerini ve node_modules'u Disk Mop ile silme",
         "totalTime": "PT10M",
         "steps": [
           {
@@ -196,8 +203,8 @@ export const deleteLocalAiModels: Article = {
             "text": "İşaretlemeden önce her modelin ve projenin adına bakın."
           },
           {
-            "name": "Çöp Kutusu'na taşıyın",
-            "text": "İşaretlileri Çöp Kutusu'na taşıyın, yeri açmak için Çöp Kutusu'nu boşaltın."
+            "name": "Çöp Kutusu'na ya da Geri Dönüşüm Kutusu'na taşıyın",
+            "text": "İşaretlediklerinizi Çöp Kutusu'na (Windows'ta Geri Dönüşüm Kutusu) taşıyın, yer açmak için kutuyu boşaltın."
           }
         ]
       },
@@ -229,6 +236,13 @@ export const deleteLocalAiModels: Article = {
             "Mac için Disk Mop (diskmop.com'dan indirilen 1.1.22 ve sonrası), LM Studio, Hugging Face ve Ollama modellerini ve projelerin node_modules klasörlerini Yapay zekâ ve geliştirici sekmesinde toplar.",
             "Yalnız varsayılan model klasörlerine bakar, başka bir modelin kullandığı Ollama dosyalarını tutar ve başka diskleri ya da ağ paylaşımlarını aramaz."
           ]
+        },
+        {
+          "title": "Windows'ta Hepsini Tek Listede Görmek",
+          "content": [
+            "Windows için Disk Mop'ta (1.1.41 ve sonrası, diskmop.com'dan indirilen) aynı Yapay zekâ ve geliştirici sekmesi Büyük ve kopya dosyalar altında yer alır. LM Studio, Hugging Face ve Ollama modellerini ve projelerinizin node_modules klasörlerini listeler; hiçbiri işaretli gelmez, sildikleriniz Geri Dönüşüm Kutusu'na gider.",
+            "Modeller varsayılan klasörlerinde ve OLLAMA_MODELS ya da HF_HOME'un gösterdiği yerde aranır. node_modules klasörleri kullanıcı klasörünüzde ya da seçtiğiniz sürücü veya klasörde, yalnız yanında package.json varsa aranır; gizli klasörler, AppData ve Windows klasörleri atlanır."
+          ]
         }
       ],
       "faq": [
@@ -246,13 +260,13 @@ export const deleteLocalAiModels: Article = {
         },
         {
           "question": "Modelleri Çöp Kutusu'na taşıdım, disk neden hâlâ dolu?",
-          "answer": "Çöp Kutusu'ndaki dosyalar yer tutmaya devam eder. Yeri geri almak için Çöp Kutusu'nu boşaltın."
+          "answer": "Çöp Kutusu ya da Geri Dönüşüm Kutusu'ndaki dosyalar yer kaplamaya devam eder. Alanı geri almak için kutuyu boşaltın."
         }
       ],
       "verdict": [
         "Önce üç model klasörüne, sonra eski projelerinize bakın. Yeniden indirebileceklerinizi kaldırmak, geliştirici bilgisayarında onlarca gigabayt kazanmanın genellikle en hızlı yoludur."
       ],
-      "ctaText": "Mac için Disk Mop'u ücretsiz indirin"
+      "ctaText": "Disk Mop'u ücretsiz indirin"
     },
     "de": {
       "title": "Wo Ollama und LM Studio Modelle speichern und wie man sie löscht",
@@ -303,7 +317,7 @@ export const deleteLocalAiModels: Article = {
         ]
       },
       "howTo": {
-        "name": "Ungenutzte Modelle und node_modules auf dem Mac mit Disk Mop entfernen",
+        "name": "Ungenutzte KI-Modelle und node_modules mit Disk Mop entfernen",
         "totalTime": "PT10M",
         "steps": [
           {
@@ -320,7 +334,7 @@ export const deleteLocalAiModels: Article = {
           },
           {
             "name": "In den Papierkorb legen",
-            "text": "Verschieben Sie die Auswahl und leeren Sie den Papierkorb, um den Platz freizugeben."
+            "text": "Legen Sie die angehakten Einträge in den Papierkorb und leeren Sie ihn, um den Platz freizugeben."
           }
         ]
       },
@@ -352,6 +366,13 @@ export const deleteLocalAiModels: Article = {
             "Disk Mop für Mac (ab Version 1.1.22 von diskmop.com) sammelt Modelle von LM Studio, Hugging Face und Ollama sowie node_modules im Tab KI & Entwicklung.",
             "Durchsucht werden nur die Standardordner der Modelle; von anderen Modellen genutzte Ollama-Dateien bleiben, andere Laufwerke und Netzfreigaben werden nicht durchsucht."
           ]
+        },
+        {
+          "title": "Unter Windows alles in einer Liste sehen",
+          "content": [
+            "Disk Mop für Windows (ab Version 1.1.41, von diskmop.com) hat denselben Tab KI & Entwicklung unter Große & doppelte Dateien. Er listet Modelle von LM Studio, Hugging Face und Ollama sowie die node_modules-Ordner Ihrer Projekte; nichts ist angehakt, und Entferntes landet im Papierkorb.",
+            "Modelle werden in ihren Standardordnern gesucht und dort, wohin OLLAMA_MODELS oder HF_HOME zeigen. node_modules-Ordner werden im Benutzerordner oder im gewählten Laufwerk oder Ordner gesucht, und nur wenn daneben eine package.json liegt; versteckte Ordner, AppData und Windows-Ordner werden übersprungen."
+          ]
         }
       ],
       "faq": [
@@ -369,13 +390,13 @@ export const deleteLocalAiModels: Article = {
         },
         {
           "question": "Warum ist die Platte trotz Papierkorb noch voll?",
-          "answer": "Dateien im Papierkorb belegen weiter Platz. Leeren Sie ihn."
+          "answer": "Dateien im Papierkorb belegen weiterhin Platz. Leeren Sie ihn, um den Platz zurückzubekommen."
         }
       ],
       "verdict": [
         "Prüfen Sie zuerst die drei Modellordner, dann alte Projekte. Was sich erneut laden lässt, zu entfernen, bringt auf Entwicklerrechnern meist am schnellsten viele Gigabyte."
       ],
-      "ctaText": "Disk Mop für Mac kostenlos laden"
+      "ctaText": "Disk Mop kostenlos laden"
     },
     "fr": {
       "title": "Où Ollama et LM Studio stockent les modèles, et comment les supprimer",
@@ -426,7 +447,7 @@ export const deleteLocalAiModels: Article = {
         ]
       },
       "howTo": {
-        "name": "Supprimer modèles inutilisés et node_modules sur Mac avec Disk Mop",
+        "name": "Supprimer les modèles d'IA et node_modules inutilisés avec Disk Mop",
         "totalTime": "PT10M",
         "steps": [
           {
@@ -443,7 +464,7 @@ export const deleteLocalAiModels: Article = {
           },
           {
             "name": "Mettre à la Corbeille",
-            "text": "Déplacez la sélection puis videz la Corbeille pour libérer l’espace."
+            "text": "Mettez les éléments cochés à la Corbeille, puis videz-la pour libérer l'espace."
           }
         ]
       },
@@ -475,6 +496,13 @@ export const deleteLocalAiModels: Article = {
             "Disk Mop pour Mac (version 1.1.22 ou ultérieure de diskmop.com) réunit les modèles LM Studio, Hugging Face et Ollama et les node_modules dans l’onglet IA et développement.",
             "Seuls les dossiers par défaut des modèles sont examinés, les fichiers Ollama encore utilisés sont conservés, et les autres disques ou partages réseau ne sont pas parcourus."
           ]
+        },
+        {
+          "title": "Tout voir dans une seule liste sous Windows",
+          "content": [
+            "Disk Mop pour Windows (version 1.1.41 ou ultérieure, téléchargée sur diskmop.com) a le même onglet IA et développement sous Gros fichiers et doublons. Il liste les modèles LM Studio, Hugging Face et Ollama ainsi que les dossiers node_modules de vos projets ; rien n'est coché, et ce que vous retirez va dans la Corbeille.",
+            "Les modèles sont cherchés dans leurs dossiers par défaut et là où pointent OLLAMA_MODELS ou HF_HOME. Les dossiers node_modules sont cherchés dans votre dossier utilisateur, ou dans le disque ou dossier choisi, et seulement s'ils sont accompagnés d'un package.json ; les dossiers cachés, AppData et les dossiers Windows sont ignorés."
+          ]
         }
       ],
       "faq": [
@@ -492,13 +520,13 @@ export const deleteLocalAiModels: Article = {
         },
         {
           "question": "Pourquoi le disque reste-t-il plein ?",
-          "answer": "Les fichiers dans la Corbeille occupent toujours de la place. Videz-la."
+          "answer": "Les fichiers dans la Corbeille occupent toujours de l'espace. Videz-la pour le récupérer."
         }
       ],
       "verdict": [
         "Regardez d’abord les trois dossiers de modèles, puis vos anciens projets. Retirer ce qui se retélécharge est souvent le moyen le plus rapide de gagner des dizaines de gigaoctets."
       ],
-      "ctaText": "Télécharger Disk Mop pour Mac gratuitement"
+      "ctaText": "Télécharger gratuitement Disk Mop"
     },
     "es": {
       "title": "Dónde guardan los modelos Ollama y LM Studio y cómo borrarlos",
@@ -549,7 +577,7 @@ export const deleteLocalAiModels: Article = {
         ]
       },
       "howTo": {
-        "name": "Quitar modelos sin uso y node_modules en Mac con Disk Mop",
+        "name": "Eliminar modelos de IA y node_modules sin usar con Disk Mop",
         "totalTime": "PT10M",
         "steps": [
           {
@@ -565,8 +593,8 @@ export const deleteLocalAiModels: Article = {
             "text": "Comprueba el nombre de cada modelo y proyecto."
           },
           {
-            "name": "Mover a la Papelera",
-            "text": "Mueve lo marcado y vacía la Papelera para liberar el espacio."
+            "name": "Enviar a la Papelera",
+            "text": "Envíe lo marcado a la Papelera (Papelera de reciclaje en Windows) y vacíela para liberar el espacio."
           }
         ]
       },
@@ -598,6 +626,13 @@ export const deleteLocalAiModels: Article = {
             "Disk Mop para Mac (versión 1.1.22 o posterior de diskmop.com) reúne los modelos de LM Studio, Hugging Face y Ollama y los node_modules en la pestaña IA y desarrollo.",
             "Solo mira las carpetas predeterminadas de modelos, conserva los archivos de Ollama que otro modelo usa y no busca en otros discos ni recursos de red."
           ]
+        },
+        {
+          "title": "Verlo todo en una sola lista en Windows",
+          "content": [
+            "Disk Mop para Windows (versión 1.1.41 o posterior, descargada de diskmop.com) tiene la misma pestaña IA y desarrollo dentro de Grandes y duplicados. Lista los modelos de LM Studio, Hugging Face y Ollama y las carpetas node_modules de sus proyectos; nada está marcado y lo que quite va a la Papelera de reciclaje.",
+            "Los modelos se buscan en sus carpetas predeterminadas y donde apunten OLLAMA_MODELS o HF_HOME. Las carpetas node_modules se buscan en su carpeta de usuario, o en la unidad o carpeta que elija, y solo si tienen al lado un package.json; se omiten las carpetas ocultas, AppData y las de Windows."
+          ]
         }
       ],
       "faq": [
@@ -615,13 +650,13 @@ export const deleteLocalAiModels: Article = {
         },
         {
           "question": "¿Por qué el disco sigue lleno?",
-          "answer": "Lo que está en la Papelera sigue ocupando espacio. Vacíala."
+          "answer": "Los archivos de la Papelera siguen ocupando espacio. Vacíela para recuperarlo."
         }
       ],
       "verdict": [
         "Mira primero las tres carpetas de modelos y luego tus proyectos antiguos. Quitar lo que puedes volver a descargar suele ser la forma más rápida de ganar decenas de gigabytes."
       ],
-      "ctaText": "Descarga Disk Mop para Mac gratis"
+      "ctaText": "Descargue gratis Disk Mop"
     },
     "it": {
       "title": "Dove Ollama e LM Studio salvano i modelli e come eliminarli",
@@ -672,7 +707,7 @@ export const deleteLocalAiModels: Article = {
         ]
       },
       "howTo": {
-        "name": "Rimuovere modelli inutilizzati e node_modules su Mac con Disk Mop",
+        "name": "Rimuovere modelli di IA e node_modules inutilizzati con Disk Mop",
         "totalTime": "PT10M",
         "steps": [
           {
@@ -688,8 +723,8 @@ export const deleteLocalAiModels: Article = {
             "text": "Controlla il nome di ogni modello e progetto."
           },
           {
-            "name": "Sposta nel Cestino",
-            "text": "Sposta la selezione e svuota il Cestino per liberare spazio."
+            "name": "Spostare nel Cestino",
+            "text": "Spostate nel Cestino gli elementi selezionati, poi svuotatelo per liberare lo spazio."
           }
         ]
       },
@@ -721,6 +756,13 @@ export const deleteLocalAiModels: Article = {
             "Disk Mop per Mac (versione 1.1.22 o successiva da diskmop.com) raccoglie i modelli di LM Studio, Hugging Face e Ollama e i node_modules nella scheda IA e sviluppo.",
             "Guarda solo le cartelle predefinite dei modelli, conserva i file Ollama usati da altri modelli e non cerca su altri dischi o condivisioni di rete."
           ]
+        },
+        {
+          "title": "Vedere tutto in un unico elenco su Windows",
+          "content": [
+            "Disk Mop per Windows (versione 1.1.41 o successiva, scaricata da diskmop.com) ha la stessa scheda IA e sviluppo in File grandi e duplicati. Elenca i modelli di LM Studio, Hugging Face e Ollama e le cartelle node_modules dei vostri progetti; nulla è selezionato e ciò che rimuovete va nel Cestino.",
+            "I modelli sono cercati nelle cartelle predefinite e dove puntano OLLAMA_MODELS o HF_HOME. Le cartelle node_modules sono cercate nella cartella utente, o nell'unità o cartella scelta, e solo se accanto c'è un package.json; le cartelle nascoste, AppData e quelle di Windows sono saltate."
+          ]
         }
       ],
       "faq": [
@@ -738,13 +780,13 @@ export const deleteLocalAiModels: Article = {
         },
         {
           "question": "Perché il disco è ancora pieno?",
-          "answer": "I file nel Cestino occupano ancora spazio. Svuotalo."
+          "answer": "I file nel Cestino occupano ancora spazio. Svuotatelo per recuperarlo."
         }
       ],
       "verdict": [
         "Controlla prima le tre cartelle dei modelli, poi i vecchi progetti. Togliere ciò che puoi riscaricare è di solito il modo più rapido per recuperare decine di gigabyte."
       ],
-      "ctaText": "Scarica gratis Disk Mop per Mac"
+      "ctaText": "Scarica gratis Disk Mop"
     },
     "pt": {
       "title": "Onde Ollama e LM Studio guardam modelos e como apagá-los",
@@ -795,7 +837,7 @@ export const deleteLocalAiModels: Article = {
         ]
       },
       "howTo": {
-        "name": "Remover modelos sem uso e node_modules no Mac com o Disk Mop",
+        "name": "Remover modelos de IA e node_modules sem uso com o Disk Mop",
         "totalTime": "PT10M",
         "steps": [
           {
@@ -811,8 +853,8 @@ export const deleteLocalAiModels: Article = {
             "text": "Confira o nome de cada modelo e projeto."
           },
           {
-            "name": "Mova para o Lixo",
-            "text": "Mova o que marcou e esvazie o Lixo para liberar espaço."
+            "name": "Mover para a Lixeira",
+            "text": "Mova os itens marcados para a Lixeira e depois esvazie-a para liberar o espaço."
           }
         ]
       },
@@ -844,6 +886,13 @@ export const deleteLocalAiModels: Article = {
             "O Disk Mop para Mac (versão 1.1.22 ou posterior de diskmop.com) reúne modelos do LM Studio, Hugging Face e Ollama e os node_modules na aba IA e desenvolvimento.",
             "Olha apenas as pastas padrão dos modelos, mantém arquivos do Ollama usados por outro modelo e não busca em outros discos ou rede."
           ]
+        },
+        {
+          "title": "Ver tudo em uma lista no Windows",
+          "content": [
+            "O Disk Mop para Windows (versão 1.1.41 ou mais nova, baixada em diskmop.com) tem a mesma aba IA e desenvolvimento em Grandes e duplicados. Ela lista modelos do LM Studio, Hugging Face e Ollama e as pastas node_modules dos seus projetos; nada vem marcado e o que você remove vai para a Lixeira.",
+            "Os modelos são procurados nas pastas padrão e onde OLLAMA_MODELS ou HF_HOME apontarem. As pastas node_modules são procuradas na sua pasta de usuário, ou na unidade ou pasta escolhida, e apenas quando há um package.json ao lado; pastas ocultas, AppData e pastas do Windows são ignoradas."
+          ]
         }
       ],
       "faq": [
@@ -861,13 +910,13 @@ export const deleteLocalAiModels: Article = {
         },
         {
           "question": "Por que o disco continua cheio?",
-          "answer": "O que está no Lixo ainda ocupa espaço. Esvazie-o."
+          "answer": "Arquivos na Lixeira ainda ocupam espaço. Esvazie-a para recuperá-lo."
         }
       ],
       "verdict": [
         "Veja primeiro as três pastas de modelos e depois os projetos antigos. Remover o que dá para baixar de novo costuma ser o jeito mais rápido de ganhar dezenas de gigabytes."
       ],
-      "ctaText": "Baixe o Disk Mop para Mac grátis"
+      "ctaText": "Baixe grátis o Disk Mop"
     },
     "ja": {
       "title": "OllamaとLM Studioのモデル保存先と削除方法",
@@ -918,7 +967,7 @@ export const deleteLocalAiModels: Article = {
         ]
       },
       "howTo": {
-        "name": "MacのDisk Mopで不要なモデルとnode_modulesを削除する",
+        "name": "使わないAIモデルと node_modules をDisk Mopで削除する",
         "totalTime": "PT10M",
         "steps": [
           {
@@ -934,8 +983,8 @@ export const deleteLocalAiModels: Article = {
             "text": "モデル名とプロジェクト名を確認してから選びます。"
           },
           {
-            "name": "ゴミ箱に入れる",
-            "text": "選んだ項目を移動し、ゴミ箱を空にして容量を空けます。"
+            "name": "ゴミ箱に移動する",
+            "text": "チェックした項目をゴミ箱に移動し、空にすると容量が解放されます。"
           }
         ]
       },
@@ -967,6 +1016,13 @@ export const deleteLocalAiModels: Article = {
             "Mac版Disk Mop（diskmop.comの1.1.22以降）は、LM Studio、Hugging Face、Ollamaのモデルとプロジェクトのnode_modulesを「AI・開発」タブに集めます。",
             "モデルは既定の保存先のみを調べ、他のモデルが使うOllamaのファイルは残し、別のディスクやネットワーク共有は検索しません。"
           ]
+        },
+        {
+          "title": "Windowsでまとめて一覧する",
+          "content": [
+            "Windows版Disk Mop（diskmop.comからダウンロードしたバージョン1.1.41以降）にも、［大きなファイルと重複］の中に同じ［AI・開発］タブがあります。LM Studio、Hugging Face、Ollamaのモデルとプロジェクトの node_modules を一覧表示します。何もチェックされておらず、削除したものはごみ箱に移動します。",
+            "モデルは既定のフォルダーと、OLLAMA_MODELS または HF_HOME が指す場所で探します。node_modules はユーザーフォルダー、または選んだドライブやフォルダー内で、隣に package.json があるものだけを対象にします。隠しフォルダー、AppData、Windowsのフォルダーは除外します。"
+          ]
         }
       ],
       "faq": [
@@ -984,13 +1040,13 @@ export const deleteLocalAiModels: Article = {
         },
         {
           "question": "ゴミ箱に移しても空き容量が増えないのはなぜ？",
-          "answer": "ゴミ箱内のファイルも容量を使います。空にしてください。"
+          "answer": "ゴミ箱内のファイルは容量を使い続けます。空にして取り戻してください。"
         }
       ],
       "verdict": [
         "まず3つのモデルフォルダ、次に古いプロジェクトを確認しましょう。再ダウンロードできるものを削除するのが、数十GBを取り戻す一番の近道です。"
       ],
-      "ctaText": "Mac版Disk Mopを無料でダウンロード"
+      "ctaText": "Disk Mopを無料ダウンロード"
     },
     "ar": {
       "title": "أين يخزّن Ollama وLM Studio النماذج وكيف تحذفها",
@@ -1041,7 +1097,7 @@ export const deleteLocalAiModels: Article = {
         ]
       },
       "howTo": {
-        "name": "إزالة النماذج غير المستخدمة وnode_modules على Mac باستخدام Disk Mop",
+        "name": "إزالة نماذج الذكاء الاصطناعي وnode_modules غير المستخدمة باستخدام Disk Mop",
         "totalTime": "PT10M",
         "steps": [
           {
@@ -1057,8 +1113,8 @@ export const deleteLocalAiModels: Article = {
             "text": "تحقق من اسم كل نموذج ومشروع قبل تحديده."
           },
           {
-            "name": "انقل إلى سلة المهملات",
-            "text": "انقل العناصر المحددة ثم أفرغ السلة لتحرير المساحة."
+            "name": "النقل إلى سلة المهملات",
+            "text": "انقل العناصر المحددة إلى سلة المهملات (سلة المحذوفات في ويندوز)، ثم أفرغها لتحرير المساحة."
           }
         ]
       },
@@ -1090,6 +1146,13 @@ export const deleteLocalAiModels: Article = {
             "يجمع Disk Mop لنظام Mac (الإصدار 1.1.22 أو أحدث من diskmop.com) نماذج LM Studio وHugging Face وOllama ومجلدات node_modules في تبويب الذكاء الاصطناعي والتطوير.",
             "يفحص مجلدات النماذج الافتراضية فقط، ويُبقي ملفات Ollama التي يستخدمها نموذج آخر، ولا يبحث في الأقراص الأخرى أو المشاركات الشبكية."
           ]
+        },
+        {
+          "title": "رؤية كل شيء في قائمة واحدة على ويندوز",
+          "content": [
+            "يحتوي Disk Mop لويندوز (الإصدار 1.1.41 أو أحدث، المنزّل من diskmop.com) على علامة التبويب نفسها: الذكاء الاصطناعي والتطوير ضمن الملفات الكبيرة والمكررة. وتعرض نماذج LM Studio وHugging Face وOllama ومجلدات node_modules في مشاريعك؛ لا يكون أي شيء محددًا، وما تزيله يذهب إلى سلة المحذوفات.",
+            "يُبحث عن النماذج في مجلداتها الافتراضية وحيث يشير OLLAMA_MODELS أو HF_HOME. ويُبحث عن مجلدات node_modules في مجلد المستخدم، أو في القرص أو المجلد الذي تختاره، وفقط حيث يوجد ملف package.json بجانبها؛ وتُتخطى المجلدات المخفية وAppData ومجلدات ويندوز."
+          ]
         }
       ],
       "faq": [
@@ -1107,13 +1170,13 @@ export const deleteLocalAiModels: Article = {
         },
         {
           "question": "لماذا لا يزال القرص ممتلئًا؟",
-          "answer": "ملفات سلة المهملات ما زالت تشغل مساحة. أفرغها."
+          "answer": "تظل الملفات في سلة المهملات أو المحذوفات تشغل مساحة. أفرغها لاستعادتها."
         }
       ],
       "verdict": [
         "افحص مجلدات النماذج الثلاثة أولًا ثم مشاريعك القديمة. إزالة ما يمكن تنزيله مجددًا هي عادة أسرع طريقة لاستعادة عشرات الغيغابايت."
       ],
-      "ctaText": "نزّل Disk Mop لنظام Mac مجانًا"
+      "ctaText": "نزّل Disk Mop مجانًا"
     },
     "he": {
       "title": "היכן Ollama ו-LM Studio שומרים מודלים ואיך מוחקים אותם",
@@ -1164,7 +1227,7 @@ export const deleteLocalAiModels: Article = {
         ]
       },
       "howTo": {
-        "name": "הסרת מודלים ו-node_modules שאינם בשימוש ב-Mac עם Disk Mop",
+        "name": "הסרת מודלי בינה מלאכותית ו-node_modules שאינם בשימוש עם Disk Mop",
         "totalTime": "PT10M",
         "steps": [
           {
@@ -1180,8 +1243,8 @@ export const deleteLocalAiModels: Article = {
             "text": "בדקו את שם כל מודל ופרויקט."
           },
           {
-            "name": "העברה לפח",
-            "text": "העבירו את המסומנים ורוקנו את הפח כדי לפנות מקום."
+            "name": "העברה לאשפה",
+            "text": "העבירו את המסומנים לאשפה (סל המחזור ב-Windows), ואז רוקנו אותה כדי לפנות את המקום."
           }
         ]
       },
@@ -1213,6 +1276,13 @@ export const deleteLocalAiModels: Article = {
             "Disk Mop ל-Mac (גרסה 1.1.22 ומעלה מ-diskmop.com) מרכז מודלים של LM Studio, ‏Hugging Face ו-Ollama ותיקיות node_modules בלשונית בינה מלאכותית ופיתוח.",
             "נבדקות רק תיקיות ברירת המחדל של המודלים, קבצי Ollama שמודל אחר משתמש בהם נשמרים, ודיסקים אחרים ושיתופי רשת אינם נסרקים."
           ]
+        },
+        {
+          "title": "לראות הכול ברשימה אחת ב-Windows",
+          "content": [
+            "ב-Disk Mop ל-Windows (גרסה 1.1.41 ומעלה, שהורדה מ-diskmop.com) יש אותה לשונית בינה מלאכותית ופיתוח תחת קבצים גדולים וכפולים. היא מציגה מודלים של LM Studio, ‏Hugging Face ו-Ollama ואת תיקיות node_modules של הפרויקטים; שום דבר אינו מסומן, ומה שתסירו עובר לסל המחזור.",
+            "מודלים מחופשים בתיקיות ברירת המחדל ובמקום ש-OLLAMA_MODELS או HF_HOME מצביעים עליו. תיקיות node_modules מחופשות בתיקיית המשתמש, או בכונן או בתיקייה שתבחרו, ורק כשלצדן יש package.json; תיקיות מוסתרות, AppData ותיקיות Windows מדולגות."
+          ]
         }
       ],
       "faq": [
@@ -1230,13 +1300,13 @@ export const deleteLocalAiModels: Article = {
         },
         {
           "question": "למה הדיסק עדיין מלא?",
-          "answer": "קבצים בפח עדיין תופסים מקום. רוקנו אותו."
+          "answer": "קבצים באשפה או בסל המחזור עדיין תופסים מקום. רוקנו כדי לקבלו בחזרה."
         }
       ],
       "verdict": [
         "בדקו קודם את שלוש תיקיות המודלים ואז פרויקטים ישנים. הסרת מה שאפשר להוריד שוב היא לרוב הדרך המהירה להחזיר עשרות ג׳יגה־בייט."
       ],
-      "ctaText": "הורידו את Disk Mop ל-Mac בחינם"
+      "ctaText": "הורידו את Disk Mop בחינם"
     },
     "id": {
       "title": "Lokasi Model Ollama dan LM Studio serta Cara Menghapusnya",
@@ -1287,7 +1357,7 @@ export const deleteLocalAiModels: Article = {
         ]
       },
       "howTo": {
-        "name": "Hapus model tak terpakai dan node_modules di Mac dengan Disk Mop",
+        "name": "Menghapus model AI dan node_modules yang tidak dipakai dengan Disk Mop",
         "totalTime": "PT10M",
         "steps": [
           {
@@ -1303,8 +1373,8 @@ export const deleteLocalAiModels: Article = {
             "text": "Periksa nama tiap model dan proyek."
           },
           {
-            "name": "Pindahkan ke Sampah",
-            "text": "Pindahkan yang dicentang, lalu kosongkan Tong Sampah."
+            "name": "Pindahkan ke Sampah atau Recycle Bin",
+            "text": "Pindahkan item yang dicentang ke Sampah (Recycle Bin di Windows), lalu kosongkan untuk membebaskan ruang."
           }
         ]
       },
@@ -1336,6 +1406,13 @@ export const deleteLocalAiModels: Article = {
             "Disk Mop untuk Mac (versi 1.1.22 atau lebih baru dari diskmop.com) mengumpulkan model LM Studio, Hugging Face, Ollama, dan node_modules di tab AI & pengembang.",
             "Hanya folder model bawaan yang diperiksa, file Ollama yang masih dipakai model lain dipertahankan, dan disk lain atau berbagi jaringan tidak dicari."
           ]
+        },
+        {
+          "title": "Melihat semuanya dalam satu daftar di Windows",
+          "content": [
+            "Disk Mop untuk Windows (versi 1.1.41 atau lebih baru, diunduh dari diskmop.com) memiliki tab AI & pengembang yang sama di bawah File besar & duplikat. Tab ini menampilkan model LM Studio, Hugging Face, dan Ollama serta folder node_modules proyek Anda; tidak ada yang dicentang, dan yang dihapus masuk ke Recycle Bin.",
+            "Model dicari di folder bawaannya dan di lokasi yang ditunjuk OLLAMA_MODELS atau HF_HOME. Folder node_modules dicari di folder pengguna, atau di drive atau folder pilihan Anda, dan hanya jika ada package.json di sampingnya; folder tersembunyi, AppData, dan folder Windows dilewati."
+          ]
         }
       ],
       "faq": [
@@ -1353,13 +1430,13 @@ export const deleteLocalAiModels: Article = {
         },
         {
           "question": "Mengapa disk masih penuh?",
-          "answer": "File di Tong Sampah masih memakan ruang. Kosongkan."
+          "answer": "File di Sampah atau Recycle Bin masih memakai ruang. Kosongkan untuk mendapatkannya kembali."
         }
       ],
       "verdict": [
         "Periksa dulu tiga folder model, lalu proyek lama. Menghapus yang bisa diunduh lagi biasanya cara tercepat mendapatkan puluhan gigabyte."
       ],
-      "ctaText": "Unduh Disk Mop untuk Mac gratis"
+      "ctaText": "Unduh Disk Mop gratis"
     },
     "ko": {
       "title": "Ollama와 LM Studio 모델 저장 위치와 삭제 방법",
@@ -1410,7 +1487,7 @@ export const deleteLocalAiModels: Article = {
         ]
       },
       "howTo": {
-        "name": "Mac의 Disk Mop으로 안 쓰는 모델과 node_modules 제거하기",
+        "name": "Disk Mop으로 안 쓰는 AI 모델과 node_modules 삭제하기",
         "totalTime": "PT10M",
         "steps": [
           {
@@ -1427,7 +1504,7 @@ export const deleteLocalAiModels: Article = {
           },
           {
             "name": "휴지통으로 이동",
-            "text": "선택 항목을 옮기고 휴지통을 비워 공간을 확보합니다."
+            "text": "선택한 항목을 휴지통으로 옮긴 뒤 비우면 공간이 확보됩니다."
           }
         ]
       },
@@ -1459,6 +1536,13 @@ export const deleteLocalAiModels: Article = {
             "Mac용 Disk Mop(diskmop.com의 1.1.22 이상)은 LM Studio, Hugging Face, Ollama 모델과 프로젝트의 node_modules를 AI·개발 탭에 모읍니다.",
             "모델은 기본 폴더만 확인하고, 다른 모델이 쓰는 Ollama 파일은 남기며, 다른 디스크나 네트워크 공유는 검색하지 않습니다."
           ]
+        },
+        {
+          "title": "Windows에서 한 목록으로 보기",
+          "content": [
+            "Windows용 Disk Mop(diskmop.com에서 받은 1.1.41 이상)에도 대용량 및 중복 파일 아래에 같은 AI·개발 탭이 있습니다. LM Studio, Hugging Face, Ollama 모델과 프로젝트의 node_modules 폴더를 보여 주며, 아무것도 선택되어 있지 않고 삭제한 항목은 휴지통으로 이동합니다.",
+            "모델은 기본 폴더와 OLLAMA_MODELS 또는 HF_HOME이 가리키는 곳에서 찾습니다. node_modules 폴더는 사용자 폴더나 선택한 드라이브·폴더에서 찾으며 옆에 package.json이 있는 경우만 표시합니다. 숨김 폴더, AppData, Windows 폴더는 건너뜁니다."
+          ]
         }
       ],
       "faq": [
@@ -1476,13 +1560,13 @@ export const deleteLocalAiModels: Article = {
         },
         {
           "question": "휴지통으로 옮겼는데 왜 디스크가 그대로인가요?",
-          "answer": "휴지통의 파일도 공간을 차지합니다. 비우세요."
+          "answer": "휴지통의 파일은 여전히 공간을 차지합니다. 비워야 되돌려받습니다."
         }
       ],
       "verdict": [
         "먼저 세 개의 모델 폴더, 그다음 오래된 프로젝트를 확인하세요. 다시 받을 수 있는 것을 지우는 것이 수십 GB를 되찾는 가장 빠른 방법입니다."
       ],
-      "ctaText": "Mac용 Disk Mop 무료 다운로드"
+      "ctaText": "Disk Mop 무료 다운로드"
     },
     "pl": {
       "title": "Gdzie Ollama i LM Studio trzymają modele i jak je usunąć",
@@ -1533,7 +1617,7 @@ export const deleteLocalAiModels: Article = {
         ]
       },
       "howTo": {
-        "name": "Usuwanie zbędnych modeli i node_modules na Macu z Disk Mop",
+        "name": "Usuwanie nieużywanych modeli AI i node_modules z Disk Mop",
         "totalTime": "PT10M",
         "steps": [
           {
@@ -1550,7 +1634,7 @@ export const deleteLocalAiModels: Article = {
           },
           {
             "name": "Przenieś do Kosza",
-            "text": "Przenieś zaznaczone i opróżnij Kosz, by zwolnić miejsce."
+            "text": "Przenieś zaznaczone elementy do Kosza, a potem opróżnij go, aby zwolnić miejsce."
           }
         ]
       },
@@ -1582,6 +1666,13 @@ export const deleteLocalAiModels: Article = {
             "Disk Mop dla Maca (wersja 1.1.22 lub nowsza z diskmop.com) zbiera modele LM Studio, Hugging Face i Ollama oraz node_modules na karcie AI i programowanie.",
             "Zagląda tylko do domyślnych folderów modeli, zachowuje pliki Ollama używane przez inny model i nie przeszukuje innych dysków ani udziałów sieciowych."
           ]
+        },
+        {
+          "title": "Wszystko na jednej liście w Windows",
+          "content": [
+            "Disk Mop dla Windows (wersja 1.1.41 lub nowsza, pobrana z diskmop.com) ma tę samą kartę AI i programowanie w sekcji Duże pliki i duplikaty. Wymienia modele LM Studio, Hugging Face i Ollama oraz foldery node_modules twoich projektów; nic nie jest zaznaczone, a usunięte elementy trafiają do Kosza.",
+            "Modele są szukane w domyślnych folderach oraz tam, gdzie wskazują OLLAMA_MODELS lub HF_HOME. Foldery node_modules są szukane w folderze użytkownika albo na wybranym dysku lub w folderze, tylko gdy obok leży package.json; ukryte foldery, AppData i foldery Windows są pomijane."
+          ]
         }
       ],
       "faq": [
@@ -1599,13 +1690,13 @@ export const deleteLocalAiModels: Article = {
         },
         {
           "question": "Czemu dysk nadal jest pełny?",
-          "answer": "Pliki w Koszu wciąż zajmują miejsce. Opróżnij go."
+          "answer": "Pliki w Koszu nadal zajmują miejsce. Opróżnij go, aby je odzyskać."
         }
       ],
       "verdict": [
         "Najpierw sprawdź trzy foldery modeli, potem stare projekty. Usunięcie tego, co można pobrać ponownie, to zwykle najszybszy sposób na odzyskanie dziesiątek gigabajtów."
       ],
-      "ctaText": "Pobierz Disk Mop dla Maca za darmo"
+      "ctaText": "Pobierz Disk Mop za darmo"
     },
     "ro": {
       "title": "Unde păstrează Ollama și LM Studio modelele și cum le ștergi",
@@ -1656,7 +1747,7 @@ export const deleteLocalAiModels: Article = {
         ]
       },
       "howTo": {
-        "name": "Eliminarea modelelor nefolosite și a node_modules pe Mac cu Disk Mop",
+        "name": "Eliminarea modelelor AI și a node_modules nefolosite cu Disk Mop",
         "totalTime": "PT10M",
         "steps": [
           {
@@ -1673,7 +1764,7 @@ export const deleteLocalAiModels: Article = {
           },
           {
             "name": "Mută în Coș",
-            "text": "Mută elementele bifate și golește Coșul pentru a elibera spațiul."
+            "text": "Mută elementele bifate în Coș (Coșul de reciclare în Windows), apoi golește-l ca să eliberezi spațiul."
           }
         ]
       },
@@ -1705,6 +1796,13 @@ export const deleteLocalAiModels: Article = {
             "Disk Mop pentru Mac (versiunea 1.1.22 sau mai nouă de pe diskmop.com) adună modelele LM Studio, Hugging Face și Ollama și dosarele node_modules în fila AI și dezvoltare.",
             "Caută modelele doar în dosarele implicite, păstrează fișierele Ollama folosite de alt model și nu caută pe alte discuri sau în rețea."
           ]
+        },
+        {
+          "title": "Totul într-o singură listă în Windows",
+          "content": [
+            "Disk Mop pentru Windows (versiunea 1.1.41 sau mai nouă, descărcată de pe diskmop.com) are aceeași filă AI și dezvoltare în Fișiere mari și duplicate. Listează modelele LM Studio, Hugging Face și Ollama și folderele node_modules ale proiectelor; nimic nu este bifat, iar ce elimini ajunge în Coșul de reciclare.",
+            "Modelele sunt căutate în folderele implicite și unde indică OLLAMA_MODELS sau HF_HOME. Folderele node_modules sunt căutate în folderul de utilizator sau în unitatea ori folderul ales, doar dacă au alături un package.json; folderele ascunse, AppData și folderele Windows sunt sărite."
+          ]
         }
       ],
       "faq": [
@@ -1722,13 +1820,13 @@ export const deleteLocalAiModels: Article = {
         },
         {
           "question": "De ce discul e încă plin?",
-          "answer": "Fișierele din Coș ocupă în continuare spațiu. Golește-l."
+          "answer": "Fișierele din Coș ocupă în continuare spațiu. Golește-l ca să-l recuperezi."
         }
       ],
       "verdict": [
         "Verifică întâi cele trei dosare de modele, apoi proiectele vechi. Eliminarea a ceea ce poți descărca din nou este de obicei cea mai rapidă cale de a câștiga zeci de gigaocteți."
       ],
-      "ctaText": "Descarcă gratuit Disk Mop pentru Mac"
+      "ctaText": "Descarcă gratuit Disk Mop"
     },
     "ru": {
       "title": "Где Ollama и LM Studio хранят модели и как их удалить",
@@ -1779,7 +1877,7 @@ export const deleteLocalAiModels: Article = {
         ]
       },
       "howTo": {
-        "name": "Удаление лишних моделей и node_modules на Mac с Disk Mop",
+        "name": "Удаление ненужных моделей ИИ и node_modules с помощью Disk Mop",
         "totalTime": "PT10M",
         "steps": [
           {
@@ -1795,8 +1893,8 @@ export const deleteLocalAiModels: Article = {
             "text": "Проверьте название каждой модели и проекта."
           },
           {
-            "name": "Переместите в Корзину",
-            "text": "Переместите отмеченное и очистите Корзину, чтобы освободить место."
+            "name": "Переместите в корзину",
+            "text": "Переместите отмеченное в корзину, затем очистите её, чтобы освободить место."
           }
         ]
       },
@@ -1828,6 +1926,13 @@ export const deleteLocalAiModels: Article = {
             "Disk Mop для Mac (версия 1.1.22 и новее с diskmop.com) собирает модели LM Studio, Hugging Face и Ollama и папки node_modules на вкладке «ИИ и разработка».",
             "Проверяются только стандартные папки моделей, файлы Ollama, нужные другой модели, сохраняются, другие диски и сетевые папки не просматриваются."
           ]
+        },
+        {
+          "title": "Всё в одном списке в Windows",
+          "content": [
+            "В Disk Mop для Windows (версия 1.1.41 и новее, скачанная с diskmop.com) есть та же вкладка «ИИ и разработка» в разделе «Большие файлы и дубликаты». Она показывает модели LM Studio, Hugging Face и Ollama и папки node_modules ваших проектов; ничего не отмечено, а удалённое попадает в корзину.",
+            "Модели ищутся в стандартных папках и там, куда указывают OLLAMA_MODELS или HF_HOME. Папки node_modules ищутся в папке пользователя или на выбранном диске или в папке и только если рядом лежит package.json; скрытые папки, AppData и папки Windows пропускаются."
+          ]
         }
       ],
       "faq": [
@@ -1845,13 +1950,13 @@ export const deleteLocalAiModels: Article = {
         },
         {
           "question": "Почему диск всё ещё заполнен?",
-          "answer": "Файлы в Корзине тоже занимают место. Очистите её."
+          "answer": "Файлы в корзине всё ещё занимают место. Очистите её, чтобы вернуть его."
         }
       ],
       "verdict": [
         "Сначала проверьте три папки моделей, затем старые проекты. Удалить то, что можно скачать снова, — обычно самый быстрый способ вернуть десятки гигабайт."
       ],
-      "ctaText": "Скачать Disk Mop для Mac бесплатно"
+      "ctaText": "Скачать Disk Mop бесплатно"
     },
     "th": {
       "title": "โมเดลของ Ollama และ LM Studio เก็บไว้ที่ไหน และลบอย่างไร",
@@ -1902,7 +2007,7 @@ export const deleteLocalAiModels: Article = {
         ]
       },
       "howTo": {
-        "name": "ลบโมเดลและ node_modules ที่ไม่ใช้บน Mac ด้วย Disk Mop",
+        "name": "ลบโมเดล AI และ node_modules ที่ไม่ใช้ด้วย Disk Mop",
         "totalTime": "PT10M",
         "steps": [
           {
@@ -1919,7 +2024,7 @@ export const deleteLocalAiModels: Article = {
           },
           {
             "name": "ย้ายไปถังขยะ",
-            "text": "ย้ายรายการที่เลือก แล้วล้างถังขยะเพื่อคืนพื้นที่"
+            "text": "ย้ายรายการที่เลือกไปถังขยะ (ถังรีไซเคิลบน Windows) แล้วล้างถังเพื่อคืนพื้นที่"
           }
         ]
       },
@@ -1951,6 +2056,13 @@ export const deleteLocalAiModels: Article = {
             "Disk Mop สำหรับ Mac (เวอร์ชัน 1.1.22 ขึ้นไปจาก diskmop.com) รวมโมเดลของ LM Studio, Hugging Face, Ollama และ node_modules ไว้ในแท็บ AI และนักพัฒนา",
             "ตรวจเฉพาะโฟลเดอร์โมเดลเริ่มต้น เก็บไฟล์ Ollama ที่โมเดลอื่นยังใช้ และไม่ค้นในดิสก์อื่นหรือเครือข่าย"
           ]
+        },
+        {
+          "title": "ดูทุกอย่างในรายการเดียวบน Windows",
+          "content": [
+            "Disk Mop สำหรับ Windows (เวอร์ชัน 1.1.41 ขึ้นไป ดาวน์โหลดจาก diskmop.com) มีแท็บ AI และนักพัฒนาแบบเดียวกันภายใต้ไฟล์ใหญ่และไฟล์ซ้ำ แสดงโมเดลของ LM Studio, Hugging Face และ Ollama รวมถึงโฟลเดอร์ node_modules ของโปรเจกต์ ไม่มีรายการใดถูกเลือกไว้ และสิ่งที่ลบจะไปอยู่ในถังรีไซเคิล",
+            "ค้นหาโมเดลในโฟลเดอร์เริ่มต้นและตำแหน่งที่ OLLAMA_MODELS หรือ HF_HOME ชี้ไป ส่วน node_modules ค้นในโฟลเดอร์ผู้ใช้ หรือไดรฟ์หรือโฟลเดอร์ที่คุณเลือก เฉพาะที่มี package.json อยู่ข้างกัน โดยข้ามโฟลเดอร์ที่ซ่อน AppData และโฟลเดอร์ของ Windows"
+          ]
         }
       ],
       "faq": [
@@ -1968,13 +2080,13 @@ export const deleteLocalAiModels: Article = {
         },
         {
           "question": "ทำไมดิสก์ยังเต็ม",
-          "answer": "ไฟล์ในถังขยะยังกินพื้นที่ ให้ล้างถังขยะ"
+          "answer": "ไฟล์ในถังขยะยังใช้พื้นที่อยู่ ให้ล้างถังเพื่อคืนพื้นที่"
         }
       ],
       "verdict": [
         "ตรวจโฟลเดอร์โมเดลทั้งสามก่อน แล้วจึงดูโปรเจกต์เก่า การลบสิ่งที่ดาวน์โหลดใหม่ได้มักเป็นวิธีเร็วที่สุดในการคืนพื้นที่หลายสิบกิกะไบต์"
       ],
-      "ctaText": "ดาวน์โหลด Disk Mop สำหรับ Mac ฟรี"
+      "ctaText": "ดาวน์โหลด Disk Mop ฟรี"
     },
     "vi": {
       "title": "Ollama và LM Studio lưu mô hình ở đâu, cách xóa",
@@ -2025,7 +2137,7 @@ export const deleteLocalAiModels: Article = {
         ]
       },
       "howTo": {
-        "name": "Xóa mô hình không dùng và node_modules trên Mac bằng Disk Mop",
+        "name": "Xóa mô hình AI và node_modules không dùng bằng Disk Mop",
         "totalTime": "PT10M",
         "steps": [
           {
@@ -2042,7 +2154,7 @@ export const deleteLocalAiModels: Article = {
           },
           {
             "name": "Chuyển vào Thùng rác",
-            "text": "Chuyển mục đã chọn rồi dọn Thùng rác để giải phóng dung lượng."
+            "text": "Chuyển các mục đã đánh dấu vào Thùng rác, rồi làm trống để lấy lại dung lượng."
           }
         ]
       },
@@ -2074,6 +2186,13 @@ export const deleteLocalAiModels: Article = {
             "Disk Mop cho Mac (bản 1.1.22 trở lên từ diskmop.com) gom mô hình LM Studio, Hugging Face, Ollama và node_modules vào thẻ AI & lập trình.",
             "Chỉ xem thư mục mô hình mặc định, giữ lại tệp Ollama mà mô hình khác còn dùng và không tìm trên ổ khác hay mạng."
           ]
+        },
+        {
+          "title": "Xem mọi thứ trong một danh sách trên Windows",
+          "content": [
+            "Disk Mop cho Windows (phiên bản 1.1.41 trở lên, tải từ diskmop.com) có cùng thẻ AI & lập trình trong Tệp lớn & tệp trùng lặp. Thẻ này liệt kê mô hình của LM Studio, Hugging Face, Ollama và thư mục node_modules của dự án; chưa mục nào được đánh dấu và những gì bạn xóa sẽ vào Thùng rác.",
+            "Mô hình được tìm trong thư mục mặc định và nơi OLLAMA_MODELS hoặc HF_HOME trỏ tới. Thư mục node_modules được tìm trong thư mục người dùng, hoặc ổ đĩa hay thư mục bạn chọn, và chỉ khi có package.json bên cạnh; bỏ qua thư mục ẩn, AppData và thư mục của Windows."
+          ]
         }
       ],
       "faq": [
@@ -2091,13 +2210,13 @@ export const deleteLocalAiModels: Article = {
         },
         {
           "question": "Vì sao ổ đĩa vẫn đầy?",
-          "answer": "Tệp trong Thùng rác vẫn chiếm chỗ. Hãy dọn sạch."
+          "answer": "Tệp trong Thùng rác vẫn chiếm dung lượng. Làm trống thùng để lấy lại."
         }
       ],
       "verdict": [
         "Xem trước ba thư mục mô hình, sau đó là dự án cũ. Xóa những gì tải lại được thường là cách nhanh nhất để lấy lại hàng chục gigabyte."
       ],
-      "ctaText": "Tải Disk Mop cho Mac miễn phí"
+      "ctaText": "Tải Disk Mop miễn phí"
     },
     "zh-Hans": {
       "title": "Ollama 和 LM Studio 的模型存放在哪里，如何删除",
@@ -2148,7 +2267,7 @@ export const deleteLocalAiModels: Article = {
         ]
       },
       "howTo": {
-        "name": "在 Mac 上用 Disk Mop 删除闲置模型和 node_modules",
+        "name": "用 Disk Mop 删除闲置的 AI 模型和 node_modules",
         "totalTime": "PT10M",
         "steps": [
           {
@@ -2164,8 +2283,8 @@ export const deleteLocalAiModels: Article = {
             "text": "勾选前核对模型和项目名称。"
           },
           {
-            "name": "移到废纸篓",
-            "text": "移走勾选项目，再清倒废纸篓释放空间。"
+            "name": "移入废纸篓或回收站",
+            "text": "将勾选项移入废纸篓（Windows 为回收站），然后清空以释放空间。"
           }
         ]
       },
@@ -2197,6 +2316,13 @@ export const deleteLocalAiModels: Article = {
             "Mac 版 Disk Mop（diskmop.com 的 1.1.22 或更高版本）把 LM Studio、Hugging Face、Ollama 模型和项目的 node_modules 汇总在“AI 与开发”标签页。",
             "它只查看模型的默认文件夹，保留其他模型仍在使用的 Ollama 文件，也不搜索其他磁盘或网络共享。"
           ]
+        },
+        {
+          "title": "在 Windows 上用一个列表查看全部",
+          "content": [
+            "Windows 版 Disk Mop（从 diskmop.com 下载的 1.1.41 或更高版本）在“大文件与重复文件”下同样提供“AI 与开发”标签页。它列出 LM Studio、Hugging Face 和 Ollama 的模型以及各项目的 node_modules 文件夹；默认不勾选，删除的内容进入回收站。",
+            "模型在默认文件夹以及 OLLAMA_MODELS 或 HF_HOME 指向的位置中查找。node_modules 文件夹在你的用户文件夹或所选驱动器、文件夹中查找，且仅当旁边有 package.json 时才列出；隐藏文件夹、AppData 和 Windows 文件夹会被跳过。"
+          ]
         }
       ],
       "faq": [
@@ -2214,13 +2340,13 @@ export const deleteLocalAiModels: Article = {
         },
         {
           "question": "移到废纸篓后磁盘为何还是满的？",
-          "answer": "废纸篓中的文件仍占空间，请清倒废纸篓。"
+          "answer": "废纸篓或回收站中的文件仍占用空间。清空后才能收回。"
         }
       ],
       "verdict": [
         "先检查三个模型文件夹，再看旧项目。删除可以重新下载的内容，通常是开发用电脑收回数十 GB 最快的办法。"
       ],
-      "ctaText": "免费下载 Mac 版 Disk Mop"
+      "ctaText": "免费下载 Disk Mop"
     }
   }
 };
